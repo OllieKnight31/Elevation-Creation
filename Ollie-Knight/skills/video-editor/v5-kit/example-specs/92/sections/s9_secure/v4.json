@@ -1,0 +1,277 @@
+{
+ "face": [
+  {
+   "t0": 42.094,
+   "t1": 43.877,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "secure"
+  ]
+ },
+ "name": "clawd9294 v4 s9_secure",
+ "description": "VAULT OPENS from inside: each letter throws a bolt, the trio dashes into the light with a crate each, crates land as the skills",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/r92_site",
+     "at": 40.795,
+     "until": 42.094,
+     "props": {
+      "at": 40.795,
+      "until": 42.094,
+      "scene": "exploit",
+      "layout": {
+       "box": [
+        35,
+        220,
+        1010,
+        1250
+       ],
+       "gy": 1300,
+       "k": 1.35
+      },
+      "holes": [
+       {
+        "x": 170,
+        "y": 1143,
+        "failAt": 38.395
+       },
+       {
+        "x": 380,
+        "y": 1143,
+        "failAt": 38.762
+       },
+       {
+        "x": 590,
+        "y": 1143,
+        "failAt": 39.228
+       },
+       {
+        "x": 800,
+        "y": 1143,
+        "real": true,
+        "openAt": 39.795,
+        "patchAt": 40.795
+       }
+      ],
+      "hero": {
+       "kind": "raptor",
+       "u": 13,
+       "track": [
+        {
+         "t0": 40.795,
+         "t1": 41.362,
+         "kind": "hold",
+         "to": [
+          240,
+          1300,
+          "card"
+         ],
+         "mood": "happy"
+        },
+        {
+         "t0": 41.362,
+         "t1": 41.795,
+         "kind": "hold",
+         "to": [
+          240,
+          1300,
+          "card"
+         ],
+         "mood": "happy"
+        },
+        {
+         "t0": 41.795,
+         "t1": 42.494,
+         "kind": "hold",
+         "to": [
+          240,
+          1300,
+          "card"
+         ],
+         "pose": "fistpump",
+         "dir": 1
+        }
+       ],
+       "arms": [
+        [
+         0,
+         "fwd"
+        ],
+        [
+         41.795,
+         ""
+        ]
+       ]
+      },
+      "clip": {
+       "at": 40.795,
+       "x": 300,
+       "y": 300,
+       "w": 660,
+       "h": 620,
+       "signAt": 41.628,
+       "signDur": 0.3,
+       "tickAt": 41.795,
+       "line1": "Upgrade log4j",
+       "line2": "2.14.1 \u2192 2.25.4"
+      }
+     },
+     "sfx": false
+    }
+   ],
+   "until": 42.094
+  },
+  {
+   "type": "custom",
+   "name": "92/c92_v4_inside",
+   "at": 42.094,
+   "until": 43.877,
+   "props": {
+    "at": 42.094,
+    "out": 44.877,
+    "typeAt": 42.4,
+    "letterDt": 0.066,
+    "sendAt": 42.76,
+    "openAt": 42.8,
+    "openDur": 0.16,
+    "dash": [
+     42.9,
+     43.12
+    ],
+    "cutAt": 43.13,
+    "run": [
+     43.13,
+     43.3
+    ],
+    "throws": [
+     43.38,
+     43.48,
+     43.56
+    ],
+    "cheerAt": 43.67,
+    "bg": "#0E1726"
+   }
+  }
+ ],
+ "sfx": [
+  [
+   42.1,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   42.4,
+   "lock-click-a",
+   0.35
+  ],
+  [
+   42.466,
+   "lock-click-b",
+   0.35
+  ],
+  [
+   42.532,
+   "lock-click-a",
+   0.35
+  ],
+  [
+   42.598,
+   "lock-click-b",
+   0.35
+  ],
+  [
+   42.664,
+   "lock-click-a",
+   0.35
+  ],
+  [
+   42.73,
+   "lock-click-b",
+   0.35
+  ],
+  [
+   42.76,
+   "unlock-key",
+   0.4
+  ],
+  [
+   42.8,
+   "clawd-creak",
+   0.45
+  ],
+  [
+   42.8,
+   "clawd-yay",
+   0.25
+  ],
+  [
+   42.9,
+   "clawd-jump",
+   0.3
+  ],
+  [
+   43.0,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   43.13,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   43.38,
+   "swish-quick",
+   0.3
+  ],
+  [
+   43.46,
+   "notify-in",
+   0.4
+  ],
+  [
+   43.48,
+   "swish-quick",
+   0.3
+  ],
+  [
+   43.56,
+   "drop-chip",
+   0.32
+  ],
+  [
+   43.56,
+   "swish-quick",
+   0.3
+  ],
+  [
+   43.64,
+   "drop-chip",
+   0.34
+  ],
+  [
+   43.67,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   43.68,
+   "shimmer-sparkle-short",
+   0.25
+  ]
+ ],
+ "posterAt": 43.6
+}

@@ -1,0 +1,365 @@
+{
+ "face": [
+  {
+   "t0": 42.094,
+   "t1": 43.13,
+   "mode": "screen"
+  },
+  {
+   "t0": 43.13,
+   "t1": 43.877,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "secure"
+  ]
+ },
+ "name": "clawd9294 v5 s9_secure",
+ "description": "PNEUMATIC TUBE: SECURE stamped on a mail capsule (full screen), sucked up the tube, shot into the DM where the trio pops out",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/r92_v5_site",
+     "at": 39.528,
+     "until": 42.094,
+     "props": {
+      "at": 39.528,
+      "until": 42.094,
+      "scene": "xray",
+      "holes": [
+       {
+        "x": 400,
+        "y": 680,
+        "seenAt": 38.395,
+        "failAt": 38.528
+       },
+       {
+        "x": 570,
+        "y": 680,
+        "seenAt": 38.762,
+        "failAt": 38.895
+       },
+       {
+        "x": 740,
+        "y": 680,
+        "seenAt": 39.228,
+        "failAt": 39.328
+       },
+       {
+        "x": 910,
+        "y": 680,
+        "real": true,
+        "seenAt": 39.795,
+        "patchAt": 40.795
+       }
+      ],
+      "hero": {
+       "kind": "raptor",
+       "u": 8,
+       "track": [
+        {
+         "t0": 39.528,
+         "t1": 39.795,
+         "kind": "hold",
+         "to": [
+          620,
+          790,
+          "card"
+         ],
+         "mood": "strain"
+        },
+        {
+         "t0": 39.795,
+         "t1": 40.328,
+         "kind": "hold",
+         "to": [
+          620,
+          790,
+          "card"
+         ],
+         "pose": "hooray",
+         "mood": "wide",
+         "emote": "exclaim"
+        },
+        {
+         "t0": 40.328,
+         "t1": 40.795,
+         "kind": "hold",
+         "to": [
+          620,
+          790,
+          "card"
+         ],
+         "mood": "strain"
+        },
+        {
+         "t0": 40.795,
+         "t1": 41.128,
+         "kind": "hold",
+         "to": [
+          620,
+          790,
+          "card"
+         ],
+         "mood": "happy"
+        },
+        {
+         "t0": 41.128,
+         "t1": 41.362,
+         "kind": "jump",
+         "from": [
+          620,
+          790
+         ],
+         "to": [
+          190,
+          790
+         ],
+         "h": 80
+        },
+        {
+         "t0": 41.362,
+         "t1": 41.795,
+         "kind": "hold",
+         "to": [
+          190,
+          790,
+          "card"
+         ],
+         "mood": "happy"
+        },
+        {
+         "t0": 41.795,
+         "t1": 42.494,
+         "kind": "hold",
+         "to": [
+          190,
+          790,
+          "card"
+         ],
+         "pose": "fistpump",
+         "dir": 1
+        }
+       ],
+       "goggles": [
+        [
+         0,
+         1
+        ],
+        [
+         40.328,
+         0
+        ]
+       ],
+       "arms": [
+        [
+         0,
+         ""
+        ],
+        [
+         41.362,
+         "fwd"
+        ],
+        [
+         41.795,
+         ""
+        ]
+       ],
+       "carry": [
+        {
+         "t0": 40.495,
+         "t1": 40.845,
+         "kind": "brick",
+         "fly": {
+          "at": 40.715,
+          "to": [
+           910,
+           680
+          ],
+          "dur": 0.08
+         }
+        }
+       ]
+      },
+      "scan": [
+       [
+        39.795,
+        3
+       ]
+      ],
+      "scanUntil": 40.328,
+      "stamp": {
+       "at": 39.795,
+       "x": 560,
+       "y": 470,
+       "k": 1.1,
+       "until": 41.362
+      },
+      "blueprint": {
+       "at": 41.362,
+       "x": 330,
+       "y": 284,
+       "w": 540,
+       "h": 500,
+       "signAt": 41.628,
+       "tickAt": 41.795,
+       "line1": "Upgrade log4j",
+       "line2": "2.14.1 \u2192 2.25.4"
+      }
+     },
+     "sfx": false
+    }
+   ],
+   "until": 42.094
+  },
+  {
+   "type": "custom",
+   "name": "92/c92_v5_tube",
+   "at": 42.094,
+   "until": 43.877,
+   "props": {
+    "at": 42.094,
+    "out": 44.877,
+    "typeAt": 42.4,
+    "letterDt": 0.066,
+    "sendAt": 42.76,
+    "suck": [
+     42.82,
+     43.08
+    ],
+    "cutAt": 43.13,
+    "drop": [
+     43.13,
+     43.3
+    ],
+    "popAt": 43.44,
+    "chips": [
+     43.5,
+     43.57,
+     43.64
+    ],
+    "cheerAt": 43.67,
+    "bg": "#23272A"
+   }
+  }
+ ],
+ "sfx": [
+  [
+   42.1,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   42.4,
+   "stamp-thump",
+   0.22
+  ],
+  [
+   42.466,
+   "stamp-thump",
+   0.22
+  ],
+  [
+   42.532,
+   "stamp-thump",
+   0.22
+  ],
+  [
+   42.598,
+   "stamp-thump",
+   0.22
+  ],
+  [
+   42.664,
+   "stamp-thump",
+   0.22
+  ],
+  [
+   42.73,
+   "stamp-thump",
+   0.22
+  ],
+  [
+   42.76,
+   "lock-heavy",
+   0.45
+  ],
+  [
+   42.82,
+   "clawd-rumble",
+   0.35
+  ],
+  [
+   42.9,
+   "clawd-launch",
+   0.4
+  ],
+  [
+   43.08,
+   "pop-large-in",
+   0.35
+  ],
+  [
+   43.13,
+   "swish-quick",
+   0.3
+  ],
+  [
+   43.3,
+   "clawd-land",
+   0.45
+  ],
+  [
+   43.44,
+   "pop-high",
+   0.4
+  ],
+  [
+   43.46,
+   "clawd-boing",
+   0.3
+  ],
+  [
+   43.48,
+   "notify-in",
+   0.4
+  ],
+  [
+   43.5,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.57,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.64,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.67,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   43.68,
+   "shimmer-sparkle-short",
+   0.25
+  ]
+ ],
+ "posterAt": 43.6
+}

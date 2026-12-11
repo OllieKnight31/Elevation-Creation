@@ -1,0 +1,158 @@
+{
+ "name": "Clawd engraves Clean Your TV on the plaque, star cannon fires, scoreboard climbs to 62,000+",
+ "description": "clawd1211 v2 (g94_): Clawd engraves Clean Your TV on the plaque, star cannon fires, scoreboard climbs to 62,000+",
+ "face": [
+  {
+   "t0": 23.232,
+   "t1": 24.404,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 24.404,
+   "t1": 27.066,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    23.32,
+    "IT'S CALLED"
+   ],
+   [
+    23.76,
+    "*CLEAN"
+   ],
+   [
+    24.06,
+    "YOUR TV"
+   ],
+   [
+    24.42,
+    "AND IT"
+   ],
+   [
+    24.84,
+    "SITS AT"
+   ],
+   [
+    25.12,
+    "OVER"
+   ],
+   [
+    25.3,
+    "*62,000"
+   ],
+   [
+    26.52,
+    "*STARS"
+   ]
+  ],
+  "gaps": [
+   [
+    26.874,
+    27.066
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/g94_v2_score",
+   "at": 23.232,
+   "until": 27.045,
+   "props": {
+    "at": 23.232,
+    "calledAt": 23.495,
+    "cleanAt": 23.728,
+    "yourAt": 24.028,
+    "tvAt": 24.162,
+    "andAt": 24.395,
+    "sitsAt": 24.828,
+    "overAt": 25.095,
+    "landAt": 26.095,
+    "starsAt": 26.495,
+    "until": 27.045
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 25.897,
+ "sfx": [
+  [
+   23.728,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   24.028,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   24.162,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   24.395,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   24.828,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   25.095,
+   "pop-large-in",
+   1.0
+  ],
+  [
+   25.095,
+   "count-up-1s",
+   0.941
+  ],
+  [
+   25.395,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   25.695,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   25.995,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   26.095,
+   "number-land",
+   0.655
+  ],
+  [
+   26.465,
+   "chime-stars",
+   1.0
+  ],
+  [
+   26.495,
+   "pop-large-in",
+   1.0
+  ],
+  [
+   26.535,
+   "clawd-yay",
+   0.285
+  ]
+ ]
+}

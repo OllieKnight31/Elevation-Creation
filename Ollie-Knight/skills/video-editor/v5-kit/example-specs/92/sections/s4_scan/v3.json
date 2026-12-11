@@ -1,0 +1,150 @@
+{
+  "face": [
+    {
+      "t0": 16.563,
+      "t1": 19.78,
+      "mode": "split",
+      "z": 1.0
+    },
+    {
+      "t0": 19.78,
+      "t1": 21.063,
+      "mode": "screen"
+    }
+  ],
+  "captions": {
+    "mode": "auto",
+    "keywords": [
+      "scan",
+      "warning",
+      "noise",
+      "right",
+      "wrong"
+    ]
+  },
+  "name": "clawd1211 v3 s4_scan",
+  "description": "clawd1211 v3: HAYSTACK. Clawd hits RUN, straw pours out of the chute into a haystack with warning tags, NOISE, he dives in and digs, pops out with ??? and no needle, RIGHT? / WRONG? on two tags",
+  "autoSfx": false,
+  "bed": false,
+  "items": [
+    {
+      "type": "group",
+      "carry": true,
+      "sfx": false,
+      "items": [
+        {
+          "type": "custom",
+          "name": "92/o92_attacker",
+          "at": 14.55,
+          "until": 16.563,
+          "props": {
+            "part": "wall",
+            "v": 3
+          }
+        }
+      ],
+      "until": 16.563
+    },
+    {
+      "type": "custom",
+      "name": "92/a92_v3_hay",
+      "at": 16.563,
+      "until": 21.363,
+      "props": {
+        "at": 16.563,
+        "runAt": 16.66,
+        "scanAt": 17.1,
+        "pagesAt": 17.68,
+        "warnAt": 18.18,
+        "noiseAt": 18.94,
+        "ideaAt": 19.8,
+        "whichAt": 20.08,
+        "rightAt": 20.48,
+        "wrongAt": 20.84
+      }
+    }
+  ],
+  "sfx": [
+    [
+      16.66,
+      "mouse-click-kenney",
+      0.4
+    ],
+    [
+      16.86,
+      "swish-quick",
+      0.2
+    ],
+    [
+      17.1,
+      "scan-sweep",
+      0.3
+    ],
+    [
+      17.7,
+      "swish-slide-light",
+      0.3
+    ],
+    [
+      18.0,
+      "paper-slide-a",
+      0.22
+    ],
+    [
+      18.3,
+      "paper-slide-b",
+      0.22
+    ],
+    [
+      18.6,
+      "paper-slide-a",
+      0.22
+    ],
+    [
+      18.94,
+      "impact-heavy-soft",
+      0.4
+    ],
+    [
+      18.96,
+      "stamp-thump",
+      0.35
+    ],
+    [
+      19.6,
+      "clawd-jump",
+      0.25
+    ],
+    [
+      19.84,
+      "clawd-rumble",
+      0.3
+    ],
+    [
+      19.86,
+      "whoosh-fast-airy",
+      0.25
+    ],
+    [
+      19.92,
+      "clawd-spring",
+      0.3
+    ],
+    [
+      20.08,
+      "clawd-cloth",
+      0.3
+    ],
+    [
+      20.48,
+      "pop-chip-in",
+      0.35
+    ],
+    [
+      20.84,
+      "denied-soft",
+      0.3
+    ]
+  ],
+  "posterAt": 20.3
+}

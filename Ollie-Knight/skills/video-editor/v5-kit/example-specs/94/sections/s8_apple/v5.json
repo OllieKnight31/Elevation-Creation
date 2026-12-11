@@ -1,0 +1,163 @@
+{
+ "name": "Remote click, clean home, racecar run on quick, punch to full screen with the checkered flag on home",
+ "description": "clawd1211 v5 (g94_): Remote click, clean home, racecar run on quick, punch to full screen with the checkered flag on home",
+ "face": [
+  {
+   "t0": 31.799,
+   "t1": 33.228,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 33.228,
+   "t1": 35.133,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    31.92,
+    "THEN IT"
+   ],
+   [
+    32.1,
+    "GIVES YOU"
+   ],
+   [
+    32.36,
+    "A *CLEAN"
+   ],
+   [
+    32.94,
+    "*QUICK"
+   ],
+   [
+    33.26,
+    "HOME SCREEN"
+   ],
+   [
+    33.78,
+    "IN THE"
+   ],
+   [
+    34.08,
+    "STYLE OF"
+   ],
+   [
+    34.46,
+    "*APPLE"
+   ],
+   [
+    34.68,
+    "TV"
+   ]
+  ],
+  "gaps": [
+   [
+    35.074,
+    35.133
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/g94_home",
+   "at": 31.799,
+   "until": 33.228,
+   "props": {
+    "at": 31.799,
+    "givesAt": 32.095,
+    "cleanAt": 32.428,
+    "quickAt": 32.928,
+    "homeAt": 33.228,
+    "styleAt": 34.062,
+    "appleAt": 34.428,
+    "until": 35.112,
+    "car": true
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "94/g94_home",
+   "at": 33.228,
+   "until": 35.112,
+   "props": {
+    "at": 31.799,
+    "givesAt": 32.095,
+    "cleanAt": 32.428,
+    "quickAt": 32.928,
+    "homeAt": 33.228,
+    "styleAt": 34.062,
+    "appleAt": 34.428,
+    "until": 35.112,
+    "car": true,
+    "full": true
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 34.883,
+ "sfx": [
+  [
+   32.095,
+   "remote-click-b",
+   1.0
+  ],
+  [
+   32.135,
+   "tv-power-blip",
+   1.0
+  ],
+  [
+   32.428,
+   "shimmer-sparkle-short",
+   1.0
+  ],
+  [
+   32.788,
+   "clawd-rumble",
+   0.989
+  ],
+  [
+   32.895,
+   "clawd-launch",
+   0.384
+  ],
+  [
+   33.168,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   33.228,
+   "pop-chip-in",
+   1.0
+  ],
+  [
+   33.258,
+   "clawd-fanfare",
+   0.393
+  ],
+  [
+   34.062,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   34.428,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   34.458,
+   "shimmer-bright-short",
+   1.0
+  ]
+ ]
+}

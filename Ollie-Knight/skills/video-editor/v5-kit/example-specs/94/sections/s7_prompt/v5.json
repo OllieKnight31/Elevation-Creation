@@ -1,0 +1,424 @@
+{
+ "name": "PROMPT.md dropped into ClaudeWin, TV model typed, coach Clawd puts the bloated TV on a treadmill diet",
+ "description": "clawd1211 v5 (g94_): PROMPT.md dropped into ClaudeWin, TV model typed, coach Clawd puts the bloated TV on a treadmill diet",
+ "face": [
+  {
+   "t0": 27.066,
+   "t1": 29.762,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 29.762,
+   "t1": 31.799,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    27.12,
+    "YOU OPEN"
+   ],
+   [
+    27.42,
+    "CLAUDE CODE"
+   ],
+   [
+    28.0,
+    "DROP IN"
+   ],
+   [
+    28.24,
+    "ONE"
+   ],
+   [
+    28.42,
+    "*PROMPT"
+   ],
+   [
+    28.66,
+    "AND YOUR"
+   ],
+   [
+    29.02,
+    "TV'S"
+   ],
+   [
+    29.34,
+    "*MODEL"
+   ],
+   [
+    29.78,
+    "IT STRIPS"
+   ],
+   [
+    30.08,
+    "OUT THE"
+   ],
+   [
+    30.32,
+    "*BLOAT"
+   ],
+   [
+    30.5,
+    "AND MAKES"
+   ],
+   [
+    30.78,
+    "THINGS SO"
+   ],
+   [
+    31.28,
+    "*SLOW"
+   ]
+  ],
+  "gaps": [
+   [
+    31.773,
+    31.799
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/claudewin",
+   "at": 27.066,
+   "until": 29.762,
+   "props": {
+    "x": 50,
+    "y": 240,
+    "w": 980,
+    "h": 590,
+    "at": 27.066,
+    "rise": true,
+    "zoom": 1.4,
+    "title": "Clean up my TV",
+    "chips": [],
+    "msgs": [
+     {
+      "id": "pr",
+      "kind": "attach",
+      "name": "PROMPT.md",
+      "at": 28.095
+     },
+     {
+      "id": "u1",
+      "kind": "user",
+      "text": "TV model:                                    ",
+      "lines": 1,
+      "from": "composer",
+      "at": 29.361
+     }
+    ],
+    "composer": {
+     "text": "TV model:",
+     "t0": 28.995,
+     "rate": 66,
+     "sendAt": 29.328
+    },
+    "actors": [
+     {
+      "id": "g94cw",
+      "u": 5.7,
+      "carry": [
+       {
+        "t0": 27.066,
+        "t1": 28.135,
+        "kind": "sheet",
+        "text": "PROMPT",
+        "w": 190,
+        "h": 76,
+        "drop": {
+         "at": 27.995,
+         "to": [
+          572,
+          227
+         ],
+         "dur": 0.13,
+         "scale": 0.35
+        }
+       }
+      ],
+      "track": [
+       {
+        "t0": 27.066,
+        "t1": 27.795,
+        "kind": "hold",
+        "to": [
+         90,
+         0,
+         "comp"
+        ],
+        "pose": "carry",
+        "mood": "excited"
+       },
+       {
+        "t0": 27.795,
+        "t1": 27.995,
+        "kind": "jump",
+        "from": [
+         90,
+         0,
+         "comp"
+        ],
+        "to": [
+         160,
+         0,
+         "comp"
+        ],
+        "h": 40
+       },
+       {
+        "t0": 27.995,
+        "t1": 28.395,
+        "kind": "hold",
+        "to": [
+         160,
+         0,
+         "comp"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 28.395,
+        "t1": 28.995,
+        "kind": "hold",
+        "to": [
+         160,
+         0,
+         "comp"
+        ],
+        "pose": "fistpump",
+        "dir": 1
+       },
+       {
+        "t0": 28.995,
+        "t1": 29.328,
+        "kind": "hold",
+        "to": [
+         160,
+         0,
+         "comp"
+        ],
+        "pose": "type",
+        "taps": [
+         28.995,
+         29.062,
+         29.129,
+         29.196
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 29.328,
+        "t1": 30.262,
+        "kind": "hold",
+        "to": [
+         160,
+         0,
+         "comp"
+        ],
+        "pose": "fistpump",
+        "dir": 1
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "94/g94_scrib",
+   "at": 29.145,
+   "until": 29.762,
+   "props": {
+    "marks": [
+     {
+      "at": 29.145,
+      "until": 29.361,
+      "x": 330,
+      "y": 687,
+      "w": 250,
+      "h": 44,
+      "color": "#0B1A20",
+      "draw": 0.12
+     },
+     {
+      "at": 29.528,
+      "until": 29.762,
+      "x": 664,
+      "y": 550,
+      "w": 276,
+      "h": 44,
+      "color": "#F5F7F6"
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "94/g94_v2_tread",
+   "at": 29.762,
+   "until": 31.778,
+   "props": {
+    "at": 29.762,
+    "until": 31.778,
+    "pops": [
+     29.828,
+     30.062,
+     30.295,
+     30.595,
+     30.762,
+     31.262
+    ]
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 30.999,
+ "sfx": [
+  [
+   27.066,
+   "pop-chip-in",
+   1.0
+  ],
+  [
+   27.795,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   27.995,
+   "drop-chip",
+   1.0
+  ],
+  [
+   28.395,
+   "clawd-yay",
+   0.18
+  ],
+  [
+   28.995,
+   "key-press-b",
+   1.0
+  ],
+  [
+   29.062,
+   "key-press-a",
+   1.0
+  ],
+  [
+   29.129,
+   "key-press-b",
+   1.0
+  ],
+  [
+   29.196,
+   "key-press-a",
+   1.0
+  ],
+  [
+   29.328,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   29.348,
+   "clawd-yay",
+   0.18
+  ],
+  [
+   29.728,
+   "clawd-spring",
+   0.771
+  ],
+  [
+   29.761,
+   "alert-ping",
+   1.0
+  ],
+  [
+   29.762,
+   "tv-power-blip",
+   1.0
+  ],
+  [
+   29.812,
+   "loading-soft",
+   0.961
+  ],
+  [
+   29.828,
+   "impact-light",
+   1.0
+  ],
+  [
+   29.995,
+   "alert-ping",
+   1.0
+  ],
+  [
+   30.062,
+   "impact-light",
+   1.0
+  ],
+  [
+   30.228,
+   "alert-ping",
+   1.0
+  ],
+  [
+   30.295,
+   "impact-light",
+   1.0
+  ],
+  [
+   30.528,
+   "alert-ping",
+   1.0
+  ],
+  [
+   30.595,
+   "impact-light",
+   1.0
+  ],
+  [
+   30.695,
+   "alert-ping",
+   1.0
+  ],
+  [
+   30.762,
+   "impact-light",
+   1.0
+  ],
+  [
+   31.195,
+   "alert-ping",
+   1.0
+  ],
+  [
+   31.262,
+   "impact-light",
+   1.0
+  ],
+  [
+   31.312,
+   "success-soft",
+   1.0
+  ],
+  [
+   31.362,
+   "clawd-yay",
+   0.285
+  ]
+ ]
+}

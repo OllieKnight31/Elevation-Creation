@@ -1,0 +1,162 @@
+{
+ "name": "Sunset, gift box FREE, the real repo grows out of it",
+ "description": "clawd1211 v1 (g94_): Sunset, gift box FREE, the real repo grows out of it",
+ "face": [
+  {
+   "t0": 19.699,
+   "t1": 20.959,
+   "mode": "full",
+   "z": 1.0
+  },
+  {
+   "t0": 20.959,
+   "t1": 23.232,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    19.78,
+    "BUT HERE'S"
+   ],
+   [
+    20.0,
+    "THE BIT"
+   ],
+   [
+    20.16,
+    "I *LIKE"
+   ],
+   [
+    20.42,
+    "THE MOST"
+   ],
+   [
+    21.06,
+    "THAT"
+   ],
+   [
+    21.14,
+    "*AFTERNOON"
+   ],
+   [
+    21.44,
+    "PROJECT IS"
+   ],
+   [
+    21.88,
+    "NOW"
+   ],
+   [
+    22.08,
+    "*FREE"
+   ],
+   [
+    22.36,
+    "AND IT'S"
+   ],
+   [
+    22.66,
+    "ON *GITHUB"
+   ]
+  ],
+  "gaps": [
+   [
+    23.121,
+    23.232
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/g94_gift",
+   "at": 20.959,
+   "until": 23.211,
+   "props": {
+    "at": 20.959,
+    "aftAt": 21.128,
+    "projAt": 21.428,
+    "freeAt": 22.062,
+    "andAt": 22.328,
+    "onAt": 22.628,
+    "ghAt": 22.795,
+    "until": 23.211
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 22.922,
+ "sfx": [
+  [
+   21.128,
+   "shimmer-bright-short",
+   1.0
+  ],
+  [
+   21.428,
+   "impact-heavy-soft",
+   1.0
+  ],
+  [
+   21.448,
+   "pop-high",
+   0.585
+  ],
+  [
+   21.748,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   21.948,
+   "clawd-land",
+   0.696
+  ],
+  [
+   22.062,
+   "stamp-thump",
+   1.0
+  ],
+  [
+   22.102,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   22.328,
+   "pop-large-in",
+   1.0
+  ],
+  [
+   22.348,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   22.588,
+   "clawd-land",
+   0.696
+  ],
+  [
+   22.628,
+   "appear-flip-quick",
+   1.0
+  ],
+  [
+   22.795,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   22.825,
+   "clawd-yay",
+   0.285
+  ]
+ ]
+}

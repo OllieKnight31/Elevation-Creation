@@ -1,0 +1,154 @@
+{
+ "name": "Stadium crowd",
+ "description": "Clawd-led v3 (option 3, clawd1211): split, the real post on a stadium big screen; Clawd poofs onto the pitch with a megaphone on 'And', points on 'post', highlight on 'actually', bellows on 'started this'. Full screen on 'has': the empty stadium fills from the front rows up as the scoreboard races on 'over 8.8', full house and 8.8M on 'million' (confetti, a wave), VIEWS on 'views' while he conducts and cheers.",
+ "face": [
+  {
+   "t0": 3.433,
+   "t1": 4.628,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 4.628,
+   "t1": 6.566,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    3.52,
+    "AND THE"
+   ],
+   [
+    3.7,
+    "*POST"
+   ],
+   [
+    3.88,
+    "THAT ACTUALLY"
+   ],
+   [
+    4.22,
+    "STARTED THIS"
+   ],
+   [
+    4.64,
+    "HAS OVER"
+   ],
+   [
+    4.94,
+    "*8.8"
+   ],
+   [
+    5.6,
+    "*MILLION"
+   ],
+   [
+    5.92,
+    "*VIEWS"
+   ]
+  ],
+  "gaps": [
+   [
+    6.273,
+    6.566
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v3_stadium",
+   "at": 3.433,
+   "until": 6.545,
+   "sfx": false,
+   "props": {
+    "andAt": 3.495,
+    "postAt": 3.695,
+    "hiAt": 3.995,
+    "strikeAt": 4.195,
+    "thisAt": 4.462,
+    "hopAt": 4.628,
+    "igniteAt": 4.728,
+    "launchAt": 4.928,
+    "pointAt": 4.928,
+    "millionAt": 5.595,
+    "viewsAt": 5.895,
+    "at": 3.433,
+    "until": 6.545
+   }
+  }
+ ],
+ "posterAt": 5.795,
+ "sfx": [
+  [
+   3.495,
+   "clawd-poof",
+   0.4
+  ],
+  [
+   3.695,
+   "pluck-chip",
+   0.4
+  ],
+  [
+   3.995,
+   "pen-highlighter",
+   0.4
+  ],
+  [
+   4.195,
+   "alarm-soft",
+   0.3
+  ],
+  [
+   4.195,
+   "clawd-grr",
+   0.3
+  ],
+  [
+   4.628,
+   "whoosh-cam-medium",
+   0.35
+  ],
+  [
+   4.728,
+   "count-up-1s",
+   0.35
+  ],
+  [
+   4.928,
+   "riser-1s",
+   0.25
+  ],
+  [
+   5.595,
+   "clawd-fanfare",
+   0.4
+  ],
+  [
+   5.595,
+   "number-land",
+   0.45
+  ],
+  [
+   5.635,
+   "shimmer-bright-short",
+   0.3
+  ],
+  [
+   5.895,
+   "data-number-land",
+   0.45
+  ],
+  [
+   5.925,
+   "clawd-yay",
+   0.35
+  ]
+ ]
+}

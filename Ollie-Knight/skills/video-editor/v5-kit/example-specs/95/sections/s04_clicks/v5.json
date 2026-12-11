@@ -1,0 +1,877 @@
+{
+ "name": "s04_clicks v5: v5 RC car remix",
+ "description": "pw_ VARIANTS_1211 v5: v5 RC car remix (reels/95/pw_var/make_pw.py)",
+ "posterAt": 20.565,
+ "face": [
+  {
+   "t0": 17.865,
+   "t1": 19.328,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 19.328,
+   "t1": 20.895,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 20.895,
+   "t1": 20.898,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 20.898,
+   "t1": 23.265,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    17.895,
+    "IT *CLICKS"
+   ],
+   [
+    18.362,
+    "*TYPES INTO"
+   ],
+   [
+    18.828,
+    "*FORMS"
+   ],
+   [
+    19.328,
+    "*SCROLLS PAGES"
+   ],
+   [
+    19.728,
+    "AND *HOPS"
+   ],
+   [
+    20.062,
+    "BETWEEN SITES"
+   ],
+   [
+    20.895,
+    "SO ANY JOB"
+   ],
+   [
+    21.328,
+    "YOU NORMALLY DO"
+   ],
+   [
+    21.795,
+    "BY"
+   ],
+   [
+    21.928,
+    "*HAND"
+   ],
+   [
+    22.162,
+    "IT CAN TAKE"
+   ],
+   [
+    22.528,
+    "THAT OFF YOUR"
+   ],
+   [
+    22.895,
+    "*PLATE"
+   ]
+  ],
+  "gaps": [
+   [
+    19.09,
+    19.328
+   ],
+   [
+    20.65,
+    20.895
+   ],
+   [
+    23.19,
+    24.265
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   17.865,
+   "clawd-rumble",
+   0.989
+  ],
+  [
+   17.995,
+   "punch-thud",
+   0.234
+  ],
+  [
+   18.265,
+   "clawd-spring",
+   0.771
+  ],
+  [
+   18.362,
+   "clawd-rumble",
+   0.989
+  ],
+  [
+   18.828,
+   "clawd-land",
+   0.696
+  ],
+  [
+   19.328,
+   "clawd-rumble",
+   1.0
+  ],
+  [
+   19.728,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   19.795,
+   "success-soft",
+   1.0
+  ],
+  [
+   19.928,
+   "clawd-launch",
+   0.384
+  ],
+  [
+   20.335,
+   "clawd-land",
+   1.0
+  ],
+  [
+   20.695,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   20.728,
+   "success-soft",
+   1.0
+  ],
+  [
+   21.195,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   21.928,
+   "clawd-grr",
+   0.46
+  ],
+  [
+   22.362,
+   "paper-slide-b",
+   1.0
+  ],
+  [
+   22.662,
+   "clawd-rumble",
+   1.0
+  ],
+  [
+   22.862,
+   "lock-click-b",
+   0.903
+  ],
+  [
+   22.895,
+   "shimmer-sparkle-short",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/pw_v5_rc",
+   "at": 17.865,
+   "until": 19.328,
+   "props": {
+    "scene": "site",
+    "at": 17.865,
+    "until": 19.328,
+    "site": {
+     "x": 50,
+     "y": 240,
+     "w": 980,
+     "h": 590,
+     "zoom": 1,
+     "at": 17.865,
+     "enter": "cut",
+     "chip": {
+      "logo": "playwright",
+      "name": "Playwright",
+      "at": 0
+     },
+     "brand": {
+      "name": "Brambleworth Supplies",
+      "mono": "B",
+      "color": "#24406B",
+      "host": "brambleworth.co.uk"
+     },
+     "url": [
+      [
+       17.865,
+       "brambleworth.co.uk"
+      ],
+      [
+       18.265,
+       "brambleworth.co.uk/quote"
+      ]
+     ],
+     "home": {
+      "until": 18.265,
+      "sub": "Boxes and packaging, delivered",
+      "btn": "Request a quote",
+      "pressAt": 17.995
+     },
+     "form": {
+      "fields": [
+       {
+        "label": "Supplier",
+        "value": "Brambleworth Supplies",
+        "t0": 18.362,
+        "t1": 18.748
+       },
+       {
+        "label": "Quantity",
+        "value": "500 boxes",
+        "t0": 18.828,
+        "t1": 19.028
+       },
+       {
+        "label": "Box size",
+        "value": "Medium, 40 x 30 cm"
+       }
+      ]
+     },
+     "ripples": [
+      {
+       "at": 17.995,
+       "x": 200,
+       "y": 358
+      }
+     ]
+    },
+    "car": {
+     "w": 120,
+     "path": [
+      [
+       17.865,
+       120,
+       720
+      ],
+      [
+       17.955,
+       120,
+       720
+      ],
+      [
+       17.995,
+       196,
+       720
+      ],
+      [
+       18.265,
+       196,
+       720
+      ],
+      [
+       18.362,
+       182,
+       515
+      ],
+      [
+       18.748,
+       623,
+       515
+      ],
+      [
+       18.828,
+       182,
+       667
+      ],
+      [
+       19.028,
+       372,
+       667
+      ]
+     ],
+     "hops": [
+      [
+       18.265,
+       18.362,
+       120
+      ],
+      [
+       18.748,
+       18.828,
+       60
+      ]
+     ],
+     "title": null
+    },
+    "remote": [
+     975,
+     798,
+     4
+    ],
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 5,
+      "track": [
+       {
+        "t0": 17.865,
+        "t1": 17.995,
+        "kind": "hold",
+        "to": [
+         900,
+         800,
+         "card"
+        ],
+        "mood": "excited",
+        "dir": -1
+       },
+       {
+        "t0": 17.995,
+        "t1": 18.362,
+        "kind": "hold",
+        "to": [
+         900,
+         800,
+         "card"
+        ],
+        "pose": "fistpump",
+        "dir": -1
+       },
+       {
+        "t0": 18.362,
+        "t1": 19.328,
+        "kind": "hold",
+        "to": [
+         900,
+         800,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": -1
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/pw_v5_rc",
+   "at": 19.328,
+   "until": 20.895,
+   "props": {
+    "scene": "jump",
+    "at": 19.328,
+    "until": 20.895,
+    "box": [
+     35,
+     220,
+     1010,
+     1250
+    ],
+    "sites": [
+     {
+      "x": 35,
+      "y": 230,
+      "w": 765,
+      "h": 520,
+      "zoom": 0.9,
+      "at": 19.328,
+      "enter": "cut",
+      "chip": {
+       "logo": "playwright",
+       "name": "Playwright",
+       "at": 0
+      },
+      "brand": {
+       "name": "Brambleworth Supplies",
+       "mono": "B",
+       "color": "#24406B",
+       "host": "brambleworth.co.uk"
+      },
+      "url": "brambleworth.co.uk/quote",
+      "form": {
+       "fields": [
+        {
+         "label": "Supplier",
+         "value": "Brambleworth Supplies",
+         "t0": 18.362,
+         "t1": 18.748
+        },
+        {
+         "label": "Quantity",
+         "value": "500 boxes",
+         "t0": 18.828,
+         "t1": 19.028
+        },
+        {
+         "label": "Box size",
+         "value": "Medium, 40 x 30 cm"
+        }
+       ],
+       "scroll": {
+        "at": 19.328,
+        "dur": 0.36,
+        "by": 250
+       },
+       "pressAt": 19.728,
+       "sent": 19.795
+      },
+      "ripples": [
+       {
+        "at": 19.728,
+        "x": 288,
+        "y": 329
+       }
+      ]
+     },
+     {
+      "x": 35,
+      "y": 800,
+      "w": 765,
+      "h": 540,
+      "zoom": 0.9,
+      "at": 19.328,
+      "chip": {
+       "logo": "playwright",
+       "name": "Playwright",
+       "at": 0
+      },
+      "brand": {
+       "name": "Tidewell Trading",
+       "mono": "T",
+       "color": "#6B2D5C",
+       "host": "tidewelltrading.co.uk"
+      },
+      "url": "tidewelltrading.co.uk/quote",
+      "form": {
+       "fields": [
+        {
+         "label": "Supplier",
+         "value": "Tidewell Trading",
+         "t0": 20.335,
+         "t1": 20.475
+        },
+        {
+         "label": "Quantity",
+         "value": "500 boxes",
+         "t0": 20.535,
+         "t1": 20.635
+        }
+       ],
+       "pressAt": 20.695,
+       "sent": 20.728
+      },
+      "ripples": [
+       {
+        "at": 20.695,
+        "x": 288,
+        "y": 418
+       }
+      ]
+     }
+    ],
+    "car": {
+     "w": 140,
+     "path": [
+      [
+       19.328,
+       735,
+       720
+      ],
+      [
+       19.688,
+       735,
+       380
+      ],
+      [
+       19.708,
+       323,
+       600
+      ],
+      [
+       19.928,
+       323,
+       600
+      ],
+      [
+       20.335,
+       161,
+       994
+      ],
+      [
+       20.475,
+       478,
+       994
+      ],
+      [
+       20.535,
+       161,
+       1130
+      ],
+      [
+       20.635,
+       341,
+       1130
+      ],
+      [
+       20.665,
+       323,
+       1250
+      ]
+     ],
+     "tilt": [
+      [
+       19.328,
+       -90
+      ],
+      [
+       19.688,
+       -90
+      ],
+      [
+       19.748,
+       0
+      ],
+      [
+       19.928,
+       0
+      ],
+      [
+       20.048,
+       20
+      ],
+      [
+       20.335,
+       0
+      ]
+     ],
+     "hops": [
+      [
+       19.688,
+       19.728,
+       90
+      ],
+      [
+       19.928,
+       20.335,
+       170
+      ],
+      [
+       20.475,
+       20.535,
+       50
+      ],
+      [
+       20.635,
+       20.695,
+       40
+      ]
+     ]
+    },
+    "ledge": [
+     805,
+     790,
+     240
+    ],
+    "remote": [
+     1000,
+     790,
+     5
+    ],
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 8,
+      "track": [
+       {
+        "t0": 19.328,
+        "t1": 19.728,
+        "kind": "hold",
+        "to": [
+         920,
+         790,
+         "card"
+        ],
+        "pose": "press",
+        "mood": "excited",
+        "dir": -1
+       },
+       {
+        "t0": 19.728,
+        "t1": 19.928,
+        "kind": "hold",
+        "to": [
+         920,
+         790,
+         "card"
+        ],
+        "pose": "fistpump",
+        "dir": -1
+       },
+       {
+        "t0": 19.928,
+        "t1": 20.695,
+        "kind": "hold",
+        "to": [
+         920,
+         790,
+         "card"
+        ],
+        "mood": "wide",
+        "emote": "exclaim",
+        "dir": -1
+       },
+       {
+        "t0": 20.695,
+        "t1": 20.995,
+        "kind": "hold",
+        "to": [
+         920,
+         790,
+         "card"
+        ],
+        "pose": "hooray"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/pw_v5_rc",
+   "at": 20.895,
+   "until": 22.162,
+   "props": {
+    "scene": "hand",
+    "at": 20.895,
+    "until": 22.162,
+    "handAt": 21.928,
+    "car": {
+     "w": 300,
+     "path": [
+      [
+       20.895,
+       820,
+       770
+      ],
+      [
+       22.162,
+       440,
+       770
+      ]
+     ],
+     "title": "Quote request"
+    },
+    "remote": [
+     300,
+     770,
+     6
+    ],
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 6,
+      "track": [
+       {
+        "t0": 20.895,
+        "t1": 21.928,
+        "kind": "hold",
+        "to": [
+         150,
+         770,
+         "card"
+        ],
+        "pose": "tapfoot",
+        "dir": 1
+       },
+       {
+        "t0": 21.928,
+        "t1": 22.262,
+        "kind": "hold",
+        "to": [
+         150,
+         770,
+         "card"
+        ],
+        "pose": "facepalm",
+        "dir": 1
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/pw_v5_rc",
+   "at": 22.162,
+   "until": 23.244,
+   "props": {
+    "scene": "plate",
+    "at": 22.162,
+    "until": 23.244,
+    "notes": [
+     "Quote supplier A",
+     "Quote supplier B",
+     "Compare prices"
+    ],
+    "note": {
+     "w": 400,
+     "h": 88,
+     "f": 36
+    },
+    "plateX": 280,
+    "plateY": 790,
+    "plateW": 440,
+    "takeAt": 22.362,
+    "offAt": 22.662,
+    "doorAt": 22.862,
+    "plateAt": 22.895,
+    "garage": [
+     760,
+     540,
+     250,
+     250
+    ],
+    "car": {
+     "w": 240,
+     "path": [
+      [
+       22.162,
+       600,
+       790
+      ],
+      [
+       22.662,
+       600,
+       790
+      ],
+      [
+       22.862,
+       885,
+       790
+      ]
+     ],
+     "title": null
+    },
+    "remote": [
+     990,
+     470,
+     4
+    ],
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 6,
+      "track": [
+       {
+        "t0": 22.162,
+        "t1": 22.362,
+        "kind": "hold",
+        "to": [
+         895,
+         470,
+         "card"
+        ],
+        "mood": "excited",
+        "emote": "exclaim",
+        "dir": -1
+       },
+       {
+        "t0": 22.362,
+        "t1": 22.662,
+        "kind": "hold",
+        "to": [
+         895,
+         470,
+         "card"
+        ],
+        "pose": "press",
+        "dir": -1
+       },
+       {
+        "t0": 22.662,
+        "t1": 22.895,
+        "kind": "hold",
+        "to": [
+         895,
+         470,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": -1
+       },
+       {
+        "t0": 22.895,
+        "t1": 23.565,
+        "kind": "hold",
+        "to": [
+         895,
+         470,
+         "card"
+        ],
+        "pose": "hooray"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  }
+ ]
+}

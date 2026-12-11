@@ -1,0 +1,219 @@
+{
+ "name": "Giant sticky note",
+ "description": "Clawd-led v4 (picks re-staged, clawd1211): full screen on a wall sized sticky note reading 'TV model no.'; Clawd slides in on 'One' with a marker taller than him, points on 'guy', runs along under it scribbling the illegible code on 'typed', fist pump on 'single'. Split on 'into': the pocket sized note surfs into the designed Claude Code window with Clawd riding it and docks as the only message on 'Claude'; he hops down for a fist pump on 'Code'; 'model number' ringed; the little TV pops in on 'parents'' and he clicks it on with a remote on 'TV'; he dusts his hands on 'that's it'.",
+ "face": [
+  {
+   "t0": 6.566,
+   "t1": 7.995,
+   "mode": "screen"
+  },
+  {
+   "t0": 7.995,
+   "t1": 8.833,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 8.833,
+   "t1": 10.499,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 10.499,
+   "t1": 11.132,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    6.566,
+    "ONE GUY"
+   ],
+   [
+    6.84,
+    "ON X TYPED"
+   ],
+   [
+    7.34,
+    "A *SINGLE"
+   ],
+   [
+    7.82,
+    "THING INTO"
+   ],
+   [
+    8.2,
+    "CLAUDE CODE"
+   ],
+   [
+    8.94,
+    "THE *MODEL"
+   ],
+   [
+    9.16,
+    "NUMBER OF"
+   ],
+   [
+    9.52,
+    "HIS"
+   ],
+   [
+    9.66,
+    "*PARENTS'"
+   ],
+   [
+    10.18,
+    "TV"
+   ],
+   [
+    10.62,
+    "AND THAT'S"
+   ],
+   [
+    10.92,
+    "IT"
+   ]
+  ],
+  "gaps": [
+   [
+    10.323,
+    10.62
+   ],
+   [
+    11.11,
+    11.132
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v4_note",
+   "at": 6.566,
+   "until": 11.111,
+   "sfx": false,
+   "props": {
+    "inAt": 6.628,
+    "noteAt": 6.695,
+    "xAt": 6.828,
+    "writeAt": 7.095,
+    "singleAt": 7.528,
+    "thingAt": 7.795,
+    "throwAt": 7.995,
+    "landAt": 8.195,
+    "codeAt": 8.462,
+    "turnAt": 8.828,
+    "modelAt": 8.995,
+    "numberAt": 9.128,
+    "frameAt": 9.628,
+    "tvAt": 10.162,
+    "windAt": 10.495,
+    "dustAt": 10.628,
+    "itAt": 10.895,
+    "label": "TV model no.",
+    "msgHead": "My parents' TV:",
+    "at": 6.566,
+    "until": 11.111
+   }
+  }
+ ],
+ "posterAt": 9.295,
+ "sfx": [
+  [
+   6.566,
+   "swish-slide-light",
+   0.3
+  ],
+  [
+   6.628,
+   "clawd-land",
+   0.3
+  ],
+  [
+   6.695,
+   "clawd-yay",
+   0.25
+  ],
+  [
+   7.095,
+   "marker-draw-short",
+   0.45
+  ],
+  [
+   7.295,
+   "marker-draw-short",
+   0.4
+  ],
+  [
+   7.528,
+   "pluck-chip",
+   0.4
+  ],
+  [
+   7.995,
+   "whoosh-fast-airy",
+   0.4
+  ],
+  [
+   8.195,
+   "drop-chip",
+   0.4
+  ],
+  [
+   8.215,
+   "notify-in",
+   0.3
+  ],
+  [
+   8.462,
+   "success-soft",
+   0.3
+  ],
+  [
+   8.995,
+   "marker-ring-draw",
+   0.4
+  ],
+  [
+   9.628,
+   "pop-chip-in",
+   0.4
+  ],
+  [
+   10.162,
+   "remote-click-a",
+   0.45
+  ],
+  [
+   10.192,
+   "tv-power-blip",
+   0.45
+  ],
+  [
+   10.628,
+   "clawd-cloth",
+   0.35
+  ],
+  [
+   10.758,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   10.895,
+   "clawd-poof",
+   0.25
+  ],
+  [
+   10.915,
+   "shimmer-sparkle-short",
+   0.3
+  ]
+ ]
+}

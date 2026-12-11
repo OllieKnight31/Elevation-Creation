@@ -1,0 +1,291 @@
+{
+ "name": "v2 clawd-led: option 2: treasure map + unplugged / giant SKIP button + builder",
+ "description": "clawd1211 v2 (w94_): skip then builder",
+ "face": [
+  {
+   "t0": 15.499,
+   "t1": 18.22,
+   "mode": "screen"
+  },
+  {
+   "t0": 18.22,
+   "t1": 19.699,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    15.54,
+    "IT GOT"
+   ],
+   [
+    15.78,
+    "RID OF"
+   ],
+   [
+    15.94,
+    "THE *SPONSORED"
+   ],
+   [
+    16.26,
+    "AD THAT"
+   ],
+   [
+    16.58,
+    "YOU HAD"
+   ],
+   [
+    16.76,
+    "TO SIT"
+   ],
+   [
+    17.0,
+    "THROUGH BEFORE"
+   ],
+   [
+    17.54,
+    "*NETFLIX"
+   ],
+   [
+    18.278,
+    "WROTE HIM"
+   ],
+   [
+    18.54,
+    "A WHOLE"
+   ],
+   [
+    18.94,
+    "NEW"
+   ],
+   [
+    19.12,
+    "*HOME"
+   ],
+   [
+    19.3,
+    "SCREEN"
+   ]
+  ],
+  "gaps": [
+   [
+    18.004,
+    18.278
+   ],
+   [
+    19.692,
+    19.699
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "94/w94_v2_unplug",
+     "at": 12.98,
+     "props": {
+      "at": 12.98,
+      "runAt": 13.06,
+      "runEnd": 13.98,
+      "appsAt": 14.0,
+      "nobodyAt": 14.3,
+      "askedAt": 14.9,
+      "full": false,
+      "out": 15.499
+     }
+    }
+   ],
+   "until": 15.799,
+   "tout": {
+    "kind": "push",
+    "at": 15.499,
+    "dur": 0.3,
+    "clip": true
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/w94_v2_skip",
+   "at": 15.499,
+   "until": 18.22,
+   "tin": {
+    "kind": "push",
+    "at": 15.499,
+    "dur": 0.3,
+    "clip": true
+   },
+   "props": {
+    "at": 15.499,
+    "gotAt": 15.62,
+    "ridAt": 15.76,
+    "sponsAt": 16.06,
+    "adAt": 16.24,
+    "sitAt": 16.84,
+    "leapAt": 17.0,
+    "bootAt": 17.2,
+    "nfAt": 17.52,
+    "full": true
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/w94_v2_builder",
+   "at": 18.22,
+   "until": 19.699,
+   "props": {
+    "at": 18.22,
+    "drops": [
+     18.22,
+     18.66,
+     18.92,
+     19.1,
+     19.28
+    ],
+    "full": false
+   }
+  }
+ ],
+ "posterAt": 16.3,
+ "sfx": [
+  [
+   15.62,
+   "clawd-jump",
+   0.3
+  ],
+  [
+   15.76,
+   "punch-thud",
+   0.4
+  ],
+  [
+   15.78,
+   "denied-digital",
+   0.3
+  ],
+  [
+   16.06,
+   "marker-ring-draw",
+   0.3
+  ],
+  [
+   16.24,
+   "denied-soft",
+   0.25
+  ],
+  [
+   16.36,
+   "denied-soft",
+   0.25
+  ],
+  [
+   16.6,
+   "denied-soft",
+   0.25
+  ],
+  [
+   16.84,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   17.0,
+   "clawd-spring",
+   0.3
+  ],
+  [
+   17.2,
+   "impact-heavy-soft",
+   0.5
+  ],
+  [
+   17.21,
+   "breach-glitch",
+   0.35
+  ],
+  [
+   17.52,
+   "tv-power-on",
+   0.4
+  ],
+  [
+   17.54,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   18.02,
+   "swish-quick",
+   0.25
+  ],
+  [
+   18.22,
+   "impact-soft",
+   0.35
+  ],
+  [
+   18.46,
+   "swish-quick",
+   0.25
+  ],
+  [
+   18.66,
+   "impact-soft",
+   0.35
+  ],
+  [
+   18.720000000000002,
+   "swish-quick",
+   0.25
+  ],
+  [
+   18.900000000000002,
+   "swish-quick",
+   0.25
+  ],
+  [
+   18.92,
+   "impact-soft",
+   0.35
+  ],
+  [
+   19.080000000000002,
+   "swish-quick",
+   0.25
+  ],
+  [
+   19.1,
+   "impact-soft",
+   0.35
+  ],
+  [
+   19.1,
+   "success-soft",
+   0.35
+  ],
+  [
+   19.28,
+   "impact-soft",
+   0.35
+  ],
+  [
+   19.28,
+   "shimmer-sparkle-short",
+   0.35
+  ],
+  [
+   19.3,
+   "clawd-yay",
+   0.3
+  ]
+ ]
+}

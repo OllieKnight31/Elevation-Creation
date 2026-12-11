@@ -1,0 +1,275 @@
+{
+ "face": [
+  {
+   "t0": 42.094,
+   "t1": 43.877,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "secure"
+  ]
+ },
+ "name": "clawd9294 v2 s9_secure",
+ "description": "PADLOCKED PARCEL: SECURE fills the padlock, the trio carries the locked parcel into the DM, it pops open on all",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/r92_v2_site",
+     "at": 40.795,
+     "until": 42.094,
+     "props": {
+      "at": 40.795,
+      "until": 42.094,
+      "scene": "lab",
+      "tubes": [
+       {
+        "x": 400,
+        "dripAt": 38.395
+       },
+       {
+        "x": 570,
+        "dripAt": 38.762
+       },
+       {
+        "x": 740,
+        "dripAt": 39.228
+       },
+       {
+        "x": 910,
+        "dripAt": 39.528,
+        "boilAt": 39.795,
+        "bad": true
+       }
+      ],
+      "rack": {
+       "x0": 330,
+       "x1": 960
+      },
+      "th": 150,
+      "hero": {
+       "kind": "raptor",
+       "u": 8,
+       "track": [
+        {
+         "t0": 40.795,
+         "t1": 41.795,
+         "kind": "hold",
+         "to": [
+          190,
+          790,
+          "card"
+         ],
+         "mood": "happy"
+        },
+        {
+         "t0": 41.795,
+         "t1": 42.494,
+         "kind": "hold",
+         "to": [
+          190,
+          790,
+          "card"
+         ],
+         "pose": "fistpump",
+         "dir": 1
+        }
+       ],
+       "held": [
+        [
+         0,
+         "pen"
+        ]
+       ],
+       "arms": [
+        [
+         0,
+         "fwd"
+        ],
+        [
+         41.795,
+         ""
+        ]
+       ]
+      },
+      "pad": {
+       "at": 40.795,
+       "x": 330,
+       "y": 284,
+       "w": 540,
+       "h": 500,
+       "writeAt": 39.795,
+       "signAt": 41.628,
+       "signDur": 0.3,
+       "tickAt": 41.795,
+       "line1": "Upgrade log4j",
+       "line2": "2.14.1 \u2192 2.25.4"
+      }
+     },
+     "sfx": false
+    }
+   ],
+   "until": 42.094
+  },
+  {
+   "type": "custom",
+   "name": "92/c92_v2_parcel",
+   "at": 42.094,
+   "until": 43.877,
+   "props": {
+    "at": 42.094,
+    "out": 44.877,
+    "typeAt": 42.4,
+    "letterDt": 0.066,
+    "sendAt": 42.76,
+    "liftAt": [
+     42.86,
+     43.02
+    ],
+    "cutAt": 43.13,
+    "march": [
+     43.13,
+     43.27
+    ],
+    "throwAt": 43.32,
+    "landAt": 43.42,
+    "openAt": 43.42,
+    "chips": [
+     43.52,
+     43.6,
+     43.67
+    ],
+    "cheerAt": 43.67,
+    "bg": "#3B1D12"
+   }
+  }
+ ],
+ "sfx": [
+  [
+   42.1,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   42.4,
+   "key-press-a",
+   0.3
+  ],
+  [
+   42.466,
+   "key-press-b",
+   0.3
+  ],
+  [
+   42.532,
+   "key-press-a",
+   0.3
+  ],
+  [
+   42.598,
+   "key-press-b",
+   0.3
+  ],
+  [
+   42.664,
+   "key-press-a",
+   0.3
+  ],
+  [
+   42.73,
+   "key-press-b",
+   0.3
+  ],
+  [
+   42.76,
+   "lock-heavy",
+   0.45
+  ],
+  [
+   42.78,
+   "clawd-jump",
+   0.3
+  ],
+  [
+   42.78,
+   "clawd-yay",
+   0.25
+  ],
+  [
+   42.92,
+   "clawd-land",
+   0.35
+  ],
+  [
+   42.96,
+   "clawd-grr",
+   0.25
+  ],
+  [
+   43.13,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   43.14,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   43.28,
+   "clawd-grr",
+   0.2
+  ],
+  [
+   43.32,
+   "swish-quick",
+   0.3
+  ],
+  [
+   43.42,
+   "unlock-key",
+   0.45
+  ],
+  [
+   43.48,
+   "notify-in",
+   0.45
+  ],
+  [
+   43.52,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.6,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.67,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   43.67,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.68,
+   "shimmer-sparkle-short",
+   0.25
+  ]
+ ],
+ "posterAt": 43.6
+}

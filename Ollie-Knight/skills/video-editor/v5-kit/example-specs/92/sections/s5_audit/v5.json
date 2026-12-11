@@ -1,0 +1,232 @@
+{
+  "face": [
+    {
+      "t0": 21.063,
+      "t1": 23.45,
+      "mode": "split",
+      "z": 1.0
+    },
+    {
+      "t0": 23.45,
+      "t1": 24.696,
+      "mode": "screen"
+    }
+  ],
+  "captions": {
+    "mode": "auto",
+    "keywords": [
+      "security",
+      "agents",
+      "weak"
+    ]
+  },
+  "name": "clawd1211 v5 s5_audit",
+  "description": "clawd1211 v5: DETECTIVES (bowling set): real security-audit-skill window, three detectives sweep the code wall and stand a pin on every weak spot",
+  "autoSfx": false,
+  "bed": false,
+  "items": [
+    {
+      "type": "group",
+      "carry": true,
+      "sfx": false,
+      "items": [
+        {
+          "type": "custom",
+          "name": "92/a92_v5_tape",
+          "at": 16.563,
+          "until": 21.363,
+          "props": {
+            "at": 16.563,
+            "runAt": 16.66,
+            "scanAt": 17.1,
+            "pagesAt": 17.68,
+            "warnAt": 18.18,
+            "noiseAt": 18.94,
+            "ideaAt": 19.8,
+            "whichAt": 20.08,
+            "rightAt": 20.48,
+            "wrongAt": 20.84
+          }
+        }
+      ],
+      "until": 21.063
+    },
+    {
+      "type": "custom",
+      "name": "92/a92_audit",
+      "at": 21.063,
+      "until": 24.996,
+      "props": {
+        "at": 21.063,
+        "wallAt": 22.45,
+        "secondAt": 21.1,
+        "secAt": 21.68,
+        "auditAt": 22.03,
+        "agentsAt": 22.46,
+        "goAt": 22.95,
+        "flags": [
+          23.7,
+          23.84,
+          24.1,
+          24.26,
+          24.38
+        ],
+        "outAt": 24.8,
+        "freshAt": 24.86,
+        "bounceAt": 25.14,
+        "knocksA": [
+          [
+            25.84,
+            0,
+            -1
+          ],
+          [
+            26.2,
+            3,
+            1
+          ],
+          [
+            26.64,
+            1,
+            1
+          ],
+          [
+            27.14,
+            1,
+            1
+          ]
+        ],
+        "knocksB": [
+          [
+            25.98,
+            4,
+            1
+          ],
+          [
+            26.46,
+            2,
+            1
+          ]
+        ],
+        "surviveAt": 27.14,
+        "realAt": 27.89,
+        "worthAt": 28.43,
+        "fixAt": 28.79,
+        "mark": "pin"
+      }
+    }
+  ],
+  "sfx": [
+    [
+      21.07,
+      "clawd-poof",
+      0.35
+    ],
+    [
+      21.15,
+      "clawd-jump",
+      0.25
+    ],
+    [
+      21.43,
+      "clawd-land",
+      0.3
+    ],
+    [
+      21.68,
+      "click-soft",
+      0.35
+    ],
+    [
+      22.03,
+      "marker-draw-short",
+      0.35
+    ],
+    [
+      22.06,
+      "shimmer-sparkle-short",
+      0.25
+    ],
+    [
+      22.46,
+      "clawd-poof",
+      0.3
+    ],
+    [
+      22.53,
+      "pop-chip-in",
+      0.25
+    ],
+    [
+      22.6,
+      "clawd-poof",
+      0.25
+    ],
+    [
+      22.95,
+      "click-soft",
+      0.35
+    ],
+    [
+      23.0,
+      "radar-sweep",
+      0.22
+    ],
+    [
+      23.54,
+      "swish-quick",
+      0.22
+    ],
+    [
+      23.68,
+      "swish-quick",
+      0.22
+    ],
+    [
+      23.7,
+      "drop-chip",
+      0.38
+    ],
+    [
+      23.7,
+      "ping-found",
+      0.25
+    ],
+    [
+      23.84,
+      "pluck-chip",
+      0.38
+    ],
+    [
+      23.94,
+      "swish-quick",
+      0.22
+    ],
+    [
+      24.1,
+      "drop-chip",
+      0.38
+    ],
+    [
+      24.1,
+      "swish-quick",
+      0.22
+    ],
+    [
+      24.22,
+      "swish-quick",
+      0.22
+    ],
+    [
+      24.26,
+      "pluck-chip",
+      0.38
+    ],
+    [
+      24.38,
+      "drop-chip",
+      0.38
+    ]
+  ],
+  "posterAt": 24.45
+}

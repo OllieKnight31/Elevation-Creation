@@ -1,0 +1,213 @@
+{
+ "name": "Paper plane",
+ "description": "Clawd-led v5 (remix, clawd1211): the designed Claude Code window; Clawd poofs onto the composer on 'One' with a note reading 'TV model no.', scribbles the illegible code on 'typed', holds up the single note on 'single', folds it into a paper plane on 'thing', launches it on 'into' and it loops in to land as the only message on 'Claude'; fist pump on 'Code'; 'model number' ringed. Full screen on 'parents'': the living room and the parents' TV, dark, switching on on 'TV'; he dusts his hands on 'that's it'.",
+ "face": [
+  {
+   "t0": 6.566,
+   "t1": 8.833,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 8.833,
+   "t1": 9.628,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 9.628,
+   "t1": 11.132,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    6.566,
+    "ONE GUY"
+   ],
+   [
+    6.84,
+    "ON X TYPED"
+   ],
+   [
+    7.34,
+    "A *SINGLE"
+   ],
+   [
+    7.82,
+    "THING INTO"
+   ],
+   [
+    8.2,
+    "CLAUDE CODE"
+   ],
+   [
+    8.94,
+    "THE *MODEL"
+   ],
+   [
+    9.16,
+    "NUMBER OF"
+   ],
+   [
+    9.52,
+    "HIS"
+   ],
+   [
+    9.66,
+    "*PARENTS'"
+   ],
+   [
+    10.18,
+    "TV"
+   ],
+   [
+    10.62,
+    "AND THAT'S"
+   ],
+   [
+    10.92,
+    "IT"
+   ]
+  ],
+  "gaps": [
+   [
+    10.323,
+    10.62
+   ],
+   [
+    11.11,
+    11.132
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v5_plane",
+   "at": 6.566,
+   "until": 11.111,
+   "sfx": false,
+   "props": {
+    "inAt": 6.628,
+    "noteAt": 6.695,
+    "xAt": 6.828,
+    "writeAt": 7.095,
+    "singleAt": 7.528,
+    "thingAt": 7.795,
+    "throwAt": 7.995,
+    "landAt": 8.195,
+    "codeAt": 8.462,
+    "turnAt": 8.828,
+    "modelAt": 8.995,
+    "numberAt": 9.128,
+    "frameAt": 9.628,
+    "tvAt": 10.162,
+    "windAt": 10.495,
+    "dustAt": 10.628,
+    "itAt": 10.895,
+    "label": "TV model no.",
+    "msgHead": "My parents' TV:",
+    "at": 6.566,
+    "until": 11.111
+   }
+  }
+ ],
+ "posterAt": 9.295,
+ "sfx": [
+  [
+   6.566,
+   "appear-flip-quick",
+   0.3
+  ],
+  [
+   6.628,
+   "clawd-poof",
+   0.4
+  ],
+  [
+   6.695,
+   "paper-slide-a",
+   0.35
+  ],
+  [
+   7.095,
+   "marker-draw-short",
+   0.35
+  ],
+  [
+   7.315,
+   "marker-draw-short",
+   0.3
+  ],
+  [
+   7.528,
+   "pluck-chip",
+   0.4
+  ],
+  [
+   7.795,
+   "paper-flip",
+   0.45
+  ],
+  [
+   7.995,
+   "whoosh-fast-airy",
+   0.45
+  ],
+  [
+   8.195,
+   "paper-slide-b",
+   0.4
+  ],
+  [
+   8.215,
+   "notify-in",
+   0.3
+  ],
+  [
+   8.462,
+   "success-soft",
+   0.3
+  ],
+  [
+   8.995,
+   "marker-ring-draw",
+   0.4
+  ],
+  [
+   9.628,
+   "whoosh-face-deep",
+   0.3
+  ],
+  [
+   10.162,
+   "tv-power-on",
+   0.5
+  ],
+  [
+   10.628,
+   "clawd-cloth",
+   0.35
+  ],
+  [
+   10.758,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   10.895,
+   "clawd-poof",
+   0.25
+  ],
+  [
+   10.915,
+   "shimmer-sparkle-short",
+   0.3
+  ]
+ ]
+}

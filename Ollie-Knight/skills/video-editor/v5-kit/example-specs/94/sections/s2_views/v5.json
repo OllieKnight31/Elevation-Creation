@@ -1,0 +1,163 @@
+{
+ "name": "High striker",
+ "description": "Clawd-led v5 (remix, clawd1211): full screen, a night fair: the real post pinned up beside a strongman tower marked 1K to 1M with a bell. Clawd hops in on 'And', points on 'post', highlight on 'actually', heaves up a giant mallet on 'started this', swings on 'has', SLAMS the pad on 'over': the puck races up through '8 .8' and rings the bell at 8.8M on 'million'; VIEWS lights on 'views' and he cheers.",
+ "face": [
+  {
+   "t0": 3.433,
+   "t1": 6.566,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    3.52,
+    "AND THE"
+   ],
+   [
+    3.7,
+    "*POST"
+   ],
+   [
+    3.88,
+    "THAT ACTUALLY"
+   ],
+   [
+    4.22,
+    "STARTED THIS"
+   ],
+   [
+    4.64,
+    "HAS OVER"
+   ],
+   [
+    4.94,
+    "*8.8"
+   ],
+   [
+    5.6,
+    "*MILLION"
+   ],
+   [
+    5.92,
+    "*VIEWS"
+   ]
+  ],
+  "gaps": [
+   [
+    6.273,
+    6.566
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v5_striker",
+   "at": 3.433,
+   "until": 6.545,
+   "sfx": false,
+   "props": {
+    "andAt": 3.495,
+    "postAt": 3.695,
+    "hiAt": 3.995,
+    "strikeAt": 4.195,
+    "thisAt": 4.462,
+    "hopAt": 4.628,
+    "igniteAt": 4.728,
+    "launchAt": 4.928,
+    "pointAt": 4.928,
+    "millionAt": 5.595,
+    "viewsAt": 5.895,
+    "at": 3.433,
+    "until": 6.545
+   }
+  }
+ ],
+ "posterAt": 5.795,
+ "sfx": [
+  [
+   3.495,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   3.695,
+   "clawd-land",
+   0.3
+  ],
+  [
+   3.695,
+   "pluck-chip",
+   0.35
+  ],
+  [
+   3.995,
+   "pen-highlighter",
+   0.4
+  ],
+  [
+   4.195,
+   "clawd-grr",
+   0.35
+  ],
+  [
+   4.195,
+   "swish-lift-medium",
+   0.35
+  ],
+  [
+   4.628,
+   "swish-medium",
+   0.35
+  ],
+  [
+   4.728,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   4.728,
+   "punch-thud",
+   0.55
+  ],
+  [
+   4.758,
+   "revwhoosh-lift",
+   0.4
+  ],
+  [
+   4.928,
+   "count-up-short",
+   0.3
+  ],
+  [
+   5.595,
+   "number-land",
+   0.4
+  ],
+  [
+   5.595,
+   "radar-bong",
+   0.5
+  ],
+  [
+   5.635,
+   "clawd-fanfare",
+   0.35
+  ],
+  [
+   5.895,
+   "data-number-land",
+   0.45
+  ],
+  [
+   5.925,
+   "clawd-yay",
+   0.35
+  ]
+ ]
+}

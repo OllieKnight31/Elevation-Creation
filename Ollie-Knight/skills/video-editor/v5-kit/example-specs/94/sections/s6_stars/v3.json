@@ -1,0 +1,161 @@
+{
+ "name": "Full screen: the Clean Your TV rocket lifts off, Clawd nets stars, counter climbs to 62,000+",
+ "description": "clawd1211 v3 (g94_): Full screen: the Clean Your TV rocket lifts off, Clawd nets stars, counter climbs to 62,000+",
+ "face": [
+  {
+   "t0": 23.232,
+   "t1": 27.066,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    23.32,
+    "IT'S CALLED"
+   ],
+   [
+    23.76,
+    "*CLEAN"
+   ],
+   [
+    24.06,
+    "YOUR TV"
+   ],
+   [
+    24.42,
+    "AND IT"
+   ],
+   [
+    24.84,
+    "SITS AT"
+   ],
+   [
+    25.12,
+    "OVER"
+   ],
+   [
+    25.3,
+    "*62,000"
+   ],
+   [
+    26.52,
+    "*STARS"
+   ]
+  ],
+  "gaps": [
+   [
+    26.874,
+    27.066
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/g94_v3_rocket",
+   "at": 23.232,
+   "until": 27.045,
+   "props": {
+    "at": 23.232,
+    "calledAt": 23.495,
+    "cleanAt": 23.728,
+    "yourAt": 24.028,
+    "tvAt": 24.162,
+    "andAt": 24.395,
+    "sitsAt": 24.828,
+    "overAt": 25.095,
+    "landAt": 26.095,
+    "starsAt": 26.495,
+    "until": 27.045
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 25.208,
+ "sfx": [
+  [
+   23.495,
+   "tv-power-on",
+   1.0
+  ],
+  [
+   23.728,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   24.028,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   24.162,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   24.395,
+   "clawd-rumble",
+   1.0
+  ],
+  [
+   24.828,
+   "clawd-launch",
+   0.384
+  ],
+  [
+   25.095,
+   "count-up-1s",
+   0.941
+  ],
+  [
+   25.195,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   25.42,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   25.645,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   25.87,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   26.095,
+   "number-land",
+   0.655
+  ],
+  [
+   26.095,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   26.32,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   26.465,
+   "chime-stars",
+   1.0
+  ],
+  [
+   26.535,
+   "clawd-yay",
+   0.285
+  ]
+ ]
+}

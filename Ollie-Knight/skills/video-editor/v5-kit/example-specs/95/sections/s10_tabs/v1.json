@@ -1,0 +1,241 @@
+{
+ "name": "Goggles on, your tabs, the half done form, submitted",
+ "description": "clawdled1211 v1: Goggles on, your tabs, the half done form, submitted (GRAMMAR part 4; real captures listed in reels/95/ASSETS.md)",
+ "posterAt": 48.298,
+ "face": [
+  {
+   "t0": 45.865,
+   "t1": 47.165,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 47.165,
+   "t1": 48.098,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 48.098,
+   "t1": 49.295,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 49.295,
+   "t1": 50.731,
+   "mode": "screen",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    45.895,
+    "SO IT CAN"
+   ],
+   [
+    46.162,
+    "*SEE THE"
+   ],
+   [
+    46.395,
+    "*TABS YOU'VE"
+   ],
+   [
+    46.728,
+    "OPENED"
+   ],
+   [
+    47.128,
+    "THE *WORK YOU'RE"
+   ],
+   [
+    47.595,
+    "IN THE MIDDLE"
+   ],
+   [
+    47.828,
+    "OF AND GET"
+   ],
+   [
+    48.328,
+    "ON WITH *JOBS"
+   ],
+   [
+    48.762,
+    "IN THE *BROWSER"
+   ],
+   [
+    49.295,
+    "WHILST YOU'RE"
+   ],
+   [
+    49.728,
+    "DOING"
+   ],
+   [
+    49.895,
+    "SOMETHING"
+   ],
+   [
+    50.162,
+    "*ELSE"
+   ]
+  ],
+  "gaps": [
+   [
+    50.51,
+    51.731
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   46.162,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   46.395,
+   "tick-kenney",
+   1.0
+  ],
+  [
+   46.562,
+   "tick-kenney",
+   1.0
+  ],
+  [
+   46.728,
+   "tick-kenney",
+   1.0
+  ],
+  [
+   47.128,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   47.328,
+   "clawd-land",
+   0.696
+  ],
+  [
+   47.695,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   48.028,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   48.195,
+   "key-press-b",
+   1.0
+  ],
+  [
+   48.295,
+   "key-press-a",
+   1.0
+  ],
+  [
+   48.395,
+   "key-press-b",
+   1.0
+  ],
+  [
+   48.495,
+   "key-press-a",
+   1.0
+  ],
+  [
+   48.595,
+   "key-press-b",
+   1.0
+  ],
+  [
+   48.695,
+   "key-press-a",
+   1.0
+  ],
+  [
+   48.795,
+   "key-press-b",
+   1.0
+  ],
+  [
+   48.895,
+   "key-press-a",
+   1.0
+  ],
+  [
+   48.995,
+   "key-press-b",
+   1.0
+  ],
+  [
+   49.095,
+   "key-press-a",
+   1.0
+  ],
+  [
+   49.295,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   49.895,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   50.162,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   50.202,
+   "stamp-thump",
+   1.0
+  ],
+  [
+   50.462,
+   "clawd-yay",
+   0.285
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/cr_tabs",
+   "at": 45.865,
+   "until": 50.71,
+   "props": {
+    "at": 45.865,
+    "seeAt": 46.162,
+    "tabAt": [
+     46.395,
+     46.562,
+     46.728
+    ],
+    "theAt": 47.128,
+    "middleAt": 47.695,
+    "andAt": 48.028,
+    "typeAt": 48.195,
+    "typeEnd": 49.228,
+    "whilstAt": 49.295,
+    "someAt": 49.895,
+    "elseAt": 50.162,
+    "screenD": true
+   },
+   "sfx": false
+  }
+ ]
+}

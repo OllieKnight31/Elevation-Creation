@@ -1,0 +1,903 @@
+{
+ "name": "s04_clicks v2: v2 puppet master",
+ "description": "pw_ VARIANTS_1211 v2: v2 puppet master (reels/95/pw_var/make_pw.py)",
+ "posterAt": 20.565,
+ "face": [
+  {
+   "t0": 17.865,
+   "t1": 20.895,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 20.895,
+   "t1": 20.898,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 20.898,
+   "t1": 23.265,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    17.895,
+    "IT *CLICKS"
+   ],
+   [
+    18.362,
+    "*TYPES INTO"
+   ],
+   [
+    18.828,
+    "*FORMS"
+   ],
+   [
+    19.328,
+    "*SCROLLS PAGES"
+   ],
+   [
+    19.728,
+    "AND *HOPS"
+   ],
+   [
+    20.062,
+    "BETWEEN SITES"
+   ],
+   [
+    20.895,
+    "SO ANY JOB"
+   ],
+   [
+    21.328,
+    "YOU NORMALLY DO"
+   ],
+   [
+    21.795,
+    "BY"
+   ],
+   [
+    21.928,
+    "*HAND"
+   ],
+   [
+    22.162,
+    "IT CAN TAKE"
+   ],
+   [
+    22.528,
+    "THAT OFF YOUR"
+   ],
+   [
+    22.895,
+    "*PLATE"
+   ]
+  ],
+  "gaps": [
+   [
+    19.09,
+    19.328
+   ],
+   [
+    20.65,
+    20.895
+   ],
+   [
+    23.19,
+    24.265
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   17.995,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   18.265,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   18.362,
+   "key-press-b",
+   1.0
+  ],
+  [
+   18.429,
+   "key-press-a",
+   1.0
+  ],
+  [
+   18.496,
+   "key-press-b",
+   1.0
+  ],
+  [
+   18.563,
+   "key-press-a",
+   1.0
+  ],
+  [
+   18.63,
+   "key-press-b",
+   1.0
+  ],
+  [
+   18.697,
+   "key-press-a",
+   1.0
+  ],
+  [
+   18.828,
+   "key-press-b",
+   1.0
+  ],
+  [
+   18.895,
+   "key-press-a",
+   1.0
+  ],
+  [
+   18.962,
+   "key-press-b",
+   1.0
+  ],
+  [
+   19.328,
+   "tick-wood",
+   0.8
+  ],
+  [
+   19.418,
+   "tick-wood",
+   0.8
+  ],
+  [
+   19.508,
+   "tick-wood",
+   0.8
+  ],
+  [
+   19.598,
+   "tick-wood",
+   0.8
+  ],
+  [
+   19.728,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   19.795,
+   "success-soft",
+   1.0
+  ],
+  [
+   19.928,
+   "clawd-jump",
+   0.275
+  ],
+  [
+   20.062,
+   "clawd-land",
+   0.696
+  ],
+  [
+   20.695,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   20.728,
+   "success-soft",
+   1.0
+  ],
+  [
+   21.195,
+   "click-soft",
+   1.0
+  ],
+  [
+   21.417,
+   "click-soft",
+   1.0
+  ],
+  [
+   21.639,
+   "click-soft",
+   1.0
+  ],
+  [
+   21.862,
+   "click-soft",
+   1.0
+  ],
+  [
+   21.928,
+   "clawd-grr",
+   0.46
+  ],
+  [
+   22.084,
+   "click-soft",
+   1.0
+  ],
+  [
+   22.212,
+   "clawd-cloth",
+   0.84
+  ],
+  [
+   22.306,
+   "click-soft",
+   1.0
+  ],
+  [
+   22.362,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   22.662,
+   "drop-chip",
+   1.0
+  ],
+  [
+   22.895,
+   "shimmer-sparkle-short",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/pw_v2_puppet",
+   "at": 17.865,
+   "until": 20.895,
+   "props": {
+    "scene": "site",
+    "at": 17.865,
+    "until": 20.895,
+    "box": [
+     35,
+     220,
+     1010,
+     1250
+    ],
+    "beam": {
+     "y": 510
+    },
+    "site": {
+     "x": 35,
+     "y": 600,
+     "w": 1010,
+     "h": 740,
+     "zoom": 1.25,
+     "at": 17.865,
+     "enter": "cut",
+     "chip": {
+      "logo": "playwright",
+      "name": "Playwright",
+      "at": 0
+     },
+     "brand": {
+      "name": "Brambleworth Supplies",
+      "mono": "B",
+      "color": "#24406B",
+      "host": "brambleworth.co.uk"
+     },
+     "url": [
+      [
+       17.865,
+       "brambleworth.co.uk"
+      ],
+      [
+       18.265,
+       "brambleworth.co.uk/quote"
+      ],
+      [
+       20.108,
+       "tidewelltrading.co.uk/quote"
+      ]
+     ],
+     "home": {
+      "until": 18.265,
+      "sub": "Boxes and packaging, delivered",
+      "btn": "Request a quote",
+      "pressAt": 17.995
+     },
+     "form": {
+      "fields": [
+       {
+        "label": "Supplier",
+        "value": "Brambleworth Supplies",
+        "t0": 18.362,
+        "t1": 18.748
+       },
+       {
+        "label": "Quantity",
+        "value": "500 boxes",
+        "t0": 18.828,
+        "t1": 19.028
+       },
+       {
+        "label": "Box size",
+        "value": "Medium, 40 x 30 cm"
+       }
+      ],
+      "scroll": {
+       "at": 19.328,
+       "dur": 0.36,
+       "by": 250
+      },
+      "pressAt": 19.728,
+      "sent": 19.795
+     },
+     "alt": {
+      "at": 20.108,
+      "brand": {
+       "name": "Tidewell Trading",
+       "mono": "T",
+       "color": "#6B2D5C",
+       "host": "tidewelltrading.co.uk"
+      },
+      "home": null,
+      "form": {
+       "fields": [
+        {
+         "label": "Supplier",
+         "value": "Tidewell Trading",
+         "t0": 20.335,
+         "t1": 20.475
+        },
+        {
+         "label": "Quantity",
+         "value": "500 boxes",
+         "t0": 20.535,
+         "t1": 20.635
+        }
+       ],
+       "pressAt": 20.695,
+       "sent": 20.728
+      }
+     },
+     "hop": [
+      {
+       "at": 19.928,
+       "dur": 0.37,
+       "dir": 1
+      }
+     ],
+     "ripples": [
+      {
+       "at": 17.995,
+       "x": 505,
+       "y": 447
+      },
+      {
+       "at": 19.728,
+       "x": 400,
+       "y": 457
+      },
+      {
+       "at": 20.695,
+       "x": 400,
+       "y": 580
+      }
+     ]
+    },
+    "cursor": {
+     "path": [
+      [
+       17.865,
+       300,
+       940
+      ],
+      [
+       17.875,
+       540,
+       1102
+      ],
+      [
+       18.265,
+       540,
+       1102
+      ],
+      [
+       18.362,
+       785,
+       896
+      ],
+      [
+       18.778,
+       785,
+       896
+      ],
+      [
+       18.828,
+       785,
+       1086
+      ],
+      [
+       19.308,
+       785,
+       1086
+      ],
+      [
+       19.328,
+       930,
+       740
+      ],
+      [
+       19.688,
+       930,
+       940
+      ],
+      [
+       19.668,
+       435,
+       1121
+      ],
+      [
+       19.928,
+       435,
+       1121
+      ],
+      [
+       20.228,
+       760,
+       800
+      ],
+      [
+       20.335,
+       785,
+       896
+      ],
+      [
+       20.495,
+       785,
+       896
+      ],
+      [
+       20.535,
+       785,
+       1086
+      ],
+      [
+       20.645,
+       435,
+       1244
+      ]
+     ],
+     "u": 9,
+     "press": [
+      17.995,
+      18.362,
+      18.429,
+      18.496,
+      18.563,
+      18.63,
+      18.697,
+      18.828,
+      18.895,
+      18.962,
+      19.728,
+      20.335,
+      20.435,
+      20.535,
+      20.695
+     ]
+    },
+    "bar": {
+     "x": [
+      [
+       17.865,
+       540
+      ],
+      [
+       19.928,
+       540
+      ],
+      [
+       20.062,
+       760
+      ]
+     ],
+     "y": 485,
+     "L": 170,
+     "tilt": [
+      [
+       17.865,
+       0
+      ],
+      [
+       17.995,
+       10
+      ],
+      [
+       18.145,
+       0
+      ],
+      [
+       19.328,
+       -12
+      ],
+      [
+       19.728,
+       0
+      ],
+      [
+       19.928,
+       18
+      ],
+      [
+       20.062,
+       0
+      ]
+     ]
+    },
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 9,
+      "track": [
+       {
+        "t0": 17.865,
+        "t1": 17.935,
+        "kind": "hold",
+        "to": [
+         540,
+         510,
+         "card"
+        ],
+        "mood": "excited",
+        "dir": 1
+       },
+       {
+        "t0": 17.935,
+        "t1": 18.115,
+        "kind": "hold",
+        "to": [
+         540,
+         510,
+         "card"
+        ],
+        "pose": "press"
+       },
+       {
+        "t0": 18.115,
+        "t1": 18.362,
+        "kind": "hold",
+        "to": [
+         540,
+         510,
+         "card"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 18.362,
+        "t1": 19.328,
+        "kind": "hold",
+        "to": [
+         540,
+         510,
+         "card"
+        ],
+        "pose": "heave",
+        "shoves": [
+         18.362,
+         18.429,
+         18.496,
+         18.563,
+         18.63,
+         18.697,
+         18.828,
+         18.895,
+         18.962
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 19.328,
+        "t1": 19.728,
+        "kind": "hold",
+        "to": [
+         540,
+         510,
+         "card"
+        ],
+        "pose": "haul",
+        "dir": 1
+       },
+       {
+        "t0": 19.728,
+        "t1": 19.928,
+        "kind": "hold",
+        "to": [
+         540,
+         510,
+         "card"
+        ],
+        "pose": "press"
+       },
+       {
+        "t0": 19.928,
+        "t1": 20.062,
+        "kind": "jump",
+        "from": [
+         540,
+         510,
+         "card"
+        ],
+        "to": [
+         760,
+         510,
+         "card"
+        ],
+        "h": 30,
+        "stomp": true
+       },
+       {
+        "t0": 20.062,
+        "t1": 20.335,
+        "kind": "hold",
+        "to": [
+         760,
+         510,
+         "card"
+        ],
+        "mood": "excited",
+        "dir": -1
+       },
+       {
+        "t0": 20.335,
+        "t1": 20.695,
+        "kind": "hold",
+        "to": [
+         760,
+         510,
+         "card"
+        ],
+        "pose": "heave",
+        "shoves": [
+         20.335,
+         20.435,
+         20.535
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 20.695,
+        "t1": 21.195,
+        "kind": "hold",
+        "to": [
+         760,
+         510,
+         "card"
+        ],
+        "pose": "fistpump",
+        "dir": -1
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/pw_v2_puppet",
+   "at": 20.895,
+   "until": 22.162,
+   "props": {
+    "scene": "clicker",
+    "at": 20.895,
+    "until": 22.162,
+    "clickAt": 21.195,
+    "handAt": 21.928,
+    "text": "Brambleworth Supplies",
+    "max": 1284,
+    "rate": 9,
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 7,
+      "track": [
+       {
+        "t0": 20.895,
+        "t1": 21.928,
+        "kind": "hold",
+        "to": [
+         150,
+         770,
+         "card"
+        ],
+        "pose": "tapfoot",
+        "dir": 1
+       },
+       {
+        "t0": 21.928,
+        "t1": 22.262,
+        "kind": "hold",
+        "to": [
+         150,
+         770,
+         "card"
+        ],
+        "pose": "facepalm",
+        "dir": 1
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/pw_v2_puppet",
+   "at": 22.162,
+   "until": 23.244,
+   "props": {
+    "scene": "plate",
+    "at": 22.162,
+    "until": 23.244,
+    "notes": [
+     "Quote supplier A",
+     "Quote supplier B",
+     "Compare prices"
+    ],
+    "note": {
+     "w": 420,
+     "h": 92,
+     "f": 36
+    },
+    "plateX": 330,
+    "plateY": 790,
+    "plateW": 480,
+    "takeAt": 22.362,
+    "offAt": 22.662,
+    "plateAt": 22.895,
+    "bin": [
+     770,
+     500,
+     230,
+     180
+    ],
+    "binF": 50,
+    "beam": {
+     "y": 440
+    },
+    "bar": {
+     "x": [
+      [
+       0,
+       330
+      ]
+     ],
+     "y": 418,
+     "L": 110,
+     "tilt": [
+      [
+       22.162,
+       0
+      ],
+      [
+       22.362,
+       -8
+      ],
+      [
+       22.662,
+       16
+      ],
+      [
+       22.862,
+       0
+      ]
+     ],
+     "restL": [
+      220,
+      510
+     ],
+     "restR": [
+      440,
+      510
+     ]
+    },
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 6,
+      "track": [
+       {
+        "t0": 22.162,
+        "t1": 22.362,
+        "kind": "hold",
+        "to": [
+         330,
+         440,
+         "card"
+        ],
+        "mood": "excited",
+        "emote": "exclaim",
+        "dir": 1
+       },
+       {
+        "t0": 22.362,
+        "t1": 22.662,
+        "kind": "hold",
+        "to": [
+         330,
+         440,
+         "card"
+        ],
+        "pose": "heave",
+        "mood": "strain",
+        "shoves": [
+         22.362
+        ]
+       },
+       {
+        "t0": 22.662,
+        "t1": 22.895,
+        "kind": "hold",
+        "to": [
+         330,
+         440,
+         "card"
+        ],
+        "pose": "press",
+        "dir": 1
+       },
+       {
+        "t0": 22.895,
+        "t1": 23.565,
+        "kind": "hold",
+        "to": [
+         330,
+         440,
+         "card"
+        ],
+        "pose": "fistpump",
+        "dir": 1
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  }
+ ]
+}

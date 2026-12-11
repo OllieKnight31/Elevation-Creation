@@ -1,0 +1,183 @@
+{
+ "name": "VHS rewind tape (Clawd-led)",
+ "description": "clawd1211 u94_ v2 (screen): worried on 'change', shrug on 'mind'; a giant VHS cassette pops up on 'single'; Clawd leaps on it on 'command' and winds it back with a giant pencil; the TV rewinds the design (4 to 6 to 12 tiles, dark to light); tiles slide to the stock layout on 'puts', the removed apps fly back on 'everything', the promo banner lands on 'back'; hooray, smug shrug on 'how'; full face from 46.3.",
+ "face": [
+  {
+   "t0": 43.534,
+   "t1": 46.3,
+   "mode": "screen"
+  },
+  {
+   "t0": 46.3,
+   "t1": 47.034,
+   "mode": "full",
+   "z": 1.0,
+   "punchAt": 46.44,
+   "punchTo": 1.1
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    43.62,
+    "AND IF"
+   ],
+   [
+    43.78,
+    "YOU *CHANGE"
+   ],
+   [
+    44.04,
+    "YOUR MIND"
+   ],
+   [
+    44.46,
+    "A *SINGLE"
+   ],
+   [
+    44.76,
+    "*COMMAND"
+   ],
+   [
+    45.1,
+    "PUTS"
+   ],
+   [
+    45.32,
+    "EVERYTHING"
+   ],
+   [
+    45.7,
+    "*BACK"
+   ],
+   [
+    46.0,
+    "HOW IT"
+   ],
+   [
+    46.56,
+    "WAS"
+   ]
+  ],
+  "gaps": [
+   [
+    46.778,
+    47.034
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/u94_v2_rewind",
+   "at": 43.534,
+   "until": 46.3,
+   "sfx": false,
+   "props": {
+    "at": 43.534,
+    "device": "tape",
+    "side": 1,
+    "changeAt": 43.862,
+    "mindAt": 44.095,
+    "btnAt": 44.428,
+    "jumpAt": 44.475,
+    "pressAt": 44.695,
+    "putsAt": 45.062,
+    "everyAt": 45.262,
+    "backAt": 45.662,
+    "howAt": 45.962
+   }
+  }
+ ],
+ "posterAt": 44.995,
+ "sfx": [
+  [
+   43.862,
+   "pop-high",
+   0.25
+  ],
+  [
+   44.095,
+   "clawd-cloth",
+   0.35
+  ],
+  [
+   44.428,
+   "pop-large-in",
+   0.4
+  ],
+  [
+   44.475,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   44.695,
+   "clawd-land",
+   0.45
+  ],
+  [
+   44.725,
+   "rewind-undo",
+   0.45
+  ],
+  [
+   44.755,
+   "revwhoosh-lift",
+   0.3
+  ],
+  [
+   45.062,
+   "swish-quick",
+   0.25
+  ],
+  [
+   45.412,
+   "drop-chip",
+   0.18
+  ],
+  [
+   45.445,
+   "drop-chip",
+   0.18
+  ],
+  [
+   45.479,
+   "drop-chip",
+   0.18
+  ],
+  [
+   45.512,
+   "drop-chip",
+   0.18
+  ],
+  [
+   45.545,
+   "drop-chip",
+   0.18
+  ],
+  [
+   45.579,
+   "drop-chip",
+   0.18
+  ],
+  [
+   45.662,
+   "impact-light",
+   0.4
+  ],
+  [
+   45.662,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   45.962,
+   "clawd-cloth",
+   0.3
+  ]
+ ]
+}

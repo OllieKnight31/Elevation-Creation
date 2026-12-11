@@ -1,0 +1,165 @@
+{
+ "name": "Six rebuilt competitor pages hoovered, the bag pours into a chest, YOURS",
+ "description": "fc_ v3 (rust): Six rebuilt competitor pages hoovered, the bag pours into a chest, YOURS (real values: reels/95/ASSETS.md lines 153 to 158)",
+ "posterAt": 30.633,
+ "face": [
+  {
+   "t0": 28.499,
+   "t1": 31.695,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 31.695,
+   "t1": 32.766,
+   "mode": "full",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    28.628,
+    "*COMPETITORS"
+   ],
+   [
+    28.928,
+    "PAGES"
+   ],
+   [
+    29.595,
+    "*PRICE LISTS AND"
+   ],
+   [
+    29.962,
+    "*REVIEWS"
+   ],
+   [
+    30.395,
+    "ALL DATA"
+   ],
+   [
+    30.795,
+    "BECOMES YOUR"
+   ],
+   [
+    31.295,
+    "*OWN"
+   ],
+   [
+    31.695,
+    "AND THAT'S"
+   ],
+   [
+    31.962,
+    "REALLY"
+   ],
+   [
+    32.262,
+    "*HANDY"
+   ]
+  ],
+  "gaps": [
+   [
+    32.69,
+    33.766
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   28.628,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   28.828,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   29.028,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   29.595,
+   "clawd-splash",
+   1.0
+  ],
+  [
+   29.862,
+   "count-tick",
+   0.503
+  ],
+  [
+   29.995,
+   "count-tick",
+   0.503
+  ],
+  [
+   30.128,
+   "count-tick",
+   0.503
+  ],
+  [
+   30.229,
+   "count-tick",
+   0.503
+  ],
+  [
+   30.362,
+   "count-tick",
+   0.503
+  ],
+  [
+   30.495,
+   "count-tick",
+   0.503
+  ],
+  [
+   30.528,
+   "drop-chip",
+   1.0
+  ],
+  [
+   30.995,
+   "lock-click-b",
+   0.903
+  ],
+  [
+   31.095,
+   "stamp-thump",
+   1.0
+  ],
+  [
+   31.295,
+   "clawd-yay",
+   0.285
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/fc_v3_sites",
+   "at": 28.499,
+   "until": 31.695,
+   "props": {
+    "at": 28.499,
+    "until": 33.266,
+    "compAt": 28.628,
+    "priceAt": 29.595,
+    "revAt": 29.962,
+    "allAt": 30.395,
+    "becomesAt": 30.795,
+    "yourAt": 31.095,
+    "ownAt": 31.295
+   },
+   "sfx": false
+  }
+ ]
+}

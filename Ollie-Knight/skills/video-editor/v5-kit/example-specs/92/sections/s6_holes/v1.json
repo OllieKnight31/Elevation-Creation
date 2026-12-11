@@ -1,0 +1,748 @@
+{
+ "face": [
+  {
+   "t0": 29.246,
+   "t1": 32.412,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 32.412,
+   "t1": 32.528,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 32.528,
+   "t1": 34.645,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "holes",
+   "anyone",
+   "scary",
+   "nowhere"
+  ]
+ },
+ "name": "clawd1211 v1 s6_holes",
+ "description": "Scary shadows: holes burst into the brick wall, each casts a monster shadow, Detective Clawd's torch shows tiny spiders; one real monster",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/a92_audit",
+     "at": 24.696,
+     "until": 29.246,
+     "props": {
+      "at": 21.063,
+      "wallAt": 22.45,
+      "secondAt": 21.1,
+      "secAt": 21.68,
+      "auditAt": 22.03,
+      "agentsAt": 22.46,
+      "goAt": 22.95,
+      "flags": [
+       23.7,
+       23.84,
+       24.1,
+       24.26,
+       24.38
+      ],
+      "outAt": 24.8,
+      "freshAt": 24.86,
+      "bounceAt": 25.14,
+      "knocksA": [
+       [
+        25.84,
+        0,
+        -1
+       ],
+       [
+        26.2,
+        3,
+        1
+       ],
+       [
+        26.64,
+        1,
+        1
+       ],
+       [
+        27.14,
+        1,
+        1
+       ]
+      ],
+      "knocksB": [
+       [
+        25.98,
+        4,
+        1
+       ],
+       [
+        26.46,
+        2,
+        1
+       ]
+      ],
+      "surviveAt": 27.14,
+      "realAt": 27.89,
+      "worthAt": 28.43,
+      "fixAt": 28.79
+     }
+    }
+   ],
+   "until": 29.246
+  },
+  {
+   "type": "custom",
+   "name": "92/r92_site",
+   "at": 29.246,
+   "until": 32.528,
+   "props": {
+    "scene": "holes",
+    "at": 29.246,
+    "holes": [
+     {
+      "x": 400,
+      "y": 680,
+      "at": 30.062,
+      "riseAt": 32.528,
+      "px": 11,
+      "litAt": 33.662
+     },
+     {
+      "x": 570,
+      "y": 680,
+      "at": 30.162,
+      "riseAt": 32.628,
+      "px": 11,
+      "litAt": 33.862
+     },
+     {
+      "x": 740,
+      "y": 680,
+      "at": 30.262,
+      "riseAt": 32.728,
+      "px": 11,
+      "litAt": 34.195
+     },
+     {
+      "x": 910,
+      "y": 680,
+      "at": 30.395,
+      "riseAt": 32.762,
+      "px": 11,
+      "litAt": 34.395,
+      "real": true
+     }
+    ],
+    "hero": {
+     "kind": "detective",
+     "u": 8,
+     "track": [
+      {
+       "t0": 29.295,
+       "t1": 29.695,
+       "kind": "hold",
+       "to": [
+        160,
+        790,
+        "card"
+       ],
+       "mood": "neutral"
+      },
+      {
+       "t0": 29.695,
+       "t1": 29.928,
+       "kind": "jump",
+       "from": [
+        160,
+        790
+       ],
+       "to": [
+        190,
+        790
+       ],
+       "h": 40
+      },
+      {
+       "t0": 29.928,
+       "t1": 30.395,
+       "kind": "hold",
+       "to": [
+        190,
+        790,
+        "card"
+       ],
+       "mood": "wide"
+      },
+      {
+       "t0": 30.395,
+       "t1": 30.795,
+       "kind": "hold",
+       "to": [
+        190,
+        790,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim",
+       "emoteDur": 0.3
+      },
+      {
+       "t0": 30.795,
+       "t1": 31.398,
+       "kind": "hold",
+       "to": [
+        190,
+        790,
+        "card"
+       ],
+       "pose": "shrug",
+       "dir": 1,
+       "mood": "worried",
+       "emote": "question"
+      },
+      {
+       "t0": 31.398,
+       "t1": 31.795,
+       "kind": "jump",
+       "from": [
+        190,
+        790
+       ],
+       "to": [
+        262,
+        790
+       ],
+       "h": 46
+      },
+      {
+       "t0": 31.795,
+       "t1": 32.062,
+       "kind": "hold",
+       "to": [
+        262,
+        790,
+        "card"
+       ],
+       "mood": "neutral"
+      },
+      {
+       "t0": 32.062,
+       "t1": 32.528,
+       "kind": "hold",
+       "to": [
+        262,
+        790,
+        "card"
+       ],
+       "pose": "lean",
+       "dir": 1,
+       "mood": "wide",
+       "emote": "question"
+      },
+      {
+       "t0": 32.528,
+       "t1": 32.768,
+       "kind": "jump",
+       "from": [
+        262,
+        790
+       ],
+       "to": [
+        190,
+        790
+       ],
+       "h": 70,
+       "mood": "wide",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 32.768,
+       "t1": 33.195,
+       "kind": "hold",
+       "to": [
+        190,
+        790,
+        "card"
+       ],
+       "mood": "worried",
+       "emote": "sweat"
+      },
+      {
+       "t0": 33.195,
+       "t1": 33.662,
+       "kind": "hold",
+       "to": [
+        190,
+        790,
+        "card"
+       ],
+       "mood": "worried",
+       "emote": "sweat"
+      },
+      {
+       "t0": 33.662,
+       "t1": 34.395,
+       "kind": "hold",
+       "to": [
+        190,
+        790,
+        "card"
+       ],
+       "mood": "smug"
+      },
+      {
+       "t0": 34.395,
+       "t1": 34.565,
+       "kind": "jump",
+       "from": [
+        190,
+        790
+       ],
+       "to": [
+        180,
+        790
+       ],
+       "h": 34,
+       "mood": "wide",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 34.565,
+       "t1": 35.045,
+       "kind": "hold",
+       "to": [
+        180,
+        790,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim"
+      }
+     ],
+     "held": [
+      [
+       0,
+       "torch"
+      ]
+     ],
+     "torch": [
+      [
+       0,
+       0
+      ],
+      [
+       33.662,
+       1
+      ]
+     ],
+     "sc": [
+      [
+       29.295,
+       0.3
+      ],
+      [
+       29.425,
+       1.0
+      ]
+     ],
+     "shake": [
+      [
+       33.195,
+       0
+      ],
+      [
+       33.215,
+       5
+      ],
+      [
+       33.612,
+       5
+      ],
+      [
+       33.662,
+       0
+      ]
+     ]
+    },
+    "scaryAt": 33.195,
+    "beam": [
+     [
+      33.662,
+      0
+     ],
+     [
+      33.862,
+      1
+     ],
+     [
+      34.195,
+      2
+     ],
+     [
+      34.395,
+      3
+     ]
+    ],
+    "beamSwing": [
+     [
+      33.862,
+      33.862
+     ],
+     [
+      34.195,
+      34.195
+     ],
+     [
+      34.395,
+      34.395
+     ]
+    ],
+    "until": 32.528
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "92/r92_site",
+   "at": 32.528,
+   "until": 34.645,
+   "props": {
+    "scene": "holes",
+    "at": 32.528,
+    "layout": {
+     "box": [
+      35,
+      220,
+      1010,
+      1250
+     ],
+     "gy": 1300,
+     "k": 1.35
+    },
+    "holes": [
+     {
+      "x": 230,
+      "y": 880,
+      "at": 30.062,
+      "riseAt": 32.528,
+      "px": 14,
+      "litAt": 33.662,
+      "tall": 1.6
+     },
+     {
+      "x": 440,
+      "y": 880,
+      "at": 30.162,
+      "riseAt": 32.628,
+      "px": 14,
+      "litAt": 33.862,
+      "tall": 1.6
+     },
+     {
+      "x": 650,
+      "y": 880,
+      "at": 30.262,
+      "riseAt": 32.728,
+      "px": 14,
+      "litAt": 34.195,
+      "tall": 1.6
+     },
+     {
+      "x": 860,
+      "y": 880,
+      "at": 30.395,
+      "riseAt": 32.762,
+      "px": 14,
+      "litAt": 34.395,
+      "real": true,
+      "tall": 1.6
+     }
+    ],
+    "hero": {
+     "kind": "detective",
+     "u": 13,
+     "track": [
+      {
+       "t0": 32.528,
+       "t1": 32.768,
+       "kind": "jump",
+       "from": [
+        215,
+        1300
+       ],
+       "to": [
+        215,
+        1300
+       ],
+       "h": 90,
+       "mood": "wide",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 32.768,
+       "t1": 33.195,
+       "kind": "hold",
+       "to": [
+        215,
+        1300,
+        "card"
+       ],
+       "mood": "worried",
+       "emote": "sweat"
+      },
+      {
+       "t0": 33.195,
+       "t1": 33.662,
+       "kind": "hold",
+       "to": [
+        215,
+        1300,
+        "card"
+       ],
+       "mood": "worried",
+       "emote": "sweat"
+      },
+      {
+       "t0": 33.662,
+       "t1": 34.395,
+       "kind": "hold",
+       "to": [
+        215,
+        1300,
+        "card"
+       ],
+       "mood": "smug"
+      },
+      {
+       "t0": 34.395,
+       "t1": 34.565,
+       "kind": "jump",
+       "from": [
+        215,
+        1300
+       ],
+       "to": [
+        205,
+        1300
+       ],
+       "h": 50,
+       "mood": "wide",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 34.565,
+       "t1": 35.045,
+       "kind": "hold",
+       "to": [
+        205,
+        1300,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim"
+      }
+     ],
+     "held": [
+      [
+       0,
+       "torch"
+      ]
+     ],
+     "torch": [
+      [
+       0,
+       0
+      ],
+      [
+       33.662,
+       1
+      ]
+     ],
+     "shake": [
+      [
+       33.195,
+       0
+      ],
+      [
+       33.215,
+       7
+      ],
+      [
+       33.612,
+       7
+      ],
+      [
+       33.662,
+       0
+      ]
+     ]
+    },
+    "scaryAt": 33.195,
+    "beam": [
+     [
+      33.662,
+      0
+     ],
+     [
+      33.862,
+      1
+     ],
+     [
+      34.195,
+      2
+     ],
+     [
+      34.395,
+      3
+     ]
+    ],
+    "beamSwing": [
+     [
+      33.862,
+      33.862
+     ],
+     [
+      34.195,
+      34.195
+     ],
+     [
+      34.395,
+      34.395
+     ]
+    ]
+   },
+   "sfx": false
+  }
+ ],
+ "sfx": [
+  [
+   29.295,
+   "clawd-poof",
+   0.35
+  ],
+  [
+   29.695,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   29.928,
+   "clawd-land",
+   0.25
+  ],
+  [
+   30.062,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.162,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.262,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.395,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.395,
+   "clawd-boing",
+   0.2
+  ],
+  [
+   30.795,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   31.398,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   31.795,
+   "clawd-land",
+   0.25
+  ],
+  [
+   32.062,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   32.528,
+   "whoosh-face-deep",
+   0.3
+  ],
+  [
+   32.528,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   32.728,
+   "impact-deep-soft",
+   0.25
+  ],
+  [
+   33.195,
+   "clawd-rumble",
+   0.4
+  ],
+  [
+   33.195,
+   "alarm-minimal",
+   0.2
+  ],
+  [
+   33.662,
+   "click-soft",
+   0.4
+  ],
+  [
+   33.662,
+   "pop-high",
+   0.2
+  ],
+  [
+   33.862,
+   "pop-high",
+   0.2
+  ],
+  [
+   34.195,
+   "pop-high",
+   0.2
+  ],
+  [
+   34.395,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   34.395,
+   "clawd-fall",
+   0.3
+  ]
+ ],
+ "posterAt": 32.728
+}

@@ -1,0 +1,280 @@
+{
+ "face": [
+  {
+   "t0": 42.094,
+   "t1": 43.13,
+   "mode": "screen"
+  },
+  {
+   "t0": 43.13,
+   "t1": 43.877,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "secure"
+  ]
+ },
+ "name": "clawd9294 v1 s9_secure",
+ "description": "VAULT OPENS: SECURE is the combination (full screen), the trio carries the skills into the DM (split)",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/r92_site",
+     "at": 41.362,
+     "until": 42.094,
+     "props": {
+      "scene": "exploit",
+      "at": 41.362,
+      "holes": [
+       {
+        "x": 400,
+        "y": 680,
+        "failAt": 38.395
+       },
+       {
+        "x": 570,
+        "y": 680,
+        "failAt": 38.762
+       },
+       {
+        "x": 740,
+        "y": 680,
+        "failAt": 39.228
+       },
+       {
+        "x": 910,
+        "y": 680,
+        "real": true,
+        "openAt": 39.795,
+        "patchAt": 40.795
+       }
+      ],
+      "hero": {
+       "kind": "raptor",
+       "u": 8,
+       "track": [
+        {
+         "t0": 41.362,
+         "t1": 41.795,
+         "kind": "hold",
+         "to": [
+          190,
+          790,
+          "card"
+         ],
+         "mood": "happy"
+        },
+        {
+         "t0": 41.795,
+         "t1": 42.494,
+         "kind": "hold",
+         "to": [
+          190,
+          790,
+          "card"
+         ],
+         "pose": "fistpump",
+         "dir": 1
+        }
+       ],
+       "arms": [
+        [
+         0,
+         "fwd"
+        ],
+        [
+         41.795,
+         ""
+        ]
+       ]
+      },
+      "clip": {
+       "at": 41.362,
+       "x": 330,
+       "y": 284,
+       "w": 520,
+       "h": 500,
+       "line1": "Upgrade log4j",
+       "line2": "2.14.1 \u2192 2.25.4",
+       "signAt": 41.628,
+       "signDur": 0.3,
+       "tickAt": 41.795
+      }
+     },
+     "sfx": false
+    }
+   ],
+   "until": 42.094
+  },
+  {
+   "type": "custom",
+   "name": "92/c92_vault",
+   "at": 42.094,
+   "until": 43.877,
+   "props": {
+    "at": 42.094,
+    "out": 44.877,
+    "typeAt": 42.4,
+    "letterDt": 0.066,
+    "sendAt": 42.76,
+    "openAt": 42.79,
+    "openDur": 0.16,
+    "emerge": [
+     42.86,
+     43.04
+    ],
+    "pan": [
+     43.0,
+     43.13
+    ],
+    "hop": [
+     43.19,
+     43.3
+    ],
+    "heaveAt": 43.33,
+    "throwAt": 43.37,
+    "landAt": 43.45,
+    "chips": [
+     43.5,
+     43.57,
+     43.64
+    ],
+    "cheerAt": 43.67,
+    "xs": [
+     330,
+     540,
+     750
+    ],
+    "u": 8,
+    "vaultMode": "screen",
+    "cutAt": 43.13,
+    "uScreen": 11,
+    "xsScreen": [
+     200,
+     470,
+     740
+    ],
+    "oyScreen": 373
+   }
+  }
+ ],
+ "sfx": [
+  [
+   42.1,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   42.4,
+   "lock-click-a",
+   0.3
+  ],
+  [
+   42.466,
+   "lock-click-b",
+   0.3
+  ],
+  [
+   42.532,
+   "lock-click-a",
+   0.3
+  ],
+  [
+   42.598,
+   "lock-click-b",
+   0.3
+  ],
+  [
+   42.664,
+   "lock-click-a",
+   0.3
+  ],
+  [
+   42.73,
+   "lock-click-b",
+   0.3
+  ],
+  [
+   42.76,
+   "unlock-key",
+   0.4
+  ],
+  [
+   42.77,
+   "lock-heavy",
+   0.4
+  ],
+  [
+   42.79,
+   "clawd-creak",
+   0.45
+  ],
+  [
+   42.86,
+   "clawd-boing",
+   0.3
+  ],
+  [
+   43.13,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   43.19,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   43.3,
+   "clawd-land",
+   0.4
+  ],
+  [
+   43.37,
+   "swish-quick",
+   0.3
+  ],
+  [
+   43.45,
+   "notify-in",
+   0.45
+  ],
+  [
+   43.5,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.57,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.64,
+   "drop-chip",
+   0.3
+  ],
+  [
+   43.67,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   43.68,
+   "shimmer-sparkle-short",
+   0.25
+  ]
+ ],
+ "posterAt": 43.6
+}

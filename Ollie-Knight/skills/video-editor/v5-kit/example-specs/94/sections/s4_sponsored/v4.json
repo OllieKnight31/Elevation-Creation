@@ -1,0 +1,247 @@
+{
+ "name": "v4 clawd-led: Ollie's picks re-staged: tall sonar house, split switchboard / split bouncer, tall painter",
+ "description": "clawd1211 v4 (w94_): bouncer then painter",
+ "face": [
+  {
+   "t0": 15.499,
+   "t1": 18.22,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 18.22,
+   "t1": 19.699,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    15.54,
+    "IT GOT"
+   ],
+   [
+    15.78,
+    "RID OF"
+   ],
+   [
+    15.94,
+    "THE *SPONSORED"
+   ],
+   [
+    16.26,
+    "AD THAT"
+   ],
+   [
+    16.58,
+    "YOU HAD"
+   ],
+   [
+    16.76,
+    "TO SIT"
+   ],
+   [
+    17.0,
+    "THROUGH BEFORE"
+   ],
+   [
+    17.54,
+    "*NETFLIX"
+   ],
+   [
+    18.278,
+    "WROTE HIM"
+   ],
+   [
+    18.54,
+    "A WHOLE"
+   ],
+   [
+    18.94,
+    "NEW"
+   ],
+   [
+    19.12,
+    "*HOME"
+   ],
+   [
+    19.3,
+    "SCREEN"
+   ]
+  ],
+  "gaps": [
+   [
+    18.004,
+    18.278
+   ],
+   [
+    19.692,
+    19.699
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "94/w94_switch",
+     "at": 12.98,
+     "props": {
+      "at": 12.98,
+      "runAt": 13.06,
+      "runEnd": 13.98,
+      "appsAt": 14.0,
+      "nobodyAt": 14.3,
+      "askedAt": 14.9,
+      "full": false,
+      "out": 15.499
+     }
+    }
+   ],
+   "until": 15.799,
+   "tout": {
+    "kind": "push",
+    "at": 15.499,
+    "dur": 0.3,
+    "clip": true
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/w94_bouncer",
+   "at": 15.499,
+   "until": 18.22,
+   "tin": {
+    "kind": "push",
+    "at": 15.499,
+    "dur": 0.3,
+    "clip": true
+   },
+   "props": {
+    "at": 15.499,
+    "gotAt": 15.62,
+    "ridAt": 15.76,
+    "sponsAt": 16.06,
+    "adAt": 16.24,
+    "haulAt": 16.5,
+    "bootAt": 17.2,
+    "nfAt": 17.52,
+    "full": false
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/w94_painter",
+   "at": 18.22,
+   "until": 19.699,
+   "props": {
+    "at": 18.13,
+    "braceAt": 18.5,
+    "rollAt": 18.66,
+    "homeAt": 19.1,
+    "screenAt": 19.28,
+    "full": true
+   }
+  }
+ ],
+ "posterAt": 16.3,
+ "sfx": [
+  [
+   15.6,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   15.75,
+   "paper-slide-a",
+   0.4
+  ],
+  [
+   15.77,
+   "clawd-grr",
+   0.3
+  ],
+  [
+   16.06,
+   "marker-ring-draw",
+   0.3
+  ],
+  [
+   16.24,
+   "denied-soft",
+   0.25
+  ],
+  [
+   16.5,
+   "clawd-creak",
+   0.35
+  ],
+  [
+   17.1,
+   "swish-quick",
+   0.3
+  ],
+  [
+   17.19,
+   "punch-thud",
+   0.5
+  ],
+  [
+   17.5,
+   "clawd-poof",
+   0.35
+  ],
+  [
+   17.52,
+   "tv-power-on",
+   0.4
+  ],
+  [
+   17.54,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   18.22,
+   "clawd-splash",
+   0.4
+  ],
+  [
+   18.5,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   18.66,
+   "swish-slide-light",
+   0.4
+  ],
+  [
+   19.1,
+   "success-soft",
+   0.35
+  ],
+  [
+   19.16,
+   "clawd-poof",
+   0.3
+  ],
+  [
+   19.28,
+   "shimmer-sparkle-short",
+   0.35
+  ],
+  [
+   19.3,
+   "clawd-yay",
+   0.3
+  ]
+ ]
+}

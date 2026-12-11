@@ -1,0 +1,848 @@
+{
+ "name": "The guide gets the spotlight, the five toss in a page each; the guide bounces along into the DMs",
+ "description": "gd_ var1211 v5: The guide gets the spotlight, the five toss in a page each; the guide bounces along into the DMs (reels/95/gd_var/make_gd.py)",
+ "posterAt": 53.165,
+ "face": [
+  {
+   "t0": 50.731,
+   "t1": 55.598,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    50.728,
+    "I'VE PUT THE"
+   ],
+   [
+    51.028,
+    "*SETUP OF ALL"
+   ],
+   [
+    51.628,
+    "*FIVE IN A"
+   ],
+   [
+    52.162,
+    "*FREE"
+   ],
+   [
+    52.362,
+    "*GUIDE"
+   ],
+   [
+    52.862,
+    "COMMENT"
+   ],
+   [
+    53.028,
+    "*MCP AND I'LL"
+   ],
+   [
+    53.995,
+    "SEND IT"
+   ],
+   [
+    54.195,
+    "STRAIGHT OVER"
+   ],
+   [
+    54.628,
+    "TO YOU IN"
+   ],
+   [
+    54.862,
+    "THE *DMS"
+   ]
+  ],
+  "gaps": [
+   [
+    55.27,
+    56.598
+   ],
+   [
+    52.88,
+    56.0
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   51.028,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   51.048,
+   "lock-click-a",
+   1.0
+  ],
+  [
+   51.428,
+   "lock-click-b",
+   0.718
+  ],
+  [
+   51.495,
+   "lock-click-b",
+   0.718
+  ],
+  [
+   51.562,
+   "lock-click-b",
+   0.718
+  ],
+  [
+   51.628,
+   "lock-click-b",
+   0.718
+  ],
+  [
+   51.628,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   51.695,
+   "lock-click-b",
+   0.718
+  ],
+  [
+   51.735,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   51.842,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   51.948,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   52.055,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   52.162,
+   "clawd-fanfare",
+   0.622
+  ],
+  [
+   52.362,
+   "paper-slide-b",
+   1.0
+  ],
+  [
+   52.862,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   53.028,
+   "key-press-a",
+   1.0
+  ],
+  [
+   53.062,
+   "clawd-land",
+   1.0
+  ],
+  [
+   53.098,
+   "key-press-b",
+   1.0
+  ],
+  [
+   53.168,
+   "key-press-a",
+   1.0
+  ],
+  [
+   53.495,
+   "click-mouse",
+   1.0
+  ],
+  [
+   53.525,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   53.895,
+   "appear-flip-quick",
+   1.0
+  ],
+  [
+   53.995,
+   "notify-in",
+   1.0
+  ],
+  [
+   54.195,
+   "clawd-jump",
+   0.275
+  ],
+  [
+   54.451,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   54.706,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   54.962,
+   "drop-chip",
+   1.0
+  ],
+  [
+   55.062,
+   "clawd-fanfare",
+   0.622
+  ],
+  [
+   55.112,
+   "clawd-yay",
+   0.285
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/gd_show",
+   "at": 50.728,
+   "until": 52.862,
+   "props": {
+    "box": [
+     50,
+     240,
+     980,
+     590
+    ],
+    "floor": 760,
+    "curtain": [
+     [
+      50.728,
+      0
+     ],
+     [
+      51.028,
+      0
+     ],
+     [
+      51.178,
+      1
+     ]
+    ],
+    "lights": [
+     {
+      "x": 540,
+      "on": [
+       [
+        0,
+        0
+       ],
+       [
+        51.028,
+        0
+       ],
+       [
+        51.038,
+        1
+       ]
+      ],
+      "w": 300
+     },
+     {
+      "x": 140,
+      "on": [
+       [
+        0,
+        0
+       ],
+       [
+        51.428,
+        0
+       ],
+       [
+        51.438,
+        1
+       ]
+      ],
+      "w": 120
+     },
+     {
+      "x": 255,
+      "on": [
+       [
+        0,
+        0
+       ],
+       [
+        51.495,
+        0
+       ],
+       [
+        51.505,
+        1
+       ]
+      ],
+      "w": 120
+     },
+     {
+      "x": 370,
+      "on": [
+       [
+        0,
+        0
+       ],
+       [
+        51.562,
+        0
+       ],
+       [
+        51.572,
+        1
+       ]
+      ],
+      "w": 120
+     },
+     {
+      "x": 710,
+      "on": [
+       [
+        0,
+        0
+       ],
+       [
+        51.628,
+        0
+       ],
+       [
+        51.638,
+        1
+       ]
+      ],
+      "w": 120
+     },
+     {
+      "x": 825,
+      "on": [
+       [
+        0,
+        0
+       ],
+       [
+        51.695,
+        0
+       ],
+       [
+        51.705,
+        1
+       ]
+      ],
+      "w": 120
+     }
+    ],
+    "confetti": {
+     "at": 52.162,
+     "dur": 0.7
+    },
+    "actors": [
+     {
+      "id": "perplexity",
+      "u": 5,
+      "uniform": "perplexity",
+      "from": 51.428,
+      "sc": [
+       [
+        51.428,
+        0.5
+       ],
+       [
+        51.495,
+        1.0
+       ]
+      ],
+      "carry": [
+       {
+        "t0": 51.428,
+        "t1": 51.488,
+        "kind": "sheet",
+        "w": 60,
+        "h": 44
+       }
+      ],
+      "track": [
+       {
+        "t0": 51.428,
+        "t1": 52.162,
+        "kind": "hold",
+        "to": [
+         140,
+         760,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": 1
+       },
+       {
+        "t0": 52.162,
+        "t1": 52.862,
+        "kind": "hold",
+        "to": [
+         140,
+         760,
+         "card"
+        ],
+        "pose": "hooray",
+        "mood": "excited"
+       }
+      ]
+     },
+     {
+      "id": "playwright",
+      "u": 5,
+      "uniform": "playwright",
+      "from": 51.495,
+      "sc": [
+       [
+        51.495,
+        0.5
+       ],
+       [
+        51.562,
+        1.0
+       ]
+      ],
+      "carry": [
+       {
+        "t0": 51.495,
+        "t1": 51.595,
+        "kind": "sheet",
+        "w": 60,
+        "h": 44
+       }
+      ],
+      "track": [
+       {
+        "t0": 51.495,
+        "t1": 52.162,
+        "kind": "hold",
+        "to": [
+         255,
+         760,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": 1
+       },
+       {
+        "t0": 52.162,
+        "t1": 52.862,
+        "kind": "hold",
+        "to": [
+         255,
+         760,
+         "card"
+        ],
+        "pose": "hooray",
+        "mood": "excited"
+       }
+      ]
+     },
+     {
+      "id": "firecrawl",
+      "u": 5,
+      "uniform": "firecrawl",
+      "from": 51.562,
+      "sc": [
+       [
+        51.562,
+        0.5
+       ],
+       [
+        51.629,
+        1.0
+       ]
+      ],
+      "carry": [
+       {
+        "t0": 51.562,
+        "t1": 51.702,
+        "kind": "sheet",
+        "w": 60,
+        "h": 44
+       }
+      ],
+      "track": [
+       {
+        "t0": 51.562,
+        "t1": 52.162,
+        "kind": "hold",
+        "to": [
+         370,
+         760,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": 1
+       },
+       {
+        "t0": 52.162,
+        "t1": 52.862,
+        "kind": "hold",
+        "to": [
+         370,
+         760,
+         "card"
+        ],
+        "pose": "hooray",
+        "mood": "excited"
+       }
+      ]
+     },
+     {
+      "id": "hyperframes",
+      "u": 5,
+      "uniform": "hyperframes",
+      "from": 51.628,
+      "sc": [
+       [
+        51.628,
+        0.5
+       ],
+       [
+        51.695,
+        1.0
+       ]
+      ],
+      "carry": [
+       {
+        "t0": 51.628,
+        "t1": 51.808,
+        "kind": "sheet",
+        "w": 60,
+        "h": 44
+       }
+      ],
+      "track": [
+       {
+        "t0": 51.628,
+        "t1": 52.162,
+        "kind": "hold",
+        "to": [
+         710,
+         760,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": -1
+       },
+       {
+        "t0": 52.162,
+        "t1": 52.862,
+        "kind": "hold",
+        "to": [
+         710,
+         760,
+         "card"
+        ],
+        "pose": "hooray",
+        "mood": "excited"
+       }
+      ]
+     },
+     {
+      "id": "chrome",
+      "u": 5,
+      "uniform": "chrome",
+      "from": 51.695,
+      "sc": [
+       [
+        51.695,
+        0.5
+       ],
+       [
+        51.762,
+        1.0
+       ]
+      ],
+      "carry": [
+       {
+        "t0": 51.695,
+        "t1": 51.915,
+        "kind": "sheet",
+        "w": 60,
+        "h": 44
+       }
+      ],
+      "track": [
+       {
+        "t0": 51.695,
+        "t1": 52.162,
+        "kind": "hold",
+        "to": [
+         825,
+         760,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": -1
+       },
+       {
+        "t0": 52.162,
+        "t1": 52.862,
+        "kind": "hold",
+        "to": [
+         825,
+         760,
+         "card"
+        ],
+        "pose": "hooray",
+        "mood": "excited"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/gd_guide",
+   "at": 50.728,
+   "until": 52.862,
+   "props": {
+    "book": {
+     "x": 540,
+     "y": 760,
+     "w": 260,
+     "h": 210,
+     "at": 51.028,
+     "closeAt": 52.295,
+     "sticker": {
+      "at": 52.162,
+      "text": "FREE"
+     }
+    },
+    "pile": [
+     {
+      "at": 51.628,
+      "from": [
+       140,
+       640
+      ]
+     },
+     {
+      "at": 51.735,
+      "from": [
+       255,
+       640
+      ]
+     },
+     {
+      "at": 51.842,
+      "from": [
+       370,
+       640
+      ]
+     },
+     {
+      "at": 51.948,
+      "from": [
+       710,
+       640
+      ]
+     },
+     {
+      "at": 52.055,
+      "from": [
+       825,
+       640
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/gd_dm",
+   "at": 52.862,
+   "until": 55.577,
+   "props": {
+    "at": 52.862,
+    "box": [
+     140,
+     256,
+     800,
+     558
+    ],
+    "commentAt": 52.862,
+    "typeAt": 53.028,
+    "pressAt": 53.495,
+    "postAt": 53.525,
+    "swapAt": 53.895,
+    "pickAt": 53.995,
+    "throwAt": 54.195,
+    "landAt": 54.962,
+    "u": 5,
+    "track": [
+     {
+      "t0": 52.862,
+      "t1": 53.062,
+      "kind": "jump",
+      "from": [
+       960,
+       800,
+       "card"
+      ],
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "h": 70
+     },
+     {
+      "t0": 53.062,
+      "t1": 53.295,
+      "kind": "hold",
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "mood": "happy",
+      "dir": -1
+     },
+     {
+      "t0": 53.295,
+      "t1": 53.495,
+      "kind": "jump",
+      "from": [
+       870,
+       715,
+       "card"
+      ],
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "h": 60,
+      "stomp": true
+     },
+     {
+      "t0": 53.495,
+      "t1": 53.625,
+      "kind": "hold",
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "pose": "press",
+      "mood": "excited"
+     },
+     {
+      "t0": 53.625,
+      "t1": 53.995,
+      "kind": "hold",
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "pose": "fistpump",
+      "dir": -1
+     },
+     {
+      "t0": 53.995,
+      "t1": 54.195,
+      "kind": "hold",
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "mood": "excited",
+      "emote": "exclaim"
+     },
+     {
+      "t0": 54.195,
+      "t1": 54.962,
+      "kind": "hold",
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "mood": "excited",
+      "dir": -1
+     },
+     {
+      "t0": 54.962,
+      "t1": 55.898,
+      "kind": "hold",
+      "to": [
+       870,
+       715,
+       "card"
+      ],
+      "pose": "hooray",
+      "mood": "excited"
+     }
+    ],
+    "delivery": "bounce",
+    "cheer": [
+     {
+      "uniform": "perplexity",
+      "x": 250,
+      "u": 3.5,
+      "at": 55.012
+     },
+     {
+      "uniform": "playwright",
+      "x": 345,
+      "u": 3.5,
+      "at": 55.079
+     },
+     {
+      "uniform": "firecrawl",
+      "x": 440,
+      "u": 3.5,
+      "at": 55.145
+     },
+     {
+      "uniform": "hyperframes",
+      "x": 535,
+      "u": 3.5,
+      "at": 55.212
+     },
+     {
+      "uniform": "chrome",
+      "x": 630,
+      "u": 3.5,
+      "at": 55.279
+     }
+    ]
+   },
+   "sfx": false
+  }
+ ]
+}

@@ -1,0 +1,1241 @@
+{
+ "name": "Workshop re-staged: Clawd drops in with a magnifier, the five pop in big, then march out",
+ "description": "gd_ var1211 v4: Workshop re-staged: Clawd drops in with a magnifier, the five pop in big, then march out (reels/95/gd_var/make_gd.py)",
+ "posterAt": 1.766,
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 0.928,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 0.928,
+   "t1": 2.228,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 2.228,
+   "t1": 3.533,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    -0.005,
+    "IF YOU'RE USING"
+   ],
+   [
+    0.395,
+    "*CLAUDE AND YOU"
+   ],
+   [
+    0.728,
+    "DON'T HAVE"
+   ],
+   [
+    0.928,
+    "THESE"
+   ],
+   [
+    1.062,
+    "*FIVE"
+   ],
+   [
+    1.295,
+    "*MCPS INSTALLED"
+   ],
+   [
+    2.228,
+    "YOU'RE"
+   ],
+   [
+    2.395,
+    "GENERALLY"
+   ],
+   [
+    2.762,
+    "*MISSING OUT"
+   ]
+  ],
+  "gaps": [
+   [
+    3.49,
+    4.533
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   0.228,
+   "clawd-land",
+   1.0
+  ],
+  [
+   0.728,
+   "clawd-cloth",
+   0.84
+  ],
+  [
+   1.062,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.128,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.195,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.262,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.295,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.328,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.362,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.428,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.495,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.562,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.828,
+   "impact-light",
+   1.0
+  ],
+  [
+   1.848,
+   "success-soft",
+   1.0
+  ],
+  [
+   2.762,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   2.762,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   2.828,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   2.895,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   2.962,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   3.028,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   3.128,
+   "clawd-fall",
+   0.538
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/workshop",
+   "at": 0,
+   "until": 0.928,
+   "props": {
+    "at": 0,
+    "sockets": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "fill": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "logo": "shared/logos/playwright.svg",
+      "fill": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/fc_icon.png",
+      "fill": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/hf_icon.png",
+      "fill": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/cd_icon.png",
+      "fill": [
+       [
+        0,
+        0
+       ]
+      ]
+     }
+    ],
+    "door": false,
+    "actors": [
+     {
+      "id": "hero",
+      "u": 9,
+      "held": [
+       [
+        0,
+        ""
+       ],
+       [
+        0.728,
+        "magnifier"
+       ]
+      ],
+      "track": [
+       {
+        "t0": 0,
+        "t1": 0.228,
+        "kind": "jump",
+        "from": [
+         760,
+         420,
+         "card"
+        ],
+        "to": [
+         540,
+         786,
+         "card"
+        ],
+        "h": 30,
+        "stomp": true
+       },
+       {
+        "t0": 0.228,
+        "t1": 0.728,
+        "kind": "hold",
+        "to": [
+         540,
+         786,
+         "card"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 0.728,
+        "t1": 1.028,
+        "kind": "hold",
+        "to": [
+         540,
+         786,
+         "card"
+        ],
+        "mood": "worried",
+        "emote": "question"
+       }
+      ]
+     }
+    ],
+    "props": []
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/gd_stage",
+   "at": 0.928,
+   "until": 2.228,
+   "props": {
+    "at": 0.928,
+    "k": 1.8,
+    "x": 35,
+    "y": 220,
+    "layers": [
+     {
+      "name": "workshop",
+      "props": {
+       "at": 0.928,
+       "box": [
+        0,
+        0,
+        560,
+        620
+       ],
+       "slots": [
+        80,
+        180,
+        280,
+        380,
+        480
+       ],
+       "sockets": [
+        {
+         "logo": "shared/logos/perplexity.icon.svg",
+         "fill": [
+          [
+           0,
+           0
+          ],
+          [
+           1.828,
+           1
+          ]
+         ],
+         "plug": {
+          "at": 1.828,
+          "y": 185
+         }
+        },
+        {
+         "logo": "shared/logos/playwright.svg",
+         "fill": [
+          [
+           0,
+           0
+          ],
+          [
+           1.828,
+           1
+          ]
+         ],
+         "plug": {
+          "at": 1.828,
+          "y": 185
+         }
+        },
+        {
+         "logo": "reels/95/assets/fc_icon.png",
+         "fill": [
+          [
+           0,
+           0
+          ],
+          [
+           1.828,
+           1
+          ]
+         ],
+         "plug": {
+          "at": 1.828,
+          "y": 185
+         }
+        },
+        {
+         "logo": "reels/95/assets/hf_icon.png",
+         "fill": [
+          [
+           0,
+           0
+          ],
+          [
+           1.828,
+           1
+          ]
+         ],
+         "plug": {
+          "at": 1.828,
+          "y": 185
+         }
+        },
+        {
+         "logo": "reels/95/assets/cd_icon.png",
+         "fill": [
+          [
+           0,
+           0
+          ],
+          [
+           1.828,
+           1
+          ]
+         ],
+         "plug": {
+          "at": 1.828,
+          "y": 185
+         }
+        }
+       ],
+       "numbersAt": 1.062,
+       "door": false,
+       "actors": [
+        {
+         "id": "hero",
+         "u": 7,
+         "held": [
+          [
+           0.928,
+           "magnifier"
+          ],
+          [
+           1.828,
+           ""
+          ]
+         ],
+         "track": [
+          {
+           "t0": 0.928,
+           "t1": 1.828,
+           "kind": "hold",
+           "to": [
+            330,
+            576,
+            "card"
+           ],
+           "mood": "wide",
+           "dir": 1
+          },
+          {
+           "t0": 1.828,
+           "t1": 2.328,
+           "kind": "hold",
+           "to": [
+            330,
+            576,
+            "card"
+           ],
+           "pose": "hooray"
+          }
+         ]
+        },
+        {
+         "id": "mcp1",
+         "u": 5,
+         "uniform": "perplexity",
+         "badgeAt": 1.295,
+         "from": 1.062,
+         "sc": [
+          [
+           1.062,
+           0.4
+          ],
+          [
+           1.129,
+           1.0
+          ]
+         ],
+         "track": [
+          {
+           "t0": 1.062,
+           "t1": 1.828,
+           "kind": "hold",
+           "to": [
+            80,
+            280,
+            "card"
+           ],
+           "mood": "happy"
+          },
+          {
+           "t0": 1.828,
+           "t1": 2.328,
+           "kind": "hold",
+           "to": [
+            80,
+            280,
+            "card"
+           ],
+           "pose": "fistpump",
+           "dir": 1
+          }
+         ]
+        },
+        {
+         "id": "mcp2",
+         "u": 5,
+         "uniform": "playwright",
+         "badgeAt": 1.362,
+         "from": 1.128,
+         "sc": [
+          [
+           1.128,
+           0.4
+          ],
+          [
+           1.195,
+           1.0
+          ]
+         ],
+         "track": [
+          {
+           "t0": 1.128,
+           "t1": 1.828,
+           "kind": "hold",
+           "to": [
+            180,
+            280,
+            "card"
+           ],
+           "mood": "happy"
+          },
+          {
+           "t0": 1.828,
+           "t1": 2.328,
+           "kind": "hold",
+           "to": [
+            180,
+            280,
+            "card"
+           ],
+           "pose": "fistpump",
+           "dir": 1
+          }
+         ]
+        },
+        {
+         "id": "mcp3",
+         "u": 5,
+         "uniform": "firecrawl",
+         "badgeAt": 1.428,
+         "from": 1.195,
+         "sc": [
+          [
+           1.195,
+           0.4
+          ],
+          [
+           1.262,
+           1.0
+          ]
+         ],
+         "track": [
+          {
+           "t0": 1.195,
+           "t1": 1.828,
+           "kind": "hold",
+           "to": [
+            280,
+            280,
+            "card"
+           ],
+           "mood": "happy"
+          },
+          {
+           "t0": 1.828,
+           "t1": 2.328,
+           "kind": "hold",
+           "to": [
+            280,
+            280,
+            "card"
+           ],
+           "pose": "fistpump",
+           "dir": 1
+          }
+         ]
+        },
+        {
+         "id": "mcp4",
+         "u": 5,
+         "uniform": "hyperframes",
+         "badgeAt": 1.495,
+         "from": 1.262,
+         "sc": [
+          [
+           1.262,
+           0.4
+          ],
+          [
+           1.329,
+           1.0
+          ]
+         ],
+         "track": [
+          {
+           "t0": 1.262,
+           "t1": 1.828,
+           "kind": "hold",
+           "to": [
+            380,
+            280,
+            "card"
+           ],
+           "mood": "happy"
+          },
+          {
+           "t0": 1.828,
+           "t1": 2.328,
+           "kind": "hold",
+           "to": [
+            380,
+            280,
+            "card"
+           ],
+           "pose": "fistpump",
+           "dir": 1
+          }
+         ]
+        },
+        {
+         "id": "mcp5",
+         "u": 5,
+         "uniform": "chrome",
+         "badgeAt": 1.562,
+         "from": 1.328,
+         "sc": [
+          [
+           1.328,
+           0.4
+          ],
+          [
+           1.395,
+           1.0
+          ]
+         ],
+         "track": [
+          {
+           "t0": 1.328,
+           "t1": 1.828,
+           "kind": "hold",
+           "to": [
+            480,
+            280,
+            "card"
+           ],
+           "mood": "happy"
+          },
+          {
+           "t0": 1.828,
+           "t1": 2.328,
+           "kind": "hold",
+           "to": [
+            480,
+            280,
+            "card"
+           ],
+           "pose": "fistpump",
+           "dir": 1
+          }
+         ]
+        }
+       ],
+       "props": []
+      }
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/workshop",
+   "at": 2.228,
+   "until": 3.512,
+   "props": {
+    "at": 2.228,
+    "sockets": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "fill": [
+       [
+        0,
+        1
+       ],
+       [
+        2.762,
+        0
+       ]
+      ],
+      "dim": [
+       [
+        3.128,
+        0
+       ],
+       [
+        3.228,
+        1
+       ]
+      ],
+      "plug": {
+       "at": 0,
+       "until": 2.762,
+       "y": 408
+      }
+     },
+     {
+      "logo": "shared/logos/playwright.svg",
+      "fill": [
+       [
+        0,
+        1
+       ],
+       [
+        2.828,
+        0
+       ]
+      ],
+      "dim": [
+       [
+        3.128,
+        0
+       ],
+       [
+        3.228,
+        1
+       ]
+      ],
+      "plug": {
+       "at": 0,
+       "until": 2.828,
+       "y": 408
+      }
+     },
+     {
+      "logo": "reels/95/assets/fc_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ],
+       [
+        2.895,
+        0
+       ]
+      ],
+      "dim": [
+       [
+        3.128,
+        0
+       ],
+       [
+        3.228,
+        1
+       ]
+      ],
+      "plug": {
+       "at": 0,
+       "until": 2.895,
+       "y": 408
+      }
+     },
+     {
+      "logo": "reels/95/assets/hf_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ],
+       [
+        2.962,
+        0
+       ]
+      ],
+      "dim": [
+       [
+        3.128,
+        0
+       ],
+       [
+        3.228,
+        1
+       ]
+      ],
+      "plug": {
+       "at": 0,
+       "until": 2.962,
+       "y": 408
+      }
+     },
+     {
+      "logo": "reels/95/assets/cd_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ],
+       [
+        3.028,
+        0
+       ]
+      ],
+      "dim": [
+       [
+        3.128,
+        0
+       ],
+       [
+        3.228,
+        1
+       ]
+      ],
+      "plug": {
+       "at": 0,
+       "until": 3.028,
+       "y": 408
+      }
+     }
+    ],
+    "door": [
+     [
+      0,
+      0
+     ],
+     [
+      2.762,
+      1
+     ],
+     [
+      3.555,
+      0
+     ]
+    ],
+    "actors": [
+     {
+      "id": "hero",
+      "u": 9,
+      "track": [
+       {
+        "t0": 2.228,
+        "t1": 2.762,
+        "kind": "hold",
+        "to": [
+         560,
+         786,
+         "card"
+        ],
+        "pose": "hooray"
+       },
+       {
+        "t0": 2.762,
+        "t1": 3.128,
+        "kind": "hold",
+        "to": [
+         560,
+         786,
+         "card"
+        ],
+        "mood": "worried",
+        "emote": "sweat"
+       },
+       {
+        "t0": 3.128,
+        "t1": 3.733,
+        "kind": "hold",
+        "to": [
+         560,
+         786,
+         "card"
+        ],
+        "pose": "facepalm",
+        "dir": -1
+       }
+      ]
+     },
+     {
+      "id": "mcp1",
+      "u": 6,
+      "uniform": "perplexity",
+      "until": 2.898,
+      "track": [
+       {
+        "t0": 2.228,
+        "t1": 2.762,
+        "kind": "hold",
+        "to": [
+         160,
+         520,
+         "card"
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 2.762,
+        "t1": 2.929,
+        "kind": "jump",
+        "from": [
+         160,
+         520,
+         "card"
+        ],
+        "to": [
+         70,
+         786,
+         "card"
+        ],
+        "h": 50
+       },
+       {
+        "t0": 2.929,
+        "t1": 2.898,
+        "kind": "run",
+        "from": [
+         70,
+         786,
+         "card"
+        ],
+        "to": [
+         134,
+         786,
+         "card"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        2.765,
+        1.0
+       ],
+       [
+        2.898,
+        0.55
+       ]
+      ],
+      "op": [
+       [
+        2.765,
+        1.0
+       ],
+       [
+        2.898,
+        0.0
+       ]
+      ]
+     },
+     {
+      "id": "mcp2",
+      "u": 6,
+      "uniform": "playwright",
+      "until": 3.045,
+      "track": [
+       {
+        "t0": 2.228,
+        "t1": 2.828,
+        "kind": "hold",
+        "to": [
+         330,
+         520,
+         "card"
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 2.828,
+        "t1": 2.995,
+        "kind": "jump",
+        "from": [
+         330,
+         520,
+         "card"
+        ],
+        "to": [
+         240,
+         786,
+         "card"
+        ],
+        "h": 50
+       },
+       {
+        "t0": 2.995,
+        "t1": 3.045,
+        "kind": "run",
+        "from": [
+         240,
+         786,
+         "card"
+        ],
+        "to": [
+         134,
+         786,
+         "card"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        2.912,
+        1.0
+       ],
+       [
+        3.045,
+        0.55
+       ]
+      ],
+      "op": [
+       [
+        2.912,
+        1.0
+       ],
+       [
+        3.045,
+        0.0
+       ]
+      ]
+     },
+     {
+      "id": "mcp3",
+      "u": 6,
+      "uniform": "firecrawl",
+      "until": 3.193,
+      "track": [
+       {
+        "t0": 2.228,
+        "t1": 2.895,
+        "kind": "hold",
+        "to": [
+         500,
+         520,
+         "card"
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 2.895,
+        "t1": 3.062,
+        "kind": "jump",
+        "from": [
+         500,
+         520,
+         "card"
+        ],
+        "to": [
+         410,
+         786,
+         "card"
+        ],
+        "h": 50
+       },
+       {
+        "t0": 3.062,
+        "t1": 3.193,
+        "kind": "run",
+        "from": [
+         410,
+         786,
+         "card"
+        ],
+        "to": [
+         134,
+         786,
+         "card"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        3.06,
+        1.0
+       ],
+       [
+        3.193,
+        0.55
+       ]
+      ],
+      "op": [
+       [
+        3.06,
+        1.0
+       ],
+       [
+        3.193,
+        0.0
+       ]
+      ]
+     },
+     {
+      "id": "mcp4",
+      "u": 6,
+      "uniform": "hyperframes",
+      "until": 3.341,
+      "track": [
+       {
+        "t0": 2.228,
+        "t1": 2.962,
+        "kind": "hold",
+        "to": [
+         670,
+         520,
+         "card"
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 2.962,
+        "t1": 3.129,
+        "kind": "jump",
+        "from": [
+         670,
+         520,
+         "card"
+        ],
+        "to": [
+         580,
+         786,
+         "card"
+        ],
+        "h": 50
+       },
+       {
+        "t0": 3.129,
+        "t1": 3.341,
+        "kind": "run",
+        "from": [
+         580,
+         786,
+         "card"
+        ],
+        "to": [
+         134,
+         786,
+         "card"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        3.208,
+        1.0
+       ],
+       [
+        3.341,
+        0.55
+       ]
+      ],
+      "op": [
+       [
+        3.208,
+        1.0
+       ],
+       [
+        3.341,
+        0.0
+       ]
+      ]
+     },
+     {
+      "id": "mcp5",
+      "u": 6,
+      "uniform": "chrome",
+      "until": 3.488,
+      "track": [
+       {
+        "t0": 2.228,
+        "t1": 3.028,
+        "kind": "hold",
+        "to": [
+         840,
+         520,
+         "card"
+        ],
+        "mood": "excited"
+       },
+       {
+        "t0": 3.028,
+        "t1": 3.195,
+        "kind": "jump",
+        "from": [
+         840,
+         520,
+         "card"
+        ],
+        "to": [
+         750,
+         786,
+         "card"
+        ],
+        "h": 50
+       },
+       {
+        "t0": 3.195,
+        "t1": 3.488,
+        "kind": "run",
+        "from": [
+         750,
+         786,
+         "card"
+        ],
+        "to": [
+         134,
+         786,
+         "card"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        3.355,
+        1.0
+       ],
+       [
+        3.488,
+        0.55
+       ]
+      ],
+      "op": [
+       [
+        3.355,
+        1.0
+       ],
+       [
+        3.488,
+        0.0
+       ]
+      ]
+     }
+    ],
+    "props": []
+   },
+   "sfx": false
+  }
+ ]
+}

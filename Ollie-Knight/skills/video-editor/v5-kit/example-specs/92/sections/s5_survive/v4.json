@@ -1,0 +1,307 @@
+{
+  "face": [
+    {
+      "t0": 24.696,
+      "t1": 27.86,
+      "mode": "split",
+      "z": 1.0
+    },
+    {
+      "t0": 27.86,
+      "t1": 29.246,
+      "mode": "split",
+      "z": 1.13
+    }
+  ],
+  "captions": {
+    "mode": "auto",
+    "keywords": [
+      "fresh",
+      "knock",
+      "survives",
+      "real"
+    ]
+  },
+  "name": "clawd1211 v4 s5_survive",
+  "description": "clawd1211 v4: BOXERS re-staged: boxers sprint in from both sides, punch the flags, four fall, one survives, gold REAL, real top finding card",
+  "autoSfx": false,
+  "bed": false,
+  "items": [
+    {
+      "type": "group",
+      "carry": true,
+      "sfx": false,
+      "items": [
+        {
+          "type": "custom",
+          "name": "92/a92_audit",
+          "at": 21.063,
+          "until": 24.996,
+          "props": {
+            "at": 21.063,
+            "wallAt": 22.45,
+            "secondAt": 21.1,
+            "secAt": 21.68,
+            "auditAt": 22.03,
+            "agentsAt": 22.46,
+            "goAt": 22.95,
+            "flags": [
+              23.7,
+              23.84,
+              24.1,
+              24.26,
+              24.38
+            ],
+            "outAt": 24.8,
+            "freshAt": 24.86,
+            "bounceAt": 25.14,
+            "knocksA": [
+              [
+                25.84,
+                0,
+                -1
+              ],
+              [
+                26.2,
+                3,
+                1
+              ],
+              [
+                26.64,
+                1,
+                1
+              ],
+              [
+                27.14,
+                1,
+                1
+              ]
+            ],
+            "knocksB": [
+              [
+                25.98,
+                4,
+                1
+              ],
+              [
+                26.46,
+                2,
+                1
+              ]
+            ],
+            "surviveAt": 27.14,
+            "realAt": 27.89,
+            "worthAt": 28.43,
+            "fixAt": 28.79,
+            "enter": "drop",
+            "boxEnter": "run"
+          }
+        }
+      ],
+      "until": 24.696
+    },
+    {
+      "type": "custom",
+      "name": "92/a92_audit",
+      "at": 24.696,
+      "until": 29.246,
+      "props": {
+        "at": 21.063,
+        "wallAt": 22.45,
+        "secondAt": 21.1,
+        "secAt": 21.68,
+        "auditAt": 22.03,
+        "agentsAt": 22.46,
+        "goAt": 22.95,
+        "flags": [
+          23.7,
+          23.84,
+          24.1,
+          24.26,
+          24.38
+        ],
+        "outAt": 24.8,
+        "freshAt": 24.86,
+        "bounceAt": 25.14,
+        "knocksA": [
+          [
+            25.84,
+            0,
+            -1
+          ],
+          [
+            26.2,
+            3,
+            1
+          ],
+          [
+            26.64,
+            1,
+            1
+          ],
+          [
+            27.14,
+            1,
+            1
+          ]
+        ],
+        "knocksB": [
+          [
+            25.98,
+            4,
+            1
+          ],
+          [
+            26.46,
+            2,
+            1
+          ]
+        ],
+        "surviveAt": 27.14,
+        "realAt": 27.89,
+        "worthAt": 28.43,
+        "fixAt": 28.79,
+        "enter": "drop",
+        "boxEnter": "run"
+      }
+    }
+  ],
+  "sfx": [
+    [
+      24.7,
+      "whoosh-fast-airy",
+      0.3
+    ],
+    [
+      24.93,
+      "pop-chip-in",
+      0.25
+    ],
+    [
+      25.14,
+      "clawd-boing",
+      0.3
+    ],
+    [
+      25.71,
+      "clawd-jump",
+      0.2
+    ],
+    [
+      25.84,
+      "punch-thud",
+      0.45
+    ],
+    [
+      25.85,
+      "clawd-jump",
+      0.2
+    ],
+    [
+      25.98,
+      "punch-thud",
+      0.45
+    ],
+    [
+      26.07,
+      "clawd-jump",
+      0.2
+    ],
+    [
+      26.09,
+      "clawd-fall",
+      0.22
+    ],
+    [
+      26.2,
+      "punch-thud",
+      0.45
+    ],
+    [
+      26.23,
+      "clawd-fall",
+      0.22
+    ],
+    [
+      26.33,
+      "clawd-jump",
+      0.2
+    ],
+    [
+      26.45,
+      "clawd-fall",
+      0.22
+    ],
+    [
+      26.46,
+      "punch-thud",
+      0.45
+    ],
+    [
+      26.51,
+      "clawd-jump",
+      0.2
+    ],
+    [
+      26.64,
+      "clawd-spring",
+      0.35
+    ],
+    [
+      26.64,
+      "punch-thud",
+      0.45
+    ],
+    [
+      26.71,
+      "clawd-fall",
+      0.22
+    ],
+    [
+      27.01,
+      "clawd-jump",
+      0.2
+    ],
+    [
+      27.14,
+      "clawd-boing",
+      0.4
+    ],
+    [
+      27.14,
+      "punch-thud",
+      0.45
+    ],
+    [
+      27.48,
+      "clawd-land",
+      0.35
+    ],
+    [
+      27.89,
+      "stamp-thump",
+      0.45
+    ],
+    [
+      27.92,
+      "shimmer-sparkle-short",
+      0.3
+    ],
+    [
+      28.43,
+      "notify-in",
+      0.35
+    ],
+    [
+      28.79,
+      "pop-chip-in",
+      0.3
+    ],
+    [
+      28.82,
+      "clawd-yay",
+      0.25
+    ]
+  ],
+  "posterAt": 28.6
+}

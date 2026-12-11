@@ -1,0 +1,1048 @@
+{
+ "name": "Face reset, the research engine, real sources, the calendar",
+ "description": "clawdled1211 v1: Face reset, the research engine, real sources, the calendar (GRAMMAR part 4; real captures listed in reels/95/ASSETS.md)",
+ "posterAt": 11.016,
+ "face": [
+  {
+   "t0": 7.667,
+   "t1": 7.75,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 7.75,
+   "t1": 8.928,
+   "mode": "full",
+   "z": 1.0
+  },
+  {
+   "t0": 8.928,
+   "t1": 10.895,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 10.895,
+   "t1": 13.395,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 13.395,
+   "t1": 14.365,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    7.828,
+    "*CLAUDE CAN NOW"
+   ],
+   [
+    8.095,
+    "*SEARCH ON ITS"
+   ],
+   [
+    8.495,
+    "*OWN NOW"
+   ],
+   [
+    8.928,
+    "BUT"
+   ],
+   [
+    9.062,
+    "*PERPLEXITY"
+   ],
+   [
+    9.595,
+    "HANDS IT A"
+   ],
+   [
+    9.962,
+    "PROPER"
+   ],
+   [
+    10.195,
+    "RESEARCH"
+   ],
+   [
+    10.595,
+    "*ENGINE WITH"
+   ],
+   [
+    11.128,
+    "*SOURCES"
+   ],
+   [
+    11.895,
+    "SO YOU'RE"
+   ],
+   [
+    12.128,
+    "WORKING OFF"
+   ],
+   [
+    12.495,
+    "*TODAY'S"
+   ],
+   [
+    12.928,
+    "*FACTS"
+   ],
+   [
+    13.395,
+    "NOT LAST"
+   ],
+   [
+    13.828,
+    "*YEAR'S"
+   ]
+  ],
+  "gaps": [
+   [
+    11.53,
+    11.895
+   ],
+   [
+    14.35,
+    15.365
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   8.928,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   9.062,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   9.595,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   9.962,
+   "pop-chip-in",
+   1.0
+  ],
+  [
+   10.162,
+   "clawd-spring",
+   0.771
+  ],
+  [
+   10.595,
+   "clawd-rumble",
+   1.0
+  ],
+  [
+   10.645,
+   "clawd-yay",
+   0.18
+  ],
+  [
+   10.895,
+   "drop-chip",
+   1.0
+  ],
+  [
+   11.128,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   11.158,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   11.328,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   11.358,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   11.528,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   11.558,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   11.895,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   12.495,
+   "pen-highlighter",
+   1.0
+  ],
+  [
+   12.928,
+   "pen-highlighter",
+   1.0
+  ],
+  [
+   13.528,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   13.828,
+   "paper-slide-b",
+   1.0
+  ],
+  [
+   14.128,
+   "clawd-poof",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/claudewin",
+   "at": 7.667,
+   "until": 7.75,
+   "props": {
+    "x": 50,
+    "y": 240,
+    "w": 980,
+    "h": 590,
+    "title": "AI launches post",
+    "msgs": [
+     {
+      "id": "plan",
+      "kind": "plan",
+      "pre": true,
+      "at": 0,
+      "steps": [
+       {
+        "text": "Plan the post",
+        "doneAt": 0
+       },
+       {
+        "text": "Look up this week's launches",
+        "doneAt": 6.695
+       },
+       {
+        "text": "Write the post"
+       }
+      ],
+      "bar": [
+       [
+        6.595,
+        33
+       ],
+       [
+        6.845,
+        50
+       ]
+      ]
+     },
+     {
+      "id": "tool",
+      "kind": "tool",
+      "pre": true,
+      "at": 0,
+      "doneAt": 0,
+      "logo": "shared/logos/perplexity.icon.svg",
+      "text": "Perplexity: searched the web"
+     }
+    ],
+    "zoom": 1.45,
+    "at": 6.595,
+    "chips": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "name": "Perplexity",
+      "at": 0
+     }
+    ],
+    "actors": [
+     {
+      "id": "pplx",
+      "u": 4,
+      "uniform": "perplexity",
+      "carry": [
+       {
+        "t0": 6.595,
+        "t1": 6.795,
+        "kind": "sheet",
+        "text": "ANSWER",
+        "w": 170,
+        "h": 100,
+        "drop": {
+         "at": 6.595,
+         "to": [
+          115,
+          268
+         ],
+         "dur": 0.13333333333333333,
+         "scale": 0.3
+        }
+       }
+      ],
+      "track": [
+       {
+        "t0": 6.535,
+        "t1": 6.695,
+        "kind": "jump",
+        "from": [
+         380,
+         300,
+         "m:plan"
+        ],
+        "to": [
+         495,
+         86,
+         "m:plan"
+        ],
+        "h": 60
+       },
+       {
+        "t0": 6.695,
+        "t1": 7.162,
+        "kind": "hold",
+        "to": [
+         495,
+         86,
+         "m:plan"
+        ],
+        "pose": "fistpump",
+        "dir": -1
+       },
+       {
+        "t0": 7.162,
+        "t1": 7.362,
+        "kind": "run",
+        "from": [
+         495,
+         86,
+         "m:plan"
+        ],
+        "to": [
+         40,
+         30,
+         "logo:tool"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        7.222,
+        1.0
+       ],
+       [
+        7.302,
+        0.3
+       ]
+      ],
+      "op": [
+       [
+        7.242,
+        1
+       ],
+       [
+        7.302,
+        0
+       ]
+      ]
+     }
+    ],
+    "compTop": 314.897
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/workshop",
+   "at": 8.928,
+   "until": 10.895,
+   "props": {
+    "at": 8.928,
+    "sockets": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ],
+      "dim": [
+       [
+        0,
+        0
+       ]
+      ]
+     },
+     {
+      "logo": "shared/logos/playwright.svg",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ],
+      "dim": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/fc_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ],
+      "dim": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/hf_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ],
+      "dim": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/cd_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ],
+      "dim": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "shelf": false,
+    "door": false,
+    "actors": [
+     {
+      "id": "hero",
+      "u": 7.0,
+      "uniform": "perplexity",
+      "uniformAt": 10.595,
+      "held": [
+       [
+        0,
+        "magnifier"
+       ],
+       [
+        9.062,
+        ""
+       ]
+      ],
+      "carry": [
+       {
+        "t0": 9.595,
+        "t1": 9.962,
+        "kind": "crate",
+        "w": 150.0,
+        "h": 100.0,
+        "drop": {
+         "at": 9.842,
+         "to": [
+          560,
+          726.0
+         ],
+         "dur": 0.12
+        }
+       }
+      ],
+      "track": [
+       {
+        "t0": 8.928,
+        "t1": 9.062,
+        "kind": "hold",
+        "to": [
+         400,
+         786,
+         "card"
+        ],
+        "mood": "bored",
+        "dir": 1
+       },
+       {
+        "t0": 9.062,
+        "t1": 9.312,
+        "kind": "run",
+        "from": [
+         400,
+         786,
+         "card"
+        ],
+        "to": [
+         250,
+         786,
+         "card"
+        ],
+        "dir": -1
+       },
+       {
+        "t0": 9.312,
+        "t1": 9.595,
+        "kind": "hold",
+        "to": [
+         250,
+         786,
+         "card"
+        ],
+        "mood": "wide",
+        "emote": "exclaim"
+       },
+       {
+        "t0": 9.595,
+        "t1": 9.842,
+        "kind": "hold",
+        "to": [
+         250,
+         786,
+         "card"
+        ],
+        "pose": "carry",
+        "mood": "strain"
+       },
+       {
+        "t0": 9.842,
+        "t1": 10.595,
+        "kind": "hold",
+        "to": [
+         330,
+         786,
+         "card"
+        ],
+        "mood": "happy",
+        "dir": 1
+       },
+       {
+        "t0": 10.595,
+        "t1": 10.895,
+        "kind": "hold",
+        "to": [
+         330,
+         786,
+         "card"
+        ],
+        "pose": "hooray",
+        "mood": "excited",
+        "dir": 1
+       }
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "globe",
+      "x": 560,
+      "y": 786,
+      "u": 4.0,
+      "until": 9.062
+     },
+     {
+      "kind": "crane",
+      "x": 250,
+      "top": 365,
+      "len": 245,
+      "reach": [
+       [
+        9.062,
+        0
+       ],
+       [
+        9.312,
+        1
+       ],
+       [
+        9.695,
+        1
+       ],
+       [
+        9.995,
+        0
+       ]
+      ],
+      "hand": [
+       [
+        0,
+        1
+       ],
+       [
+        9.595,
+        0
+       ]
+      ],
+      "crate": {
+       "until": 9.595
+      },
+      "logo": "shared/logos/perplexity.icon.svg",
+      "until": 10.015
+     },
+     {
+      "kind": "crate",
+      "x": 560,
+      "y": 786,
+      "u": 7.0,
+      "at": 9.962,
+      "openAt": 10.012,
+      "until": 10.895
+     },
+     {
+      "kind": "engine",
+      "x": 560,
+      "y": 766.0,
+      "u": 8.0,
+      "at": 10.162,
+      "riseAt": 10.162,
+      "riseDur": 0.25,
+      "onAt": 10.595
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/px_board",
+   "at": 10.895,
+   "until": 13.395,
+   "props": {
+    "at": 10.895,
+    "withAt": 10.895,
+    "pins": [
+     11.128,
+     11.328,
+     11.528
+    ],
+    "soAt": 11.895,
+    "todayAt": 12.495,
+    "factsAt": 12.928,
+    "answer": {
+     "text": "Nano Banana 3, HappyWan, Canva Cora and Notion Custom Blocks"
+    },
+    "cards": [
+     {
+      "num": "1",
+      "name": "aitop3",
+      "title": "Launched this week"
+     },
+     {
+      "num": "2",
+      "name": "toolfitr",
+      "title": "New AI tools this week"
+     },
+     {
+      "num": "+",
+      "name": "8 more",
+      "title": "10 sources in total"
+     }
+    ],
+    "big": {
+     "name": "aitop3",
+     "l1": "New AI tools launched",
+     "l2": "this week",
+     "sub": "Updated through the day"
+    },
+    "actor": {
+     "id": "pplx",
+     "u": 13,
+     "uniform": "perplexity",
+     "held": [
+      [
+       0,
+       "magnifier"
+      ],
+      [
+       11.895,
+       "pen"
+      ]
+     ],
+     "track": [
+      {
+       "t0": 10.895,
+       "t1": 11.128,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "mood": "smug",
+       "dir": 1
+      },
+      {
+       "t0": 11.128,
+       "t1": 11.228,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "press",
+       "dir": 1
+      },
+      {
+       "t0": 11.228,
+       "t1": 11.328,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "mood": "happy",
+       "dir": 1
+      },
+      {
+       "t0": 11.328,
+       "t1": 11.428,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "press",
+       "dir": 1
+      },
+      {
+       "t0": 11.428,
+       "t1": 11.528,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "mood": "happy",
+       "dir": 1
+      },
+      {
+       "t0": 11.528,
+       "t1": 11.628,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "press",
+       "dir": 1
+      },
+      {
+       "t0": 11.628,
+       "t1": 11.895,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "fistpump",
+       "dir": -1
+      },
+      {
+       "t0": 11.895,
+       "t1": 12.495,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "mood": "happy",
+       "dir": -1
+      },
+      {
+       "t0": 12.495,
+       "t1": 12.695,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "fistpump",
+       "dir": -1,
+       "mood": "excited"
+      },
+      {
+       "t0": 12.695,
+       "t1": 12.928,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "mood": "smug",
+       "dir": -1
+      },
+      {
+       "t0": 12.928,
+       "t1": 13.128,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "fistpump",
+       "dir": -1,
+       "mood": "excited"
+      },
+      {
+       "t0": 13.128,
+       "t1": 13.395,
+       "kind": "hold",
+       "to": [
+        520,
+        1290,
+        "card"
+       ],
+       "pose": "hooray",
+       "mood": "excited"
+      },
+      {
+       "t0": 10.895,
+       "t1": 11.095,
+       "kind": "fx",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 12.495,
+       "t1": 12.795,
+       "kind": "fx",
+       "emote": "sparkles"
+      },
+      {
+       "t0": 12.928,
+       "t1": 13.228,
+       "kind": "fx",
+       "emote": "sparkles"
+      }
+     ]
+    },
+    "hat": [
+     [
+      0,
+      99
+     ]
+    ],
+    "geo": {
+     "box": [
+      35,
+      220,
+      1010,
+      1120
+     ],
+     "floor": 1290,
+     "answer": [
+      70,
+      262,
+      460,
+      640
+     ],
+     "cards": [
+      [
+       560,
+       262,
+       452,
+       190
+      ],
+      [
+       560,
+       472,
+       452,
+       190
+      ],
+      [
+       560,
+       682,
+       452,
+       190
+      ]
+     ],
+     "big": [
+      70,
+      300,
+      940,
+      420
+     ],
+     "pin": [
+      500,
+      284
+     ],
+     "hand": [
+      600,
+      1080
+     ],
+     "fa": 1.25,
+     "fc": 1.1
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/workshop",
+   "at": 13.395,
+   "until": 14.344,
+   "props": {
+    "at": 13.395,
+    "sockets": false,
+    "shelf": false,
+    "door": false,
+    "actors": [
+     {
+      "id": "pplx",
+      "u": 7.0,
+      "uniform": "perplexity",
+      "carry": [
+       {
+        "t0": 13.828,
+        "t1": 14.148,
+        "kind": "sheet",
+        "w": 150.0,
+        "h": 100.0,
+        "drop": {
+         "at": 14.008,
+         "to": [
+          830,
+          696
+         ],
+         "dur": 0.12,
+         "scale": 0.3
+        }
+       }
+      ],
+      "track": [
+       {
+        "t0": 13.395,
+        "t1": 13.528,
+        "kind": "hold",
+        "to": [
+         400,
+         786,
+         "card"
+        ],
+        "mood": "worried",
+        "emote": "question",
+        "dir": 1
+       },
+       {
+        "t0": 13.528,
+        "t1": 13.828,
+        "kind": "hold",
+        "to": [
+         400,
+         786,
+         "card"
+        ],
+        "pose": "heave",
+        "mood": "strain",
+        "dir": 1
+       },
+       {
+        "t0": 13.828,
+        "t1": 14.008,
+        "kind": "hold",
+        "to": [
+         400,
+         786,
+         "card"
+        ],
+        "pose": "carry",
+        "dir": 1
+       },
+       {
+        "t0": 14.008,
+        "t1": 14.665,
+        "kind": "hold",
+        "to": [
+         400,
+         786,
+         "card"
+        ],
+        "pose": "fistpump",
+        "mood": "happy",
+        "dir": 1
+       }
+      ]
+     }
+    ],
+    "props": [
+     {
+      "kind": "calendar",
+      "x": 540,
+      "y": 650,
+      "u": 12,
+      "from": "DEC 2025",
+      "to": "DEC 2026",
+      "tearAt": 13.828
+     },
+     {
+      "kind": "bin",
+      "x": 830,
+      "y": 786,
+      "u": 7,
+      "hitAt": 14.128
+     },
+     {
+      "kind": "poof",
+      "x": 830,
+      "y": 726.0,
+      "u": 8.0,
+      "at": 14.128
+     }
+    ]
+   },
+   "sfx": false
+  }
+ ]
+}

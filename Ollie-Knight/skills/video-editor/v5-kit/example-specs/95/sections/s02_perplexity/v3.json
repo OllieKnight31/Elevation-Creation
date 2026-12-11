@@ -1,0 +1,726 @@
+{
+ "name": "px v3: library run",
+ "description": "px1211 v3 library run: he sprints the aisle for a glowing book that opens into the answer, 3 glowing books stack into the answer, the 2025 book goes in the returns chute (reels/95/px1211/px_build.py)",
+ "posterAt": 5.6,
+ "face": [
+  {
+   "t0": 3.533,
+   "t1": 4.8,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 4.8,
+   "t1": 5.328,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 5.328,
+   "t1": 6.595,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 6.595,
+   "t1": 7.667,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    3.695,
+    "*FIRST UP"
+   ],
+   [
+    4.862,
+    "IT LETS"
+   ],
+   [
+    5.095,
+    "*CLAUDE"
+   ],
+   [
+    5.328,
+    "*LOOK THINGS UP"
+   ],
+   [
+    5.928,
+    "*LIVE ON THE"
+   ],
+   [
+    6.328,
+    "WEB"
+   ],
+   [
+    6.595,
+    "*HALFWAY"
+   ],
+   [
+    6.795,
+    "THROUGH YOUR"
+   ],
+   [
+    7.162,
+    "TASK"
+   ]
+  ],
+  "gaps": [
+   [
+    4.07,
+    4.862
+   ],
+   [
+    7.47,
+    8.667
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   3.695,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   3.962,
+   "clawd-land",
+   0.696
+  ],
+  [
+   4.295,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   4.862,
+   "pop-chip-in",
+   1.0
+  ],
+  [
+   5.095,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   5.135,
+   "clawd-yay",
+   0.18
+  ],
+  [
+   5.328,
+   "clawd-jump",
+   0.275
+  ],
+  [
+   5.528,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   5.578,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   5.695,
+   "paper-flip",
+   1.0
+  ],
+  [
+   5.828,
+   "clawd-jump",
+   0.275
+  ],
+  [
+   5.928,
+   "clawd-land",
+   1.0
+  ],
+  [
+   5.938,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   6.328,
+   "success-soft",
+   1.0
+  ],
+  [
+   6.358,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   6.595,
+   "drop-chip",
+   1.0
+  ],
+  [
+   6.695,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   7.162,
+   "clawd-jump",
+   0.174
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 3.533,
+   "until": 4.862,
+   "props": {
+    "at": 3.533,
+    "until": 4.862,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 1,
+    "done": [],
+    "hopAt": 3.695,
+    "name": {
+     "text": "PERPLEXITY",
+     "at": 4.295
+    },
+    "act": [
+     {
+      "t0": 3.962,
+      "t1": 4.295,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "mood": "excited"
+     },
+     {
+      "t0": 4.295,
+      "t1": 5.162,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "pose": "fistpump",
+      "dir": 1
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/claudewin",
+   "at": 4.862,
+   "until": 5.328,
+   "props": {
+    "x": 50,
+    "y": 240,
+    "w": 980,
+    "h": 590,
+    "title": "AI launches post",
+    "msgs": [
+     {
+      "id": "u",
+      "kind": "user",
+      "pre": true,
+      "at": 0,
+      "text": "Post on this week's AI launches",
+      "lines": 1.9
+     },
+     {
+      "id": "tool",
+      "kind": "tool",
+      "at": 4.862,
+      "pre": true,
+      "logo": "shared/logos/perplexity.icon.svg",
+      "text": "Perplexity: search the web"
+     }
+    ],
+    "zoom": 1.55,
+    "at": 4.862,
+    "compTop": 284.645,
+    "chips": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "name": "Perplexity",
+      "at": 4.862
+     }
+    ],
+    "actors": [
+     {
+      "id": "pplx",
+      "u": 5,
+      "uniform": "perplexity",
+      "uniformAt": 5.095,
+      "held": [
+       [
+        0,
+        "magnifier"
+       ]
+      ],
+      "track": [
+       {
+        "t0": 4.862,
+        "t1": 5.095,
+        "kind": "hold",
+        "to": [
+         515,
+         0,
+         "comp"
+        ],
+        "mood": "happy",
+        "dir": -1
+       },
+       {
+        "t0": 5.095,
+        "t1": 5.378,
+        "kind": "hold",
+        "to": [
+         515,
+         0,
+         "comp"
+        ],
+        "pose": "fistpump",
+        "dir": -1,
+        "mood": "excited"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/px_v3_lib",
+   "at": 5.328,
+   "until": 5.828,
+   "props": {
+    "scene": "run",
+    "at": 5.328,
+    "box": [
+     35,
+     220,
+     1010,
+     1120
+    ],
+    "floor": 1290,
+    "cases": [
+     [
+      60,
+      340,
+      300
+     ],
+     [
+      370,
+      690,
+      300
+     ],
+     [
+      720,
+      1010,
+      300
+     ]
+    ],
+    "T": {
+     "look": 5.328,
+     "things": 5.528,
+     "up": 5.795
+    },
+    "actor": {
+     "id": "pplx",
+     "u": 12,
+     "uniform": "perplexity",
+     "track": [
+      {
+       "t0": 5.327,
+       "t1": 5.498,
+       "kind": "run",
+       "from": [
+        190,
+        1290,
+        "card"
+       ],
+       "to": [
+        540,
+        1290,
+        "card"
+       ],
+       "dir": 1
+      },
+      {
+       "t0": 5.498,
+       "t1": 5.528,
+       "kind": "hold",
+       "to": [
+        540,
+        1290,
+        "card"
+       ],
+       "mood": "excited",
+       "dir": 1
+      },
+      {
+       "t0": 5.528,
+       "t1": 5.995,
+       "kind": "hold",
+       "to": [
+        540,
+        1290,
+        "card"
+       ],
+       "pose": "carry",
+       "mood": "excited"
+      }
+     ]
+    },
+    "book": [
+     500,
+     962,
+     70,
+     140
+    ],
+    "bookCase": [
+     1,
+     4
+    ],
+    "held": [
+     420,
+     700,
+     240,
+     170
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/px_answer",
+   "at": 5.695,
+   "until": 6.595,
+   "props": {
+    "x": 35,
+    "y": 220,
+    "w": 1010,
+    "h": 1120,
+    "bar": 64,
+    "at": 5.695,
+    "url": "perplexity.ai",
+    "favicon": "perplexity",
+    "chip": {
+     "logo": "claude",
+     "name": "Claude",
+     "at": 5.795
+    },
+    "query": "this week's AI tool launches",
+    "liveAt": 5.928,
+    "webAt": 6.328,
+    "answer": "Recent launches this week include Google's Nano Banana 3, Alibaba's HappyWan video model, Canva Cora and Notion Custom Blocks.",
+    "sources": [
+     [
+      "1",
+      "aitop3"
+     ],
+     [
+      "2",
+      "toolfitr"
+     ],
+     [
+      "+",
+      "8 more"
+     ]
+    ],
+    "bs": 1.3,
+    "boxY": 300,
+    "homeY": 180,
+    "ripples": [
+     {
+      "at": 5.928,
+      "x": 856.6,
+      "y": 470.6
+     }
+    ],
+    "actors": [
+     {
+      "id": "pplx",
+      "u": 10,
+      "uniform": "perplexity",
+      "track": [
+       {
+        "t0": 5.828,
+        "t1": 5.928,
+        "kind": "jump",
+        "from": [
+         505,
+         1070,
+         "card"
+        ],
+        "to": [
+         856.6,
+         421.20000000000005,
+         "body"
+        ],
+        "h": 80,
+        "stomp": true,
+        "ant": 0.04
+       },
+       {
+        "t0": 5.928,
+        "t1": 6.028,
+        "kind": "hold",
+        "to": [
+         856.6,
+         421.20000000000005,
+         "body"
+        ],
+        "pose": "press"
+       },
+       {
+        "t0": 6.028,
+        "t1": 6.228,
+        "kind": "jump",
+        "from": [
+         856.6,
+         421.20000000000005,
+         "body"
+        ],
+        "to": [
+         560,
+         980,
+         "body"
+        ],
+        "h": 50
+       },
+       {
+        "t0": 6.228,
+        "t1": 6.328,
+        "kind": "hold",
+        "to": [
+         560,
+         980,
+         "body"
+        ],
+        "pose": "tapfoot",
+        "dir": -1
+       },
+       {
+        "t0": 6.328,
+        "t1": 6.695,
+        "kind": "hold",
+        "to": [
+         560,
+         980,
+         "body"
+        ],
+        "pose": "fistpump",
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        5.828,
+        1.2
+       ],
+       [
+        5.928,
+        1.0
+       ],
+       [
+        6.028,
+        1.0
+       ],
+       [
+        6.228,
+        1.3
+       ]
+      ]
+     }
+    ],
+    "enter": {
+     "from": [
+      420,
+      700,
+      240,
+      170
+     ],
+     "dur": 0.13333333333333333
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/claudewin",
+   "at": 6.595,
+   "until": 7.646,
+   "props": {
+    "x": 50,
+    "y": 240,
+    "w": 980,
+    "h": 590,
+    "title": "AI launches post",
+    "msgs": [
+     {
+      "id": "plan",
+      "kind": "plan",
+      "pre": true,
+      "at": 0,
+      "steps": [
+       {
+        "text": "Plan the post",
+        "doneAt": 0
+       },
+       {
+        "text": "Look up this week's launches",
+        "doneAt": 6.695
+       },
+       {
+        "text": "Write the post"
+       }
+      ],
+      "bar": [
+       [
+        6.595,
+        33
+       ],
+       [
+        6.845,
+        50
+       ]
+      ]
+     },
+     {
+      "id": "tool",
+      "kind": "tool",
+      "pre": true,
+      "at": 0,
+      "doneAt": 0,
+      "logo": "shared/logos/perplexity.icon.svg",
+      "text": "Perplexity: searched the web"
+     }
+    ],
+    "zoom": 1.45,
+    "at": 6.595,
+    "chips": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "name": "Perplexity",
+      "at": 0
+     }
+    ],
+    "actors": [
+     {
+      "id": "pplx",
+      "u": 4,
+      "uniform": "perplexity",
+      "carry": [
+       {
+        "t0": 6.595,
+        "t1": 6.795,
+        "kind": "sheet",
+        "text": "ANSWER",
+        "w": 170,
+        "h": 100,
+        "drop": {
+         "at": 6.595,
+         "to": [
+          115,
+          268
+         ],
+         "dur": 0.13333333333333333,
+         "scale": 0.3
+        }
+       }
+      ],
+      "track": [
+       {
+        "t0": 6.535,
+        "t1": 6.695,
+        "kind": "jump",
+        "from": [
+         380,
+         300,
+         "m:plan"
+        ],
+        "to": [
+         495,
+         86,
+         "m:plan"
+        ],
+        "h": 60
+       },
+       {
+        "t0": 6.695,
+        "t1": 7.162,
+        "kind": "hold",
+        "to": [
+         495,
+         86,
+         "m:plan"
+        ],
+        "pose": "fistpump",
+        "dir": -1
+       },
+       {
+        "t0": 7.162,
+        "t1": 7.362,
+        "kind": "run",
+        "from": [
+         495,
+         86,
+         "m:plan"
+        ],
+        "to": [
+         40,
+         30,
+         "logo:tool"
+        ],
+        "dir": -1
+       }
+      ],
+      "sc": [
+       [
+        7.222,
+        1.0
+       ],
+       [
+        7.302,
+        0.3
+       ]
+      ],
+      "op": [
+       [
+        7.242,
+        1
+       ],
+       [
+        7.302,
+        0
+       ]
+      ]
+     }
+    ],
+    "compTop": 314.897
+   },
+   "sfx": false
+  }
+ ]
+}

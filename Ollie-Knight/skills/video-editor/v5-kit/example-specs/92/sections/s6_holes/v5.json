@@ -1,0 +1,521 @@
+{
+ "face": [
+  {
+   "t0": 29.246,
+   "t1": 30.795,
+   "mode": "screen"
+  },
+  {
+   "t0": 30.795,
+   "t1": 32.412,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 32.412,
+   "t1": 34.645,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "holes",
+   "anyone",
+   "scary",
+   "nowhere"
+  ]
+ },
+ "name": "clawd1211 v5 s6_holes",
+ "description": "v5 probe: the holes burst in (screen), Detective Clawd pokes a probe pole in each; thunk on 'in?', 'lead', 'nowhere', then the last hole yanks him in",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/a92_v5_bowl",
+     "at": 24.696,
+     "until": 29.246,
+     "props": {
+      "at": 24.696,
+      "freshAt": 24.86,
+      "bounceAt": 25.14,
+      "surviveAt": 27.14,
+      "realAt": 27.89,
+      "worthAt": 28.43,
+      "fixAt": 28.79,
+      "surv": 1,
+      "knocks": [
+       [
+        25.84,
+        0,
+        0
+       ],
+       [
+        25.98,
+        4,
+        1
+       ],
+       [
+        26.2,
+        3,
+        0
+       ],
+       [
+        26.46,
+        2,
+        1
+       ],
+       [
+        26.64,
+        1,
+        0
+       ],
+       [
+        27.14,
+        1,
+        1
+       ]
+      ]
+     }
+    }
+   ],
+   "until": 29.246
+  },
+  {
+   "type": "custom",
+   "name": "92/r92_v5_site",
+   "at": 29.246,
+   "until": 30.795,
+   "props": {
+    "at": 29.246,
+    "until": 30.795,
+    "scene": "probe",
+    "layout": {
+     "box": [
+      35,
+      220,
+      1010,
+      1250
+     ],
+     "gy": 1300,
+     "k": 1.35
+    },
+    "holes": [
+     {
+      "x": 230,
+      "y": 880,
+      "at": 30.062
+     },
+     {
+      "x": 440,
+      "y": 880,
+      "at": 30.162
+     },
+     {
+      "x": 650,
+      "y": 880,
+      "at": 30.262
+     },
+     {
+      "x": 860,
+      "y": 880,
+      "at": 30.395
+     }
+    ],
+    "hero": {
+     "kind": "detective",
+     "u": 13,
+     "track": [
+      {
+       "t0": 29.295,
+       "t1": 29.695,
+       "kind": "hold",
+       "to": [
+        245,
+        1300,
+        "card"
+       ],
+       "mood": "neutral"
+      },
+      {
+       "t0": 29.695,
+       "t1": 29.928,
+       "kind": "jump",
+       "from": [
+        245,
+        1300
+       ],
+       "to": [
+        230,
+        1300
+       ],
+       "h": 60
+      },
+      {
+       "t0": 29.928,
+       "t1": 30.395,
+       "kind": "hold",
+       "to": [
+        230,
+        1300,
+        "card"
+       ],
+       "mood": "wide"
+      },
+      {
+       "t0": 30.395,
+       "t1": 31.195,
+       "kind": "hold",
+       "to": [
+        230,
+        1300,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim",
+       "emoteDur": 0.3
+      }
+     ],
+     "sc": [
+      [
+       29.295,
+       0.3
+      ],
+      [
+       29.425,
+       1.0
+      ]
+     ]
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "92/r92_v5_site",
+   "at": 30.795,
+   "until": 34.645,
+   "props": {
+    "at": 30.795,
+    "until": 34.645,
+    "scene": "probe",
+    "holes": [
+     {
+      "x": 400,
+      "y": 680,
+      "at": 29.246
+     },
+     {
+      "x": 570,
+      "y": 680,
+      "at": 29.246
+     },
+     {
+      "x": 740,
+      "y": 680,
+      "at": 29.246
+     },
+     {
+      "x": 910,
+      "y": 680,
+      "at": 29.246
+     }
+    ],
+    "hero": {
+     "kind": "detective",
+     "u": 8,
+     "track": [
+      {
+       "t0": 30.795,
+       "t1": 31.528,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "pose": "shrug",
+       "dir": 1,
+       "mood": "worried",
+       "emote": "question"
+      },
+      {
+       "t0": 31.528,
+       "t1": 32.195,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "mood": "neutral"
+      },
+      {
+       "t0": 32.195,
+       "t1": 32.528,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim",
+       "emoteDur": 0.25
+      },
+      {
+       "t0": 32.528,
+       "t1": 33.195,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "mood": "neutral"
+      },
+      {
+       "t0": 33.195,
+       "t1": 33.862,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "mood": "worried",
+       "emote": "sweat"
+      },
+      {
+       "t0": 33.862,
+       "t1": 34.195,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "mood": "bored"
+      },
+      {
+       "t0": 34.195,
+       "t1": 34.462,
+       "kind": "hold",
+       "to": [
+        150,
+        790,
+        "card"
+       ],
+       "mood": "angry"
+      },
+      {
+       "t0": 34.462,
+       "t1": 34.682,
+       "kind": "jump",
+       "from": [
+        150,
+        790
+       ],
+       "to": [
+        850,
+        710
+       ],
+       "h": 30,
+       "mood": "wide",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 34.682,
+       "t1": 35.045,
+       "kind": "hold",
+       "to": [
+        850,
+        710,
+        "card"
+       ],
+       "mood": "wide"
+      }
+     ],
+     "held": [
+      [
+       0,
+       ""
+      ],
+      [
+       31.528,
+       "torch"
+      ]
+     ],
+     "arms": [
+      [
+       0,
+       ""
+      ],
+      [
+       31.528,
+       "fwd"
+      ]
+     ],
+     "shake": [
+      [
+       32.195,
+       4
+      ],
+      [
+       32.345,
+       0
+      ],
+      [
+       33.862,
+       4
+      ],
+      [
+       34.012,
+       0
+      ],
+      [
+       34.195,
+       4
+      ],
+      [
+       34.345,
+       0
+      ]
+     ],
+     "sc": [
+      [
+       34.582,
+       1
+      ],
+      [
+       34.702,
+       0.3
+      ]
+     ],
+     "op": [
+      [
+       34.622,
+       1
+      ],
+      [
+       34.722,
+       0
+      ]
+     ]
+    },
+    "pokes": [
+     {
+      "at": 32.195,
+      "hole": 0
+     },
+     {
+      "at": 33.862,
+      "hole": 1
+     },
+     {
+      "at": 34.195,
+      "hole": 2
+     },
+     {
+      "at": 34.462,
+      "hole": 3,
+      "kind": "yank"
+     }
+    ],
+    "poleFrom": 31.528,
+    "poleUntil": 34.722
+   },
+   "sfx": false
+  }
+ ],
+ "sfx": [
+  [
+   29.295,
+   "clawd-poof",
+   0.35
+  ],
+  [
+   29.695,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   29.928,
+   "clawd-land",
+   0.25
+  ],
+  [
+   30.062,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.162,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.262,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.395,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.395,
+   "clawd-boing",
+   0.2
+  ],
+  [
+   30.795,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   31.528,
+   "swish-quick",
+   0.3
+  ],
+  [
+   32.195,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   33.195,
+   "clawd-rumble",
+   0.3
+  ],
+  [
+   33.862,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   34.195,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   34.462,
+   "whoosh-fast-medium",
+   0.4
+  ],
+  [
+   34.462,
+   "clawd-fall",
+   0.35
+  ]
+ ],
+ "posterAt": 33.928
+}

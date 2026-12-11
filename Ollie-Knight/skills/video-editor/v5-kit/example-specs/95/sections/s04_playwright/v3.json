@@ -1,0 +1,515 @@
+{
+ "name": "s04_playwright v3: v3 robot arm",
+ "description": "pw_ VARIANTS_1211 v3: v3 robot arm (reels/95/pw_var/make_pw.py)",
+ "posterAt": 16.115,
+ "face": [
+  {
+   "t0": 14.365,
+   "t1": 14.898,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 14.898,
+   "t1": 15.598,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 15.598,
+   "t1": 17.865,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    14.395,
+    "SECOND"
+   ],
+   [
+    15.728,
+    "THINK OF IT"
+   ],
+   [
+    15.995,
+    "LIKE GIVING"
+   ],
+   [
+    16.395,
+    "*CLAUDE ITS"
+   ],
+   [
+    16.695,
+    "*OWN"
+   ],
+   [
+    16.928,
+    "*BROWSER TO"
+   ],
+   [
+    17.395,
+    "*DRIVE"
+   ]
+  ],
+  "gaps": [
+   [
+    14.87,
+    15.728
+   ],
+   [
+    17.69,
+    18.865
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   14.395,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   14.662,
+   "clawd-land",
+   0.696
+  ],
+  [
+   14.995,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   15.728,
+   "key-press-b",
+   1.0
+  ],
+  [
+   15.828,
+   "key-press-a",
+   1.0
+  ],
+  [
+   15.928,
+   "key-press-b",
+   1.0
+  ],
+  [
+   16.028,
+   "key-press-a",
+   1.0
+  ],
+  [
+   16.128,
+   "key-press-b",
+   1.0
+  ],
+  [
+   16.228,
+   "key-press-a",
+   1.0
+  ],
+  [
+   16.235,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   16.328,
+   "key-press-b",
+   1.0
+  ],
+  [
+   16.395,
+   "mouse-click-kenney",
+   1.0
+  ],
+  [
+   16.928,
+   "clawd-jump",
+   0.275
+  ],
+  [
+   17.128,
+   "clawd-land",
+   0.696
+  ],
+  [
+   17.395,
+   "lock-click-b",
+   1.0
+  ],
+  [
+   17.395,
+   "clawd-rumble",
+   1.0
+  ],
+  [
+   17.475,
+   "key-press-a",
+   1.0
+  ],
+  [
+   17.535,
+   "key-press-a",
+   1.0
+  ],
+  [
+   17.595,
+   "key-press-a",
+   1.0
+  ],
+  [
+   17.655,
+   "key-press-a",
+   1.0
+  ],
+  [
+   17.715,
+   "key-press-a",
+   1.0
+  ],
+  [
+   17.775,
+   "key-press-a",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 14.365,
+   "until": 15.728,
+   "props": {
+    "at": 14.365,
+    "until": 15.728,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 2,
+    "done": [
+     1
+    ],
+    "hopAt": 14.395,
+    "name": {
+     "text": "PLAYWRIGHT",
+     "at": 14.995
+    },
+    "act": [
+     {
+      "t0": 14.662,
+      "t1": 14.995,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "mood": "excited"
+     },
+     {
+      "t0": 14.995,
+      "t1": 16.028,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "pose": "fistpump",
+      "dir": 1
+     }
+    ],
+    "activeExtra": {
+     "visor": [
+      [
+       0,
+       0
+      ],
+      [
+       14.995,
+       0
+      ],
+      [
+       15.062,
+       1
+      ]
+     ]
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/claudewin",
+   "at": 15.728,
+   "until": 16.662,
+   "props": {
+    "x": 50,
+    "y": 240,
+    "w": 980,
+    "h": 590,
+    "title": "Supplier quotes",
+    "msgs": [
+     {
+      "id": "u",
+      "kind": "user",
+      "from": "composer",
+      "at": 16.428,
+      "text": "Send my quote request to both suppliers"
+     },
+     {
+      "id": "tool",
+      "kind": "tool",
+      "at": 16.495,
+      "logo": "shared/logos/playwright.svg",
+      "text": "Using Playwright: open both supplier sites"
+     }
+    ],
+    "zoom": 1.55,
+    "at": 15.728,
+    "chips": [
+     {
+      "logo": "shared/logos/playwright.svg",
+      "name": "Playwright",
+      "at": 0
+     }
+    ],
+    "composer": {
+     "text": "Send my quote request to both suppliers",
+     "t0": 15.728,
+     "rate": 60,
+     "sendAt": 16.395
+    },
+    "actors": [
+     {
+      "id": "plain",
+      "u": 4,
+      "track": [
+       {
+        "t0": 15.728,
+        "t1": 16.235,
+        "kind": "hold",
+        "to": [
+         330,
+         -3,
+         "comp"
+        ],
+        "pose": "type",
+        "taps": [
+         15.728,
+         15.828,
+         15.928,
+         16.028,
+         16.128,
+         16.228,
+         16.328
+        ]
+       },
+       {
+        "t0": 16.235,
+        "t1": 16.395,
+        "kind": "jump",
+        "from": [
+         330,
+         0,
+         "comp"
+        ],
+        "to": [
+         0,
+         -28,
+         "send"
+        ],
+        "h": 50,
+        "stomp": true,
+        "ant": 0.04
+       },
+       {
+        "t0": 16.395,
+        "t1": 16.495,
+        "kind": "hold",
+        "to": [
+         0,
+         -28,
+         "send"
+        ],
+        "pose": "press"
+       },
+       {
+        "t0": 16.495,
+        "t1": 16.662,
+        "kind": "hold",
+        "to": [
+         0,
+         -28,
+         "send"
+        ],
+        "mood": "happy"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/pw_v3_arm",
+   "at": 16.662,
+   "until": 17.844,
+   "props": {
+    "scene": "stage",
+    "at": 16.662,
+    "until": 17.844,
+    "floorY": 800,
+    "win": [
+     480,
+     300,
+     520,
+     440
+    ],
+    "browserAt": 16.928,
+    "url": "brambleworth.co.uk",
+    "winTitle": "Brambleworth",
+    "typeAt": 17.475,
+    "rate": 40,
+    "cab": {
+     "x": 200,
+     "y": 800,
+     "s": 8,
+     "lever": [
+      [
+       17.395,
+       0
+      ],
+      [
+       17.495,
+       1
+      ]
+     ]
+    },
+    "arm": {
+     "S": [
+      265,
+      705
+     ],
+     "L1": 280,
+     "L2": 260,
+     "tip": [
+      [
+       16.662,
+       360,
+       600
+      ],
+      [
+       17.395,
+       360,
+       600
+      ],
+      [
+       17.475,
+       640,
+       337
+      ]
+     ],
+     "press": [
+      17.475,
+      17.535,
+      17.595,
+      17.655,
+      17.715,
+      17.775
+     ]
+    },
+    "actors": [
+     {
+      "id": "pw",
+      "uniform": "playwright",
+      "visor": [
+       [
+        0,
+        1
+       ]
+      ],
+      "u": 8,
+      "track": [
+       {
+        "t0": 16.662,
+        "t1": 16.928,
+        "kind": "hold",
+        "to": [
+         150,
+         800,
+         "card"
+        ],
+        "mood": "excited",
+        "emote": "exclaim",
+        "dir": 1
+       },
+       {
+        "t0": 16.928,
+        "t1": 17.128,
+        "kind": "jump",
+        "from": [
+         150,
+         800,
+         "card"
+        ],
+        "to": [
+         168,
+         785,
+         "card"
+        ],
+        "h": 70
+       },
+       {
+        "t0": 17.128,
+        "t1": 17.395,
+        "kind": "hold",
+        "to": [
+         168,
+         785,
+         "card"
+        ],
+        "pose": "sit",
+        "mood": "happy",
+        "dir": 1
+       },
+       {
+        "t0": 17.395,
+        "t1": 18.165,
+        "kind": "hold",
+        "to": [
+         168,
+         785,
+         "card"
+        ],
+        "pose": "sit",
+        "mood": "excited",
+        "dir": 1
+       },
+       {
+        "t0": 17.395,
+        "t1": 18.165,
+        "kind": "fx",
+        "emote": "sparkles"
+       }
+      ],
+      "inCab": true
+     }
+    ]
+   },
+   "sfx": false
+  }
+ ]
+}

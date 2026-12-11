@@ -1,0 +1,419 @@
+{
+ "name": "Roll-call 3, Clawd hoovers firecrawl.dev into a clear bag, empties it into Claude",
+ "description": "fc_ v3 (rust): Roll-call 3, Clawd hoovers firecrawl.dev into a clear bag, empties it into Claude (real values: reels/95/ASSETS.md lines 153 to 158)",
+ "posterAt": 25.882,
+ "face": [
+  {
+   "t0": 23.265,
+   "t1": 24.499,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 24.499,
+   "t1": 27.132,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 27.132,
+   "t1": 28.499,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    23.428,
+    "THIRD IS"
+   ],
+   [
+    24.528,
+    "GIVE"
+   ],
+   [
+    24.628,
+    "*CLAUDE A WEB"
+   ],
+   [
+    25.028,
+    "*ADDRESS AND"
+   ],
+   [
+    25.395,
+    "*FIRECRAWL"
+   ],
+   [
+    25.728,
+    "*PULLS"
+   ],
+   [
+    25.995,
+    "*EVERYTHING OFF"
+   ],
+   [
+    26.495,
+    "THAT PAGE"
+   ],
+   [
+    27.128,
+    "THEN IT"
+   ],
+   [
+    27.362,
+    "*DROPS INTO"
+   ],
+   [
+    27.662,
+    "WHATEVER"
+   ],
+   [
+    27.928,
+    "YOU'RE"
+   ],
+   [
+    28.128,
+    "*BUILDING"
+   ],
+   [
+    28.362,
+    "SO"
+   ]
+  ],
+  "gaps": [
+   [
+    23.79,
+    24.528
+   ],
+   [
+    28.71,
+    29.499
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   23.428,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   23.695,
+   "clawd-land",
+   0.696
+  ],
+  [
+   23.728,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   24.528,
+   "key-press-b",
+   1.0
+  ],
+  [
+   24.595,
+   "key-press-a",
+   1.0
+  ],
+  [
+   24.662,
+   "key-press-b",
+   1.0
+  ],
+  [
+   24.729,
+   "key-press-a",
+   1.0
+  ],
+  [
+   24.796,
+   "key-press-b",
+   1.0
+  ],
+  [
+   24.863,
+   "key-press-a",
+   1.0
+  ],
+  [
+   25.028,
+   "toggle-on",
+   1.0
+  ],
+  [
+   25.195,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   25.728,
+   "clawd-splash",
+   1.0
+  ],
+  [
+   25.995,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   26.262,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   26.529,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   26.628,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   27.222,
+   "clawd-jump",
+   0.174
+  ],
+  [
+   27.362,
+   "drop-chip",
+   1.0
+  ],
+  [
+   28.128,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   28.148,
+   "pop-chip-in",
+   0.854
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 23.265,
+   "until": 24.528,
+   "props": {
+    "at": 23.265,
+    "until": 24.528,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 3,
+    "done": [
+     1,
+     2
+    ],
+    "hopAt": 23.428,
+    "name": {
+     "text": "FIRECRAWL",
+     "at": 23.728
+    },
+    "act": [
+     {
+      "t0": 23.695,
+      "t1": 23.728,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "mood": "excited"
+     },
+     {
+      "t0": 23.728,
+      "t1": 24.828,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "pose": "press",
+      "dir": 1,
+      "emote": "none"
+     }
+    ],
+    "activeExtra": {
+     "uniformAt": 23.728,
+     "sc": [
+      [
+       23.728,
+       1
+      ],
+      [
+       23.861,
+       1.3
+      ]
+     ]
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/claudewin",
+   "at": 24.528,
+   "until": 25.028,
+   "props": {
+    "x": 50,
+    "y": 240,
+    "w": 980,
+    "h": 590,
+    "title": "Landing page",
+    "msgs": [],
+    "zoom": 1.55,
+    "at": 24.528,
+    "chips": [
+     {
+      "logo": "reels/95/assets/fc_icon.png",
+      "name": "Firecrawl",
+      "at": 0
+     }
+    ],
+    "composer": {
+     "text": "firecrawl.dev",
+     "t0": 24.528,
+     "rate": 30,
+     "linkAt": 25.028
+    },
+    "actors": [
+     {
+      "id": "plain",
+      "u": 4,
+      "track": [
+       {
+        "t0": 24.528,
+        "t1": 25.328,
+        "kind": "hold",
+        "to": [
+         300,
+         -3,
+         "comp"
+        ],
+        "pose": "type",
+        "taps": [
+         24.528,
+         24.595,
+         24.662,
+         24.729,
+         24.796,
+         24.863
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/fc_v3_vac",
+   "at": 25.028,
+   "until": 27.128,
+   "props": {
+    "linkAt": 25.028,
+    "andAt": 25.195,
+    "fcAt": 25.395,
+    "pullsAt": 25.728,
+    "pageAt": 26.628,
+    "until": 27.128,
+    "from": [
+     93,
+     588,
+     896,
+     130
+    ],
+    "chunks": [
+     25.728,
+     25.995,
+     26.262
+    ],
+    "cw": {
+     "x": 50,
+     "y": 240,
+     "w": 980,
+     "h": 590,
+     "title": "Landing page",
+     "msgs": [],
+     "zoom": 1.55,
+     "at": 24.528,
+     "chips": [
+      {
+       "logo": "reels/95/assets/fc_icon.png",
+       "name": "Firecrawl",
+       "at": 0
+      }
+     ],
+     "composer": {
+      "text": "firecrawl.dev",
+      "t0": 24.528,
+      "rate": 30,
+      "linkAt": 25.028
+     },
+     "actors": [
+      {
+       "id": "plain",
+       "u": 4,
+       "track": [
+        {
+         "t0": 24.528,
+         "t1": 25.328,
+         "kind": "hold",
+         "to": [
+          300,
+          -3,
+          "comp"
+         ],
+         "pose": "type",
+         "taps": [
+          24.528,
+          24.595,
+          24.662,
+          24.729,
+          24.796,
+          24.863
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/fc_drop",
+   "at": 27.128,
+   "until": 28.478,
+   "props": {
+    "at": 27.128,
+    "until": 28.999,
+    "dropsAt": 27.362,
+    "replyAt": 27.512,
+    "buildAt": 28.128,
+    "carry": "bag",
+    "geo": "split"
+   },
+   "sfx": false
+  }
+ ]
+}

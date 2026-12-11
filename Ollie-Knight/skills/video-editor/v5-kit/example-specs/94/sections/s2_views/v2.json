@@ -1,0 +1,194 @@
+{
+ "name": "Slot lever",
+ "description": "Clawd-led v2 (option 2, clawd1211): the real post rebuilt as a card (@gathint, 'Vibe coded my parents' TV this afternoon!', 17 Oct 2026, 972, 35k) beside a pixel slot machine whose reels are the view count. Clawd poofs in on 'And', points at the post on 'post', highlight on 'actually', grabs the lever ball on 'started', yanks it on 'has', reels spin on 'over' and stop on '8', '.8' and 'million' (8 .8 M); jackpot bulbs and coins; VIEWS lights on 'views'.",
+ "face": [
+  {
+   "t0": 3.433,
+   "t1": 6.566,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    3.52,
+    "AND THE"
+   ],
+   [
+    3.7,
+    "*POST"
+   ],
+   [
+    3.88,
+    "THAT ACTUALLY"
+   ],
+   [
+    4.22,
+    "STARTED THIS"
+   ],
+   [
+    4.64,
+    "HAS OVER"
+   ],
+   [
+    4.94,
+    "*8.8"
+   ],
+   [
+    5.6,
+    "*MILLION"
+   ],
+   [
+    5.92,
+    "*VIEWS"
+   ]
+  ],
+  "gaps": [
+   [
+    6.273,
+    6.566
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v2_slot",
+   "at": 3.433,
+   "until": 6.545,
+   "sfx": false,
+   "props": {
+    "andAt": 3.495,
+    "postAt": 3.695,
+    "hiAt": 3.995,
+    "strikeAt": 4.195,
+    "thisAt": 4.462,
+    "hopAt": 4.628,
+    "igniteAt": 4.728,
+    "launchAt": 4.928,
+    "pointAt": 4.928,
+    "millionAt": 5.595,
+    "viewsAt": 5.895,
+    "at": 3.433,
+    "until": 6.545
+   }
+  }
+ ],
+ "posterAt": 5.795,
+ "sfx": [
+  [
+   3.495,
+   "clawd-poof",
+   0.4
+  ],
+  [
+   3.695,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   3.695,
+   "pluck-chip",
+   0.4
+  ],
+  [
+   3.995,
+   "pen-highlighter",
+   0.4
+  ],
+  [
+   4.145,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   4.395,
+   "latch-secure",
+   0.35
+  ],
+  [
+   4.628,
+   "lock-heavy",
+   0.45
+  ],
+  [
+   4.728,
+   "clawd-land",
+   0.3
+  ],
+  [
+   4.728,
+   "count-up-1s",
+   0.3
+  ],
+  [
+   4.928,
+   "stamp-thump",
+   0.45
+  ],
+  [
+   4.928,
+   "stamp-thump",
+   0.45
+  ],
+  [
+   5.595,
+   "alarm-soft",
+   0.25
+  ],
+  [
+   5.595,
+   "number-land",
+   0.45
+  ],
+  [
+   5.625,
+   "clawd-fanfare",
+   0.35
+  ],
+  [
+   5.645,
+   "tick-1",
+   0.2
+  ],
+  [
+   5.685,
+   "tick-1",
+   0.2
+  ],
+  [
+   5.725,
+   "tick-1",
+   0.2
+  ],
+  [
+   5.765,
+   "tick-1",
+   0.2
+  ],
+  [
+   5.805,
+   "tick-1",
+   0.2
+  ],
+  [
+   5.845,
+   "tick-1",
+   0.2
+  ],
+  [
+   5.895,
+   "data-number-land",
+   0.4
+  ],
+  [
+   5.925,
+   "clawd-yay",
+   0.3
+  ]
+ ]
+}

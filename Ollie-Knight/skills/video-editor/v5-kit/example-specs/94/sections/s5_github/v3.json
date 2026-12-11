@@ -1,0 +1,147 @@
+{
+ "name": "Sunset launch pad, padlock springs FREE, the real repo slides up as the mission screen",
+ "description": "clawd1211 v3 (g94_): Sunset launch pad, padlock springs FREE, the real repo slides up as the mission screen",
+ "face": [
+  {
+   "t0": 19.699,
+   "t1": 20.959,
+   "mode": "full",
+   "z": 1.0
+  },
+  {
+   "t0": 20.959,
+   "t1": 23.232,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    19.78,
+    "BUT HERE'S"
+   ],
+   [
+    20.0,
+    "THE BIT"
+   ],
+   [
+    20.16,
+    "I *LIKE"
+   ],
+   [
+    20.42,
+    "THE MOST"
+   ],
+   [
+    21.06,
+    "THAT"
+   ],
+   [
+    21.14,
+    "*AFTERNOON"
+   ],
+   [
+    21.44,
+    "PROJECT IS"
+   ],
+   [
+    21.88,
+    "NOW"
+   ],
+   [
+    22.08,
+    "*FREE"
+   ],
+   [
+    22.36,
+    "AND IT'S"
+   ],
+   [
+    22.66,
+    "ON *GITHUB"
+   ]
+  ],
+  "gaps": [
+   [
+    23.121,
+    23.232
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/g94_v3_launch",
+   "at": 20.959,
+   "until": 23.211,
+   "props": {
+    "at": 20.959,
+    "aftAt": 21.128,
+    "projAt": 21.428,
+    "freeAt": 22.062,
+    "andAt": 22.328,
+    "onAt": 22.628,
+    "ghAt": 22.795,
+    "until": 23.211
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 23.075,
+ "sfx": [
+  [
+   21.128,
+   "shimmer-bright-short",
+   1.0
+  ],
+  [
+   21.428,
+   "impact-heavy-soft",
+   1.0
+  ],
+  [
+   21.458,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   21.728,
+   "latch-secure",
+   1.0
+  ],
+  [
+   22.062,
+   "unlock-key",
+   1.0
+  ],
+  [
+   22.112,
+   "clawd-yay",
+   0.18
+  ],
+  [
+   22.312,
+   "clawd-fall",
+   0.34
+  ],
+  [
+   22.628,
+   "appear-flip-quick",
+   1.0
+  ],
+  [
+   22.795,
+   "pen-tick-marker",
+   1.0
+  ],
+  [
+   22.825,
+   "clawd-yay",
+   0.285
+  ]
+ ]
+}

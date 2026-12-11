@@ -1,0 +1,226 @@
+{
+ "name": "Animator's desk: FROM HEYGEN stamp, flipbook to the top of the pile, Claude draws the pages",
+ "description": "hf_ v3 (2026-12-11 variants): Animator's desk: FROM HEYGEN stamp, flipbook to the top of the pile, Claude draws the pages",
+ "posterAt": 34.983,
+ "face": [
+  {
+   "t0": 32.766,
+   "t1": 34.599,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 34.599,
+   "t1": 34.662,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 34.662,
+   "t1": 37.199,
+   "mode": "screen",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    33.028,
+    "FOURTH"
+   ],
+   [
+    33.528,
+    "*HYPERFRAMES"
+   ],
+   [
+    33.895,
+    "FROM *HEYGEN"
+   ],
+   [
+    34.662,
+    "AND THIS IS"
+   ],
+   [
+    34.995,
+    "THE ONE I"
+   ],
+   [
+    35.295,
+    "TRY"
+   ],
+   [
+    35.428,
+    "*FIRST BECAUSE"
+   ],
+   [
+    35.995,
+    "*CLAUDE"
+   ],
+   [
+    36.228,
+    "*WRITES THE"
+   ],
+   [
+    36.628,
+    "*ANIMATIONS AND"
+   ]
+  ],
+  "gaps": [
+   [
+    37.39,
+    38.199
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   33.028,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   33.295,
+   "clawd-land",
+   0.696
+  ],
+  [
+   33.528,
+   "toggle-on",
+   0.718
+  ],
+  [
+   33.895,
+   "clawd-cloth",
+   0.84
+  ],
+  [
+   34.128,
+   "stamp-thump",
+   1.0
+  ],
+  [
+   35.128,
+   "paper-slide-a",
+   1.0
+  ],
+  [
+   35.428,
+   "drop-chip",
+   1.0
+  ],
+  [
+   35.478,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   35.995,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   36.228,
+   "paper-flip",
+   0.757
+  ],
+  [
+   36.328,
+   "paper-flip",
+   0.757
+  ],
+  [
+   36.428,
+   "paper-flip",
+   0.757
+  ],
+  [
+   36.528,
+   "paper-flip",
+   0.757
+  ],
+  [
+   36.628,
+   "paper-flip",
+   0.757
+  ],
+  [
+   36.628,
+   "success-soft",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 32.766,
+   "until": 33.528,
+   "props": {
+    "at": 32.766,
+    "until": 33.528,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 4,
+    "done": [
+     1,
+     2,
+     3
+    ],
+    "hopAt": 33.028
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v3_flip",
+   "at": 33.528,
+   "until": 34.662,
+   "props": {
+    "beat": "stamp",
+    "at": 33.528,
+    "until": 34.662,
+    "liftAt": 33.895,
+    "slamAt": 34.128
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v3_flip",
+   "at": 34.662,
+   "until": 35.995,
+   "props": {
+    "beat": "stack",
+    "at": 34.662,
+    "until": 35.995,
+    "take": 35.128,
+    "land": 35.428
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v3_flip",
+   "at": 35.995,
+   "until": 37.178,
+   "props": {
+    "beat": "flipdraw",
+    "at": 35.995,
+    "until": 37.178,
+    "claudeAt": 35.995,
+    "writeAt": 36.228,
+    "playAt": 36.628
+   },
+   "sfx": false
+  }
+ ]
+}

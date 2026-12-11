@@ -1,0 +1,218 @@
+{
+ "name": "Squeegee cradle",
+ "description": "Clawd-led v4 (picks re-staged, clawd1211): Clawd on a window cleaner's cradle at the foot of the crammed TV with a screen wide squeegee, fuming (frame 0); fist pump on 'Claude', blade up on 'to'; full screen on 'hack': the blade slaps the glass (glitch); on 'wipe' the cradle is hoisted up the screen and scrapes every row off from the bottom up, the apps raining to the floor; clean screen and a cheer on 'apps'.",
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 0.928,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 0.928,
+   "t1": 3.433,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    0.0,
+    "PEOPLE ARE"
+   ],
+   [
+    0.32,
+    "USING CLAUDE"
+   ],
+   [
+    0.72,
+    "TO *HACK"
+   ],
+   [
+    1.12,
+    "THEIR SMART"
+   ],
+   [
+    1.42,
+    "*TVS"
+   ],
+   [
+    1.66,
+    "AND *WIPE"
+   ],
+   [
+    2.04,
+    "OUT ALL"
+   ],
+   [
+    2.48,
+    "THEIR"
+   ],
+   [
+    2.62,
+    "*BUILT-IN"
+   ],
+   [
+    2.98,
+    "*APPS"
+   ]
+  ],
+  "gaps": [
+   [
+    3.281,
+    3.433
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v4_cradle",
+   "at": 0.0,
+   "until": 3.412,
+   "sfx": false,
+   "props": {
+    "claudeAt": 0.495,
+    "jumpAt": 0.695,
+    "hackAt": 0.928,
+    "theirAt": 1.095,
+    "tvsAt": 1.395,
+    "windAt": 1.795,
+    "wipeAt": 1.895,
+    "outAt": 2.028,
+    "allAt": 2.162,
+    "builtAt": 2.595,
+    "wipeEnd": 2.795,
+    "appsAt": 2.962,
+    "at": 0.0,
+    "until": 3.412
+   }
+  }
+ ],
+ "posterAt": 3.162,
+ "sfx": [
+  [
+   0.0,
+   "clawd-grr",
+   0.4
+  ],
+  [
+   0.0,
+   "clawd-land",
+   0.3
+  ],
+  [
+   0.2,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.4,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.495,
+   "shimmer-sparkle-short",
+   0.3
+  ],
+  [
+   0.695,
+   "swish-lift-medium",
+   0.35
+  ],
+  [
+   0.928,
+   "channel-static-burst",
+   0.35
+  ],
+  [
+   0.928,
+   "clawd-splash",
+   0.45
+  ],
+  [
+   1.395,
+   "clawd-creak",
+   0.4
+  ],
+  [
+   1.795,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   1.895,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   1.895,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   1.895,
+   "zip-lift-soft",
+   0.45
+  ],
+  [
+   2.075,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.255,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.295,
+   "tick-wood",
+   0.28
+  ],
+  [
+   2.435,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.475,
+   "tick-wood",
+   0.28
+  ],
+  [
+   2.615,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.655,
+   "tick-wood",
+   0.28
+  ],
+  [
+   2.835,
+   "tick-wood",
+   0.28
+  ],
+  [
+   2.962,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   2.962,
+   "impact-soft",
+   0.4
+  ],
+  [
+   3.012,
+   "shimmer-bright-short",
+   0.3
+  ]
+ ]
+}

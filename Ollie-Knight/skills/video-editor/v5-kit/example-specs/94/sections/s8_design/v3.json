@@ -1,0 +1,145 @@
+{
+ "name": "Paint by words (Clawd-led)",
+ "description": "clawd1211 u94_ v3: the TV shows a paint-by-words template (regions labelled dark / big tile / my app); Clawd grabs a roller on 'tell', loads it on 'Claude', rolls the screen dark on 'design', rolls four big coloured tiles on 'look', dabs the app icons in on 'own', hooray on 'words'. screen.",
+ "face": [
+  {
+   "t0": 35.133,
+   "t1": 37.966,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    35.22,
+    "OR YOU"
+   ],
+   [
+    35.42,
+    "JUST TELL"
+   ],
+   [
+    35.78,
+    "*CLAUDE"
+   ],
+   [
+    35.92,
+    "WHAT YOU"
+   ],
+   [
+    36.16,
+    "WANT THE"
+   ],
+   [
+    36.4,
+    "*DESIGN"
+   ],
+   [
+    36.66,
+    "TO LOOK"
+   ],
+   [
+    36.9,
+    "LIKE IN"
+   ],
+   [
+    37.18,
+    "YOUR *OWN"
+   ],
+   [
+    37.44,
+    "*WORDS"
+   ]
+  ],
+  "gaps": [
+   [
+    37.871,
+    37.966
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/u94_v3_paint",
+   "at": 35.133,
+   "until": 37.945,
+   "sfx": false,
+   "props": {
+    "at": 35.133,
+    "tellAt": 35.562,
+    "loadAt": 35.728,
+    "darkAt": 36.362,
+    "tilesAt": 36.728,
+    "appsAt": 37.195,
+    "doneAt": 37.395
+   }
+  }
+ ],
+ "posterAt": 37.595,
+ "sfx": [
+  [
+   35.562,
+   "clawd-cloth",
+   0.35
+  ],
+  [
+   35.728,
+   "pop-high",
+   0.25
+  ],
+  [
+   36.362,
+   "swish-quick",
+   0.35
+  ],
+  [
+   36.392,
+   "swish-slide-light",
+   0.4
+  ],
+  [
+   36.728,
+   "swish-quick",
+   0.35
+  ],
+  [
+   36.758,
+   "swish-slide-light",
+   0.4
+  ],
+  [
+   37.195,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   37.255,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   37.315,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   37.375,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   37.395,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   37.395,
+   "success-soft",
+   0.3
+  ]
+ ]
+}

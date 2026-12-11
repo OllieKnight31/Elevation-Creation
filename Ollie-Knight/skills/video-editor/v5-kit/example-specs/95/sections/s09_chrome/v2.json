@@ -1,0 +1,221 @@
+{
+ "name": "Roll-call 5, the surfer plants his Claude board in Chrome",
+ "description": "cr1211 v2: Roll-call 5, the surfer plants his Claude board in Chrome (reels/95/cr1211/cr_build.py)",
+ "posterAt": 43.565,
+ "face": [
+  {
+   "t0": 41.265,
+   "t1": 41.865,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 41.865,
+   "t1": 43.065,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 43.065,
+   "t1": 44.928,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 44.928,
+   "t1": 45.865,
+   "mode": "full"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    41.328,
+    "AND FIFTH"
+   ],
+   [
+    41.895,
+    "THE *MCP"
+   ],
+   [
+    43.062,
+    "IT *PLUGS"
+   ],
+   [
+    43.428,
+    "*CLAUDE INTO"
+   ],
+   [
+    43.928,
+    "YOUR *CHROME YOU"
+   ],
+   [
+    44.395,
+    "ALREADY USE"
+   ],
+   [
+    44.928,
+    "EVERY SINGLE"
+   ],
+   [
+    45.495,
+    "DAY"
+   ]
+  ],
+  "gaps": [
+   [
+    41.67,
+    41.895
+   ],
+   [
+    42.77,
+    43.062
+   ],
+   [
+    45.79,
+    46.865
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   41.395,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   41.662,
+   "clawd-land",
+   0.696
+  ],
+  [
+   41.995,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   43.062,
+   "clawd-creak",
+   1.0
+  ],
+  [
+   43.108,
+   "clawd-splash",
+   1.0
+  ],
+  [
+   43.228,
+   "impact-light",
+   1.0
+  ],
+  [
+   43.428,
+   "success-soft",
+   1.0
+  ],
+  [
+   43.458,
+   "clawd-yay",
+   0.18
+  ],
+  [
+   44.062,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   44.162,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   44.262,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   44.628,
+   "pop-chip-in",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 41.265,
+   "until": 43.062,
+   "props": {
+    "at": 41.265,
+    "until": 43.062,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 5,
+    "done": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "hopAt": 41.395,
+    "name": {
+     "text": "CHROME",
+     "at": 41.995
+    },
+    "act": [
+     {
+      "t0": 41.662,
+      "t1": 41.995,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "mood": "excited"
+     },
+     {
+      "t0": 41.995,
+      "t1": 43.362,
+      "kind": "hold",
+      "to": [
+       540,
+       786,
+       "card"
+      ],
+      "pose": "fistpump",
+      "dir": 1
+     }
+    ],
+    "activeExtra": {
+     "badgeAt": 41.995
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/cr_v2_surf",
+   "at": 43.062,
+   "until": 44.928,
+   "props": {
+    "at": 43.062,
+    "plugAt": 43.228,
+    "conAt": 43.428,
+    "chromeAt": 44.062,
+    "useAt": 44.628,
+    "part": "s09"
+   },
+   "sfx": false
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "face": [
+  {
+   "t0": 12.93,
+   "t1": 14.55,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 14.55,
+   "t1": 16.563,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "attacker",
+   "tested"
+  ]
+ },
+ "name": "clawd1211 v1 s3_attacker",
+ "description": "Clawd-led. vault: Red heaves the wheel, eyes glow red on 'attacker' (screen); loose brick flips to TESTED? (split)",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "92/o92_attacker",
+   "at": 12.93,
+   "until": 14.55,
+   "props": {
+    "part": "vault"
+   }
+  },
+  {
+   "type": "custom",
+   "name": "92/o92_attacker",
+   "at": 14.55,
+   "until": 16.563,
+   "props": {
+    "part": "wall"
+   }
+  }
+ ],
+ "sfx": [
+  [
+   12.98,
+   "lock-click-a",
+   0.3
+  ],
+  [
+   13.26,
+   "lock-click-b",
+   0.3
+  ],
+  [
+   13.46,
+   "lock-click-a",
+   0.3
+  ],
+  [
+   13.6,
+   "blip-tick",
+   0.25
+  ],
+  [
+   13.8,
+   "lock-click-b",
+   0.3
+  ],
+  [
+   14.0,
+   "lock-click-a",
+   0.3
+  ],
+  [
+   14.12,
+   "lock-heavy",
+   0.5
+  ],
+  [
+   14.14,
+   "alarm-minimal",
+   0.28
+  ],
+  [
+   14.16,
+   "clawd-grr",
+   0.25
+  ],
+  [
+   14.62,
+   "swish-quick",
+   0.25
+  ],
+  [
+   14.74,
+   "tick-wood",
+   0.45
+  ],
+  [
+   14.96,
+   "tick-wood",
+   0.45
+  ],
+  [
+   15.24,
+   "pop-chip-in",
+   0.35
+  ],
+  [
+   15.36,
+   "tick-wood",
+   0.35
+  ],
+  [
+   15.52,
+   "clawd-creak",
+   0.35
+  ],
+  [
+   15.94,
+   "impact-heavy-soft",
+   0.3
+  ],
+  [
+   16.06,
+   "paper-flip",
+   0.4
+  ],
+  [
+   16.1,
+   "stamp-thump",
+   0.4
+  ],
+  [
+   16.12,
+   "clawd-boing",
+   0.22
+  ]
+ ],
+ "posterAt": 14.2
+}

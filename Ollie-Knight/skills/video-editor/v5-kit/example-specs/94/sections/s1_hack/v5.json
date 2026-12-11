@@ -1,0 +1,214 @@
+{
+ "name": "Wipeout",
+ "description": "Clawd-led v5 (remix, clawd1211): the crammed TV; Clawd fumes beside it with a surfboard (frame 0), fist pumps on 'Claude', leaps onto the screen on the board on 'hack' (the picture ripples like water), a wave swells on 'their smart TVs', on 'wipe' he surfs it across and the crest washes every app off onto the floor; the wave breaks on 'built-in' and he WIPES OUT into the heap, popping up to cheer on 'apps'.",
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 1.8,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 1.8,
+   "t1": 3.433,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    0.0,
+    "PEOPLE ARE"
+   ],
+   [
+    0.32,
+    "USING CLAUDE"
+   ],
+   [
+    0.72,
+    "TO *HACK"
+   ],
+   [
+    1.12,
+    "THEIR SMART"
+   ],
+   [
+    1.42,
+    "*TVS"
+   ],
+   [
+    1.66,
+    "AND *WIPE"
+   ],
+   [
+    2.04,
+    "OUT ALL"
+   ],
+   [
+    2.48,
+    "THEIR"
+   ],
+   [
+    2.62,
+    "*BUILT-IN"
+   ],
+   [
+    2.98,
+    "*APPS"
+   ]
+  ],
+  "gaps": [
+   [
+    3.281,
+    3.433
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v5_surf",
+   "at": 0.0,
+   "until": 3.412,
+   "sfx": false,
+   "props": {
+    "claudeAt": 0.495,
+    "jumpAt": 0.695,
+    "hackAt": 0.928,
+    "theirAt": 1.095,
+    "tvsAt": 1.395,
+    "windAt": 1.795,
+    "wipeAt": 1.895,
+    "outAt": 2.028,
+    "allAt": 2.162,
+    "builtAt": 2.595,
+    "wipeEnd": 2.795,
+    "appsAt": 2.962,
+    "at": 0.0,
+    "until": 3.412
+   }
+  }
+ ],
+ "posterAt": 3.212,
+ "sfx": [
+  [
+   0.0,
+   "clawd-grr",
+   0.4
+  ],
+  [
+   0.0,
+   "clawd-land",
+   0.3
+  ],
+  [
+   0.2,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.4,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.495,
+   "shimmer-sparkle-short",
+   0.3
+  ],
+  [
+   0.645,
+   "clawd-jump",
+   0.4
+  ],
+  [
+   0.928,
+   "channel-static-short",
+   0.3
+  ],
+  [
+   0.928,
+   "clawd-splash",
+   0.45
+  ],
+  [
+   1.395,
+   "swish-lift-medium",
+   0.35
+  ],
+  [
+   1.795,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   1.895,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   1.895,
+   "pop-chip-bubble",
+   0.22
+  ],
+  [
+   1.895,
+   "swipe-wipe-firm",
+   0.45
+  ],
+  [
+   2.045,
+   "pop-chip-bubble",
+   0.22
+  ],
+  [
+   2.195,
+   "pop-chip-bubble",
+   0.22
+  ],
+  [
+   2.345,
+   "pop-chip-bubble",
+   0.22
+  ],
+  [
+   2.495,
+   "pop-chip-bubble",
+   0.22
+  ],
+  [
+   2.645,
+   "pop-chip-bubble",
+   0.22
+  ],
+  [
+   2.795,
+   "clawd-fall",
+   0.35
+  ],
+  [
+   2.795,
+   "clawd-splash",
+   0.45
+  ],
+  [
+   2.962,
+   "clawd-land",
+   0.4
+  ],
+  [
+   3.002,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   3.022,
+   "shimmer-bright-short",
+   0.3
+  ]
+ ]
+}

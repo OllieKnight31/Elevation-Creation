@@ -1,0 +1,163 @@
+{
+ "name": "Clean Your TV on the TV, Clawd catches 62,000 stars in a bucket",
+ "description": "clawd1211 v1 (g94_): Clean Your TV on the TV, Clawd catches 62,000 stars in a bucket",
+ "face": [
+  {
+   "t0": 23.232,
+   "t1": 27.066,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    23.32,
+    "IT'S CALLED"
+   ],
+   [
+    23.76,
+    "*CLEAN"
+   ],
+   [
+    24.06,
+    "YOUR TV"
+   ],
+   [
+    24.42,
+    "AND IT"
+   ],
+   [
+    24.84,
+    "SITS AT"
+   ],
+   [
+    25.12,
+    "OVER"
+   ],
+   [
+    25.3,
+    "*62,000"
+   ],
+   [
+    26.52,
+    "*STARS"
+   ]
+  ],
+  "gaps": [
+   [
+    26.874,
+    27.066
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/g94_stars",
+   "at": 23.232,
+   "until": 27.045,
+   "props": {
+    "at": 23.232,
+    "calledAt": 23.495,
+    "cleanAt": 23.728,
+    "yourAt": 24.028,
+    "tvAt": 24.162,
+    "andAt": 24.395,
+    "sitsAt": 24.828,
+    "overAt": 25.095,
+    "landAt": 26.095,
+    "starsAt": 26.495,
+    "until": 27.045,
+    "to": 62000,
+    "full": true
+   },
+   "sfx": false
+  }
+ ],
+ "posterAt": 25.897,
+ "sfx": [
+  [
+   23.495,
+   "remote-click-a",
+   1.0
+  ],
+  [
+   23.525,
+   "tv-power-on",
+   1.0
+  ],
+  [
+   23.728,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   24.028,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   24.162,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   24.395,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   25.095,
+   "count-up-1s",
+   0.941
+  ],
+  [
+   25.128,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   25.353,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   25.578,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   25.803,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   26.028,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   26.095,
+   "number-land",
+   0.655
+  ],
+  [
+   26.253,
+   "tick-kenney",
+   0.626
+  ],
+  [
+   26.465,
+   "chime-stars",
+   1.0
+  ],
+  [
+   26.535,
+   "clawd-yay",
+   0.285
+  ]
+ ]
+}

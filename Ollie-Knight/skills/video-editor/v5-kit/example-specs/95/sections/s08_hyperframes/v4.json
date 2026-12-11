@@ -1,0 +1,599 @@
+{
+ "name": "Director re-staged: slate in the panel, springboard to first, rebuilt timeline",
+ "description": "hf_ v4 (2026-12-11 variants): Director re-staged: slate in the panel, springboard to first, rebuilt timeline",
+ "posterAt": 34.983,
+ "face": [
+  {
+   "t0": 32.766,
+   "t1": 34.599,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 34.599,
+   "t1": 37.199,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    33.028,
+    "FOURTH"
+   ],
+   [
+    33.528,
+    "*HYPERFRAMES"
+   ],
+   [
+    33.895,
+    "FROM *HEYGEN"
+   ],
+   [
+    34.662,
+    "AND THIS IS"
+   ],
+   [
+    34.995,
+    "THE ONE I"
+   ],
+   [
+    35.295,
+    "TRY"
+   ],
+   [
+    35.428,
+    "*FIRST BECAUSE"
+   ],
+   [
+    35.995,
+    "*CLAUDE"
+   ],
+   [
+    36.228,
+    "*WRITES THE"
+   ],
+   [
+    36.628,
+    "*ANIMATIONS AND"
+   ]
+  ],
+  "gaps": [
+   [
+    37.39,
+    38.199
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   33.028,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   33.295,
+   "clawd-land",
+   0.696
+  ],
+  [
+   33.748,
+   "clawd-jump",
+   0.275
+  ],
+  [
+   34.128,
+   "stamp-thump",
+   1.0
+  ],
+  [
+   35.028,
+   "clawd-spring",
+   1.0
+  ],
+  [
+   35.128,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   35.428,
+   "clawd-land",
+   1.0
+  ],
+  [
+   35.995,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   36.228,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.328,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.428,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.528,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.628,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.628,
+   "success-soft",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 32.766,
+   "until": 33.528,
+   "props": {
+    "at": 32.766,
+    "until": 33.528,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 4,
+    "done": [
+     1,
+     2,
+     3
+    ],
+    "hopAt": 33.028
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_studio",
+   "at": 33.528,
+   "until": 34.128,
+   "props": {
+    "beat": "slate",
+    "at": 33.528,
+    "until": 34.128,
+    "line2At": 33.895,
+    "jump": [
+     33.828,
+     34.128
+    ],
+    "snap": 34.128,
+    "u": 7
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_studio",
+   "at": 34.128,
+   "until": 34.662,
+   "props": {
+    "beat": "studio",
+    "at": 34.128,
+    "until": 34.662,
+    "mode": "pump",
+    "enter": "cut",
+    "chip": {
+     "logo": "heygen",
+     "name": "HeyGen",
+     "at": 34.128
+    },
+    "prog": [
+     [
+      34.128,
+      0.02
+     ],
+     [
+      34.662,
+      0.16
+     ]
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "_shared/workshop",
+   "at": 34.662,
+   "until": 35.995,
+   "props": {
+    "at": 34.662,
+    "sockets": [
+     {
+      "logo": "shared/logos/perplexity.icon.svg",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "shared/logos/playwright.svg",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/fc_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/hf_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ]
+     },
+     {
+      "logo": "reels/95/assets/cd_icon.png",
+      "fill": [
+       [
+        0,
+        1
+       ]
+      ]
+     }
+    ],
+    "shelf": false,
+    "door": false,
+    "actors": [
+     {
+      "id": "perplexity",
+      "u": 6,
+      "uniform": "perplexity",
+      "track": [
+       {
+        "t0": 34.662,
+        "t1": 35.428,
+        "kind": "hold",
+        "to": [
+         160,
+         786,
+         "card"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 35.428,
+        "t1": 35.628,
+        "kind": "run",
+        "from": [
+         160,
+         786,
+         "card"
+        ],
+        "to": [
+         330,
+         786,
+         "card"
+        ],
+        "dir": 1
+       },
+       {
+        "t0": 35.628,
+        "t1": 35.995,
+        "kind": "hold",
+        "to": [
+         330,
+         786,
+         "card"
+        ],
+        "mood": "wide"
+       }
+      ],
+      "sc": [
+       [
+        34.828,
+        1
+       ],
+       [
+        34.908,
+        0.95
+       ],
+       [
+        35.648,
+        0.95
+       ],
+       [
+        35.728,
+        1
+       ]
+      ]
+     },
+     {
+      "id": "playwright",
+      "u": 6,
+      "uniform": "playwright",
+      "track": [
+       {
+        "t0": 34.662,
+        "t1": 35.428,
+        "kind": "hold",
+        "to": [
+         330,
+         786,
+         "card"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 35.428,
+        "t1": 35.628,
+        "kind": "run",
+        "from": [
+         330,
+         786,
+         "card"
+        ],
+        "to": [
+         500,
+         786,
+         "card"
+        ],
+        "dir": 1
+       },
+       {
+        "t0": 35.628,
+        "t1": 35.995,
+        "kind": "hold",
+        "to": [
+         500,
+         786,
+         "card"
+        ],
+        "mood": "wide"
+       }
+      ],
+      "sc": [
+       [
+        34.828,
+        1
+       ],
+       [
+        34.908,
+        0.95
+       ],
+       [
+        35.648,
+        0.95
+       ],
+       [
+        35.728,
+        1
+       ]
+      ]
+     },
+     {
+      "id": "firecrawl",
+      "u": 6,
+      "uniform": "firecrawl",
+      "track": [
+       {
+        "t0": 34.662,
+        "t1": 35.428,
+        "kind": "hold",
+        "to": [
+         500,
+         786,
+         "card"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 35.428,
+        "t1": 35.628,
+        "kind": "run",
+        "from": [
+         500,
+         786,
+         "card"
+        ],
+        "to": [
+         670,
+         786,
+         "card"
+        ],
+        "dir": 1
+       },
+       {
+        "t0": 35.628,
+        "t1": 35.995,
+        "kind": "hold",
+        "to": [
+         670,
+         786,
+         "card"
+        ],
+        "mood": "wide"
+       }
+      ],
+      "sc": [
+       [
+        34.828,
+        1
+       ],
+       [
+        34.908,
+        0.95
+       ],
+       [
+        35.648,
+        0.95
+       ],
+       [
+        35.728,
+        1
+       ]
+      ]
+     },
+     {
+      "id": "chrome",
+      "u": 6,
+      "uniform": "chrome",
+      "track": [
+       {
+        "t0": 34.662,
+        "t1": 35.428,
+        "kind": "hold",
+        "to": [
+         840,
+         786,
+         "card"
+        ],
+        "mood": "happy"
+       }
+      ],
+      "sc": [
+       [
+        34.828,
+        1
+       ],
+       [
+        34.908,
+        0.95
+       ],
+       [
+        35.648,
+        0.95
+       ],
+       [
+        35.728,
+        1
+       ]
+      ]
+     },
+     {
+      "id": "hyperframes",
+      "u": 6,
+      "uniform": "hyperframes",
+      "track": [
+       {
+        "t0": 34.662,
+        "t1": 35.128,
+        "kind": "hold",
+        "to": [
+         670,
+         752,
+         "card"
+        ],
+        "mood": "excited",
+        "dir": -1
+       },
+       {
+        "t0": 35.128,
+        "t1": 35.428,
+        "kind": "jump",
+        "from": [
+         670,
+         752,
+         "card"
+        ],
+        "to": [
+         160,
+         786,
+         "card"
+        ],
+        "h": 210
+       },
+       {
+        "t0": 35.428,
+        "t1": 35.995,
+        "kind": "hold",
+        "to": [
+         160,
+         786,
+         "card"
+        ],
+        "pose": "hooray"
+       }
+      ],
+      "sc": [
+       [
+        34.828,
+        1
+       ],
+       [
+        34.908,
+        1.06
+       ]
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_studio",
+   "at": 34.662,
+   "until": 35.995,
+   "props": {
+    "beat": "spring",
+    "at": 34.662,
+    "until": 35.995,
+    "x": 670,
+    "y": 786,
+    "take": 35.128
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_studio",
+   "at": 35.995,
+   "until": 37.178,
+   "props": {
+    "beat": "timeline",
+    "at": 35.995,
+    "until": 37.178,
+    "writeAt": 36.228,
+    "playAt": 36.628,
+    "title": "HyperFrames Studio",
+    "url": "mcp-launch/timeline",
+    "favicon": "hyperframes",
+    "chip": {
+     "logo": "claude",
+     "name": "Claude",
+     "at": 35.995
+    }
+   },
+   "sfx": false
+  }
+ ]
+}

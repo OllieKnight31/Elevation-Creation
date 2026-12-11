@@ -1,0 +1,229 @@
+{
+ "name": "Giant squeegee",
+ "description": "Clawd-led (clawd1211): the living room TV crammed with a promo banner and app tiles; Clawd stomps at it with a giant squeegee (frame 0), fist pumps on 'Claude', leaps onto the screen and slaps the blade on the glass on 'hack' (glitch), test squeak on 'TVs', wall-runs across on 'wipe' knocking every column of apps off, they tumble into a heap on 'apps' and he cheers at the clean screen.",
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 2.962,
+   "mode": "screen"
+  },
+  {
+   "t0": 2.962,
+   "t1": 3.433,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    0.0,
+    "PEOPLE ARE"
+   ],
+   [
+    0.32,
+    "USING CLAUDE"
+   ],
+   [
+    0.72,
+    "TO *HACK"
+   ],
+   [
+    1.12,
+    "THEIR SMART"
+   ],
+   [
+    1.42,
+    "*TVS"
+   ],
+   [
+    1.66,
+    "AND *WIPE"
+   ],
+   [
+    2.04,
+    "OUT ALL"
+   ],
+   [
+    2.48,
+    "THEIR"
+   ],
+   [
+    2.62,
+    "*BUILT-IN"
+   ],
+   [
+    2.98,
+    "*APPS"
+   ]
+  ],
+  "gaps": [
+   [
+    3.281,
+    3.433
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_squeegee",
+   "at": 0,
+   "until": 3.412,
+   "sfx": false,
+   "props": {
+    "at": 0,
+    "until": 3.412,
+    "claudeAt": 0.495,
+    "jumpAt": 0.695,
+    "slapAt": 0.928,
+    "tvsAt": 1.395,
+    "windAt": 1.795,
+    "wipeAt": 1.895,
+    "wipeEnd": 2.795,
+    "appsAt": 2.962
+   }
+  }
+ ],
+ "posterAt": 3.162,
+ "sfx": [
+  [
+   0.0,
+   "clawd-grr",
+   0.4
+  ],
+  [
+   0.0,
+   "clawd-land",
+   0.3
+  ],
+  [
+   0.2,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.4,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.495,
+   "shimmer-sparkle-short",
+   0.3
+  ],
+  [
+   0.615,
+   "clawd-jump",
+   0.4
+  ],
+  [
+   0.928,
+   "channel-static-burst",
+   0.35
+  ],
+  [
+   0.928,
+   "clawd-splash",
+   0.45
+  ],
+  [
+   1.395,
+   "clawd-creak",
+   0.4
+  ],
+  [
+   1.795,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   1.895,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   1.895,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   1.895,
+   "swish-medium",
+   0.4
+  ],
+  [
+   2.024,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.18,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.188,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.344,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.352,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.508,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.516,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.672,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.68,
+   "pop-chip-in",
+   0.22
+  ],
+  [
+   2.836,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.962,
+   "clawd-land",
+   0.4
+  ],
+  [
+   2.962,
+   "impact-heavy-soft",
+   0.5
+  ],
+  [
+   2.992,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   3.022,
+   "shimmer-bright-short",
+   0.3
+  ]
+ ]
+}

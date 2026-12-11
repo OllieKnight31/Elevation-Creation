@@ -1,0 +1,203 @@
+{
+ "name": "Hoover",
+ "description": "Clawd-led v2 (option 2, clawd1211): the living room TV crammed with a banner and app tiles; Clawd stomps at it holding the wand of a pixel canister vacuum (frame 0), fist pumps on 'Claude' as it switches on, slams the nozzle on the glass on 'hack' (glitch), the apps wobble on 'TVs', and on 'wipe' (full screen from the jump cut) he marches the nozzle across and every column is sucked into the hose and the clear bin; clean screen and a cheer on 'apps'.",
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 1.8,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 1.8,
+   "t1": 3.433,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    0.0,
+    "PEOPLE ARE"
+   ],
+   [
+    0.32,
+    "USING CLAUDE"
+   ],
+   [
+    0.72,
+    "TO *HACK"
+   ],
+   [
+    1.12,
+    "THEIR SMART"
+   ],
+   [
+    1.42,
+    "*TVS"
+   ],
+   [
+    1.66,
+    "AND *WIPE"
+   ],
+   [
+    2.04,
+    "OUT ALL"
+   ],
+   [
+    2.48,
+    "THEIR"
+   ],
+   [
+    2.62,
+    "*BUILT-IN"
+   ],
+   [
+    2.98,
+    "*APPS"
+   ]
+  ],
+  "gaps": [
+   [
+    3.281,
+    3.433
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v2_hoover",
+   "at": 0.0,
+   "until": 3.412,
+   "sfx": false,
+   "props": {
+    "claudeAt": 0.495,
+    "jumpAt": 0.695,
+    "hackAt": 0.928,
+    "theirAt": 1.095,
+    "tvsAt": 1.395,
+    "windAt": 1.795,
+    "wipeAt": 1.895,
+    "outAt": 2.028,
+    "allAt": 2.162,
+    "builtAt": 2.595,
+    "wipeEnd": 2.795,
+    "appsAt": 2.962,
+    "at": 0.0,
+    "until": 3.412
+   }
+  }
+ ],
+ "posterAt": 3.162,
+ "sfx": [
+  [
+   0.0,
+   "clawd-grr",
+   0.4
+  ],
+  [
+   0.0,
+   "clawd-land",
+   0.3
+  ],
+  [
+   0.2,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.4,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.495,
+   "clawd-rumble",
+   0.35
+  ],
+  [
+   0.495,
+   "toggle-on",
+   0.4
+  ],
+  [
+   0.695,
+   "swish-quick",
+   0.35
+  ],
+  [
+   0.928,
+   "channel-static-burst",
+   0.35
+  ],
+  [
+   0.928,
+   "punch-thud",
+   0.45
+  ],
+  [
+   1.395,
+   "clawd-creak",
+   0.35
+  ],
+  [
+   1.795,
+   "riser-1s",
+   0.2
+  ],
+  [
+   1.895,
+   "pop-chip-bubble",
+   0.25
+  ],
+  [
+   1.895,
+   "revwhoosh-lift",
+   0.45
+  ],
+  [
+   2.045,
+   "pop-chip-bubble",
+   0.25
+  ],
+  [
+   2.195,
+   "pop-chip-bubble",
+   0.25
+  ],
+  [
+   2.345,
+   "pop-chip-bubble",
+   0.25
+  ],
+  [
+   2.495,
+   "pop-chip-bubble",
+   0.25
+  ],
+  [
+   2.645,
+   "pop-chip-bubble",
+   0.25
+  ],
+  [
+   2.962,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   2.962,
+   "toggle-off",
+   0.35
+  ],
+  [
+   3.012,
+   "shimmer-bright-short",
+   0.3
+  ]
+ ]
+}

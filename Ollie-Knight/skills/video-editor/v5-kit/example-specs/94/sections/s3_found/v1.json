@@ -1,0 +1,262 @@
+{
+ "name": "Clawd-led: SONAR finds the TV, SWITCHBOARD kills 25 apps",
+ "description": "clawd1211 v1 (w94_): Sonar Clawd follows the WiFi rings through a cutaway house and pings the TV (found / TV / WiFi); then he sprints under a 25-switch board slapping each off while the TV tiles grey out and the counter ticks to 25, and shrugs on 'nobody ever asked for'.",
+ "face": [
+  {
+   "t0": 11.132,
+   "t1": 12.98,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 12.98,
+   "t1": 15.499,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    11.22,
+    "CLAUDE WENT"
+   ],
+   [
+    11.52,
+    "OUT AND"
+   ],
+   [
+    11.74,
+    "*FOUND"
+   ],
+   [
+    11.9,
+    "THE TV"
+   ],
+   [
+    12.2,
+    "ON HIS"
+   ],
+   [
+    12.34,
+    "*WIFI"
+   ],
+   [
+    12.98,
+    "IT SWITCHED"
+   ],
+   [
+    13.26,
+    "OFF"
+   ],
+   [
+    13.44,
+    "*25"
+   ],
+   [
+    14.02,
+    "*APPS"
+   ],
+   [
+    14.32,
+    "*NOBODY"
+   ],
+   [
+    14.56,
+    "EVER ASKED"
+   ],
+   [
+    15.16,
+    "FOR"
+   ]
+  ],
+  "gaps": []
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/w94_sonar",
+   "at": 11.132,
+   "until": 12.98,
+   "tin": {
+    "kind": "push",
+    "at": 11.132,
+    "dur": 0.3,
+    "clip": true
+   },
+   "props": {
+    "at": 11.132,
+    "perkAt": 11.2,
+    "runAt": 11.38,
+    "foundAt": 11.72,
+    "tvAt": 12.02,
+    "jumpAt": 12.14,
+    "wifiAt": 12.42
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/w94_switch",
+   "at": 12.98,
+   "props": {
+    "at": 12.98,
+    "runAt": 13.06,
+    "runEnd": 13.98,
+    "appsAt": 14.0,
+    "nobodyAt": 14.3,
+    "askedAt": 14.9,
+    "full": true
+   }
+  }
+ ],
+ "posterAt": 12.3,
+ "sfx": [
+  [
+   11.14,
+   "radar-sweep",
+   0.3
+  ],
+  [
+   11.2,
+   "radar-blip",
+   0.35
+  ],
+  [
+   11.38,
+   "clawd-launch",
+   0.3
+  ],
+  [
+   11.72,
+   "radar-bong",
+   0.45
+  ],
+  [
+   11.73,
+   "clawd-boing",
+   0.3
+  ],
+  [
+   12.02,
+   "lock-click-a",
+   0.45
+  ],
+  [
+   12.13,
+   "clawd-jump",
+   0.3
+  ],
+  [
+   12.38,
+   "clawd-land",
+   0.3
+  ],
+  [
+   12.42,
+   "pop-high",
+   0.35
+  ],
+  [
+   12.44,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   13.05,
+   "clawd-launch",
+   0.3
+  ],
+  [
+   13.08,
+   "count-up-1s",
+   0.3
+  ],
+  [
+   13.1,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.173,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.247,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.32,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.393,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.467,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.54,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.613,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.687,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.76,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.833,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.907,
+   "toggle-off",
+   0.22
+  ],
+  [
+   13.98,
+   "number-land",
+   0.45
+  ],
+  [
+   13.98,
+   "toggle-off",
+   0.22
+  ],
+  [
+   14.0,
+   "impact-light",
+   0.35
+  ],
+  [
+   14.3,
+   "clawd-cloth",
+   0.35
+  ],
+  [
+   14.9,
+   "pop-chip-bubble",
+   0.35
+  ]
+ ]
+}

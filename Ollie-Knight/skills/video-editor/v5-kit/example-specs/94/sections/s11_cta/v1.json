@@ -1,0 +1,373 @@
+{
+ "name": "Own TV, comment CLEAN, DM delivery, Follow (Clawd-led)",
+ "description": "clawd1211 u94_: the TV powers on with the clean design on 'this', Clawd runs across on 'running', a YOUR TV tag swings on on 'own', hooray on 'TV'. Then one Instagram-style window: CLEAN types into the comment box on 'clean', he stomps send on 'and', it becomes the DM with oliverknzght on 'DM'; he throws the full guide (lands on 'guide') and the exact prompt card (lands on 'prompt'), Copy flips to Copied on 'paste'; he jumps and head-bumps Follow, which turns to Following on 'follow'; hooray; full face for 'more AI tips'.",
+ "face": [
+  {
+   "t0": 47.034,
+   "t1": 48.534,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 48.534,
+   "t1": 50.7,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 50.7,
+   "t1": 52.533,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 52.533,
+   "t1": 53.428,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 53.428,
+   "t1": 54.233,
+   "mode": "full",
+   "z": 1.0,
+   "punchAt": 53.428,
+   "punchTo": 1.1
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    47.08,
+    "IF YOU"
+   ],
+   [
+    47.28,
+    "WANT THIS"
+   ],
+   [
+    47.48,
+    "RUNNING ON"
+   ],
+   [
+    47.78,
+    "YOUR OWN"
+   ],
+   [
+    48.04,
+    "TV"
+   ],
+   [
+    48.62,
+    "COMMENT"
+   ],
+   [
+    48.84,
+    "*CLEAN"
+   ],
+   [
+    49.2,
+    "AND I'LL"
+   ],
+   [
+    49.7,
+    "*DM"
+   ],
+   [
+    49.82,
+    "YOU THE"
+   ],
+   [
+    50.1,
+    "FULL"
+   ],
+   [
+    50.32,
+    "*GUIDE"
+   ],
+   [
+    50.6,
+    "PLUS THE"
+   ],
+   [
+    51.02,
+    "EXACT"
+   ],
+   [
+    51.32,
+    "*PROMPT"
+   ],
+   [
+    51.62,
+    "YOU NEED"
+   ],
+   [
+    51.92,
+    "TO PASTE"
+   ],
+   [
+    52.16,
+    "IN"
+   ],
+   [
+    52.54,
+    "AND *FOLLOW"
+   ],
+   [
+    52.84,
+    "ME FOR"
+   ],
+   [
+    53.26,
+    "MORE AI"
+   ],
+   [
+    53.7,
+    "TIPS"
+   ]
+  ],
+  "gaps": [
+   [
+    53.907,
+    54.233
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/u94_owntv",
+   "at": 47.034,
+   "until": 48.534,
+   "sfx": false,
+   "props": {
+    "at": 47.034,
+    "thisAt": 47.328,
+    "runAt": 47.428,
+    "runEnd": 47.728,
+    "ownAt": 47.862,
+    "tvAt": 47.995
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/u94_cta",
+   "at": 48.534,
+   "until": 53.428,
+   "sfx": false,
+   "props": {
+    "at": 48.534,
+    "commentAt": 48.562,
+    "typeAt": 48.795,
+    "pressAt": 49.162,
+    "swapAt": 49.662,
+    "pick": [
+     50.062,
+     50.812
+    ],
+    "throw": [
+     50.092,
+     50.962
+    ],
+    "land": [
+     50.262,
+     51.262
+    ],
+    "pasteAt": 51.962,
+    "jumpAt": 52.458,
+    "hitAt": 52.628,
+    "jumpEnd": 52.798,
+    "jumpH": 200
+   }
+  },
+  {
+   "type": "block",
+   "text": "MORE AI TIPS",
+   "at": 53.428,
+   "x": 540,
+   "y": 320,
+   "size": 72
+  }
+ ],
+ "posterAt": 51.462,
+ "sfx": [
+  [
+   47.328,
+   "tv-power-on",
+   0.4
+  ],
+  [
+   47.428,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   47.478,
+   "tick-wood",
+   0.15
+  ],
+  [
+   47.578,
+   "tick-wood",
+   0.15
+  ],
+  [
+   47.678,
+   "tick-wood",
+   0.15
+  ],
+  [
+   47.862,
+   "pluck-chip",
+   0.4
+  ],
+  [
+   47.912,
+   "clawd-creak",
+   0.25
+  ],
+  [
+   47.995,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   48.534,
+   "pop-chip-in",
+   0.3
+  ],
+  [
+   48.562,
+   "click-soft",
+   0.3
+  ],
+  [
+   48.795,
+   "key-press-a",
+   0.25
+  ],
+  [
+   48.828,
+   "key-press-b",
+   0.25
+  ],
+  [
+   48.862,
+   "key-press-a",
+   0.25
+  ],
+  [
+   48.895,
+   "key-press-b",
+   0.25
+  ],
+  [
+   48.928,
+   "key-press-a",
+   0.25
+  ],
+  [
+   48.962,
+   "clawd-jump",
+   0.3
+  ],
+  [
+   49.162,
+   "clawd-land",
+   0.45
+  ],
+  [
+   49.162,
+   "click-mouse",
+   0.45
+  ],
+  [
+   49.202,
+   "pop-chip-bubble",
+   0.35
+  ],
+  [
+   49.412,
+   "pop-high",
+   0.25
+  ],
+  [
+   49.662,
+   "notify-in",
+   0.35
+  ],
+  [
+   50.062,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   50.092,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   50.262,
+   "drop-chip",
+   0.45
+  ],
+  [
+   50.812,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   50.962,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   51.262,
+   "drop-chip",
+   0.45
+  ],
+  [
+   51.962,
+   "click-soft",
+   0.35
+  ],
+  [
+   51.992,
+   "success-soft",
+   0.3
+  ],
+  [
+   52.458,
+   "clawd-spring",
+   0.35
+  ],
+  [
+   52.628,
+   "clawd-boing",
+   0.4
+  ],
+  [
+   52.628,
+   "pop-large-in",
+   0.35
+  ],
+  [
+   52.798,
+   "clawd-land",
+   0.35
+  ],
+  [
+   52.828,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   53.428,
+   "pluck-chip",
+   0.45
+  ]
+ ]
+}

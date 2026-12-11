@@ -1,0 +1,176 @@
+{
+ "name": "Rocket views",
+ "description": "Clawd-led (clawd1211): a rebuilt X post (x.com, @gathint, 'Vibe coded my parents' TV this afternoon!', 9:51 17 Oct 2026, 972 replies, 35k likes, from xpost.png) with a pixel rocket whose side is the view counter. Clawd hops in with a giant match on 'post', the line is highlighted on 'actually', he lights the fuse on 'started', jumps on the nose on 'has', ignition on 'over', LAUNCH on '8' (window falls away, speed lines), counter races to 8.8M on 'million', VIEWS slams on 'views'.",
+ "face": [
+  {
+   "t0": 3.433,
+   "t1": 4.928,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 4.928,
+   "t1": 6.566,
+   "mode": "screen"
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    3.52,
+    "AND THE"
+   ],
+   [
+    3.7,
+    "*POST"
+   ],
+   [
+    3.88,
+    "THAT ACTUALLY"
+   ],
+   [
+    4.22,
+    "STARTED THIS"
+   ],
+   [
+    4.64,
+    "HAS OVER"
+   ],
+   [
+    4.94,
+    "*8.8"
+   ],
+   [
+    5.6,
+    "*MILLION"
+   ],
+   [
+    5.92,
+    "*VIEWS"
+   ]
+  ],
+  "gaps": [
+   [
+    6.273,
+    6.566
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_rocket",
+   "at": 3.433,
+   "until": 6.545,
+   "sfx": false,
+   "props": {
+    "at": 3.433,
+    "until": 6.545,
+    "postAt": 3.695,
+    "hiAt": 3.995,
+    "strikeAt": 4.195,
+    "hopAt": 4.628,
+    "igniteAt": 4.728,
+    "launchAt": 4.928,
+    "millionAt": 5.595,
+    "viewsAt": 5.895
+   }
+  }
+ ],
+ "posterAt": 5.745,
+ "sfx": [
+  [
+   3.433,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   3.695,
+   "clawd-land",
+   0.35
+  ],
+  [
+   3.695,
+   "pluck-chip",
+   0.4
+  ],
+  [
+   3.995,
+   "pen-highlighter",
+   0.4
+  ],
+  [
+   4.195,
+   "click-soft",
+   0.4
+  ],
+  [
+   4.195,
+   "shimmer-sparkle-short",
+   0.3
+  ],
+  [
+   4.225,
+   "riser-1s",
+   0.22
+  ],
+  [
+   4.548,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   4.728,
+   "clawd-land",
+   0.3
+  ],
+  [
+   4.728,
+   "clawd-rumble",
+   0.45
+  ],
+  [
+   4.928,
+   "clawd-launch",
+   0.45
+  ],
+  [
+   4.928,
+   "whoosh-push-fast",
+   0.3
+  ],
+  [
+   4.958,
+   "count-up-short",
+   0.3
+  ],
+  [
+   5.595,
+   "impact-soft",
+   0.4
+  ],
+  [
+   5.595,
+   "number-land",
+   0.45
+  ],
+  [
+   5.625,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   5.895,
+   "data-number-land",
+   0.4
+  ],
+  [
+   5.925,
+   "clawd-fanfare",
+   0.3
+  ]
+ ]
+}

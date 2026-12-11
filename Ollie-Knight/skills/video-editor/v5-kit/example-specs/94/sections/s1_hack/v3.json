@@ -1,0 +1,203 @@
+{
+ "name": "Bowling",
+ "description": "Clawd-led v3 (option 3, clawd1211): full screen from frame 0, a bowling lane runs up to the parents' TV whose crammed home screen is the pin deck; Clawd stomps with a heavy ball, lifts it on 'Claude', swings back on 'to', bowls on 'hack', it rolls up the lane on 'their smart TVs' (apps quiver). Split on the jump cut: the ball smashes the screen on 'wipe', every app scatters like pins on 'out all their built-in' and tumbles to the floor; clean screen and a cheer on 'apps'.",
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 1.8,
+   "mode": "screen"
+  },
+  {
+   "t0": 1.8,
+   "t1": 3.433,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    0.0,
+    "PEOPLE ARE"
+   ],
+   [
+    0.32,
+    "USING CLAUDE"
+   ],
+   [
+    0.72,
+    "TO *HACK"
+   ],
+   [
+    1.12,
+    "THEIR SMART"
+   ],
+   [
+    1.42,
+    "*TVS"
+   ],
+   [
+    1.66,
+    "AND *WIPE"
+   ],
+   [
+    2.04,
+    "OUT ALL"
+   ],
+   [
+    2.48,
+    "THEIR"
+   ],
+   [
+    2.62,
+    "*BUILT-IN"
+   ],
+   [
+    2.98,
+    "*APPS"
+   ]
+  ],
+  "gaps": [
+   [
+    3.281,
+    3.433
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/h94_v3_bowl",
+   "at": 0.0,
+   "until": 3.412,
+   "sfx": false,
+   "props": {
+    "claudeAt": 0.495,
+    "jumpAt": 0.695,
+    "hackAt": 0.928,
+    "theirAt": 1.095,
+    "tvsAt": 1.395,
+    "windAt": 1.795,
+    "wipeAt": 1.895,
+    "outAt": 2.028,
+    "allAt": 2.162,
+    "builtAt": 2.595,
+    "wipeEnd": 2.795,
+    "appsAt": 2.962,
+    "at": 0.0,
+    "until": 3.412
+   }
+  }
+ ],
+ "posterAt": 3.162,
+ "sfx": [
+  [
+   0.0,
+   "clawd-grr",
+   0.4
+  ],
+  [
+   0.0,
+   "clawd-land",
+   0.3
+  ],
+  [
+   0.2,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.4,
+   "clawd-land",
+   0.25
+  ],
+  [
+   0.495,
+   "swish-lift-medium",
+   0.35
+  ],
+  [
+   0.695,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   0.928,
+   "clawd-rumble",
+   0.4
+  ],
+  [
+   0.928,
+   "swish-medium",
+   0.4
+  ],
+  [
+   1.395,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   1.895,
+   "breach-glitch",
+   0.3
+  ],
+  [
+   1.895,
+   "impact-heavy-soft",
+   0.55
+  ],
+  [
+   1.935,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.045,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.155,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.265,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.375,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.485,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.595,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.705,
+   "tick-wood",
+   0.3
+  ],
+  [
+   2.962,
+   "clawd-yay",
+   0.4
+  ],
+  [
+   2.992,
+   "shimmer-bright-short",
+   0.3
+  ]
+ ]
+}

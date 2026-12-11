@@ -1,0 +1,299 @@
+{
+  "face": [
+    {
+      "t0": 24.696,
+      "t1": 26.1,
+      "mode": "screen"
+    },
+    {
+      "t0": 26.1,
+      "t1": 28.43,
+      "mode": "split",
+      "z": 1.0
+    },
+    {
+      "t0": 28.43,
+      "t1": 29.246,
+      "mode": "split",
+      "z": 1.13
+    }
+  ],
+  "captions": {
+    "mode": "auto",
+    "keywords": [
+      "fresh",
+      "knock",
+      "survives",
+      "real"
+    ]
+  },
+  "name": "clawd1211 v5 s5_survive",
+  "description": "clawd1211 v5: BOWLING. Two bowler Clawds roll at the finding pins; four fly, one wobbles and stays, gold REAL, real top finding card",
+  "autoSfx": false,
+  "bed": false,
+  "items": [
+    {
+      "type": "group",
+      "carry": true,
+      "sfx": false,
+      "items": [
+        {
+          "type": "custom",
+          "name": "92/a92_audit",
+          "at": 21.063,
+          "until": 24.996,
+          "props": {
+            "at": 21.063,
+            "wallAt": 22.45,
+            "secondAt": 21.1,
+            "secAt": 21.68,
+            "auditAt": 22.03,
+            "agentsAt": 22.46,
+            "goAt": 22.95,
+            "flags": [
+              23.7,
+              23.84,
+              24.1,
+              24.26,
+              24.38
+            ],
+            "outAt": 24.8,
+            "freshAt": 24.86,
+            "bounceAt": 25.14,
+            "knocksA": [
+              [
+                25.84,
+                0,
+                -1
+              ],
+              [
+                26.2,
+                3,
+                1
+              ],
+              [
+                26.64,
+                1,
+                1
+              ],
+              [
+                27.14,
+                1,
+                1
+              ]
+            ],
+            "knocksB": [
+              [
+                25.98,
+                4,
+                1
+              ],
+              [
+                26.46,
+                2,
+                1
+              ]
+            ],
+            "surviveAt": 27.14,
+            "realAt": 27.89,
+            "worthAt": 28.43,
+            "fixAt": 28.79,
+            "mark": "pin"
+          }
+        }
+      ],
+      "until": 24.696
+    },
+    {
+      "type": "custom",
+      "name": "92/a92_v5_bowl",
+      "at": 24.696,
+      "until": 29.246,
+      "props": {
+        "at": 24.696,
+        "freshAt": 24.86,
+        "bounceAt": 25.14,
+        "surviveAt": 27.14,
+        "realAt": 27.89,
+        "worthAt": 28.43,
+        "fixAt": 28.79,
+        "surv": 1,
+        "knocks": [
+          [
+            25.84,
+            0,
+            0
+          ],
+          [
+            25.98,
+            4,
+            1
+          ],
+          [
+            26.2,
+            3,
+            0
+          ],
+          [
+            26.46,
+            2,
+            1
+          ],
+          [
+            26.64,
+            1,
+            0
+          ],
+          [
+            27.14,
+            1,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    [
+      24.86,
+      "clawd-poof",
+      0.3
+    ],
+    [
+      24.93,
+      "clawd-poof",
+      0.25
+    ],
+    [
+      25.14,
+      "swish-lift-medium",
+      0.3
+    ],
+    [
+      25.5,
+      "whoosh-slide-soft",
+      0.25
+    ],
+    [
+      25.64,
+      "whoosh-slide-soft",
+      0.25
+    ],
+    [
+      25.84,
+      "impact-light",
+      0.4
+    ],
+    [
+      25.86,
+      "tick-wood",
+      0.35
+    ],
+    [
+      25.86,
+      "whoosh-slide-soft",
+      0.25
+    ],
+    [
+      25.98,
+      "impact-light",
+      0.4
+    ],
+    [
+      26.0,
+      "tick-wood",
+      0.35
+    ],
+    [
+      26.12,
+      "whoosh-slide-soft",
+      0.25
+    ],
+    [
+      26.2,
+      "impact-light",
+      0.4
+    ],
+    [
+      26.22,
+      "tick-wood",
+      0.35
+    ],
+    [
+      26.3,
+      "whoosh-slide-soft",
+      0.25
+    ],
+    [
+      26.46,
+      "impact-light",
+      0.4
+    ],
+    [
+      26.48,
+      "tick-wood",
+      0.35
+    ],
+    [
+      26.64,
+      "impact-light",
+      0.4
+    ],
+    [
+      26.66,
+      "clawd-spring",
+      0.3
+    ],
+    [
+      26.66,
+      "tick-wood",
+      0.35
+    ],
+    [
+      26.8,
+      "whoosh-slide-soft",
+      0.25
+    ],
+    [
+      27.14,
+      "impact-light",
+      0.4
+    ],
+    [
+      27.16,
+      "clawd-boing",
+      0.3
+    ],
+    [
+      27.16,
+      "tick-wood",
+      0.35
+    ],
+    [
+      27.89,
+      "stamp-thump",
+      0.45
+    ],
+    [
+      27.92,
+      "shimmer-sparkle-short",
+      0.3
+    ],
+    [
+      28.43,
+      "notify-in",
+      0.35
+    ],
+    [
+      28.79,
+      "pop-chip-in",
+      0.3
+    ],
+    [
+      28.82,
+      "clawd-yay",
+      0.25
+    ]
+  ],
+  "posterAt": 28.6
+}

@@ -1,0 +1,268 @@
+{
+  "face": [
+    {
+      "t0": 24.696,
+      "t1": 26.4,
+      "mode": "split",
+      "z": 1.0
+    },
+    {
+      "t0": 26.4,
+      "t1": 28.4,
+      "mode": "screen"
+    },
+    {
+      "t0": 28.4,
+      "t1": 29.246,
+      "mode": "split",
+      "z": 1.13
+    }
+  ],
+  "captions": {
+    "mode": "auto",
+    "keywords": [
+      "fresh",
+      "knock",
+      "survives",
+      "real"
+    ]
+  },
+  "name": "clawd1211 v3 s5_survive",
+  "description": "clawd1211 v3: SIEVE. Two Clawds shake a big sieve of finding rocks; four crumble and fall through, one stays, turns gold, REAL, real top finding card",
+  "autoSfx": false,
+  "bed": false,
+  "items": [
+    {
+      "type": "group",
+      "carry": true,
+      "sfx": false,
+      "items": [
+        {
+          "type": "custom",
+          "name": "92/a92_audit",
+          "at": 21.063,
+          "until": 24.996,
+          "props": {
+            "at": 21.063,
+            "wallAt": 22.45,
+            "secondAt": 21.1,
+            "secAt": 21.68,
+            "auditAt": 22.03,
+            "agentsAt": 22.46,
+            "goAt": 22.95,
+            "flags": [
+              23.7,
+              23.84,
+              24.1,
+              24.26,
+              24.38
+            ],
+            "outAt": 24.8,
+            "freshAt": 24.86,
+            "bounceAt": 25.14,
+            "knocksA": [
+              [
+                25.84,
+                0,
+                -1
+              ],
+              [
+                26.2,
+                3,
+                1
+              ],
+              [
+                26.64,
+                1,
+                1
+              ],
+              [
+                27.14,
+                1,
+                1
+              ]
+            ],
+            "knocksB": [
+              [
+                25.98,
+                4,
+                1
+              ],
+              [
+                26.46,
+                2,
+                1
+              ]
+            ],
+            "surviveAt": 27.14,
+            "realAt": 27.89,
+            "worthAt": 28.43,
+            "fixAt": 28.79,
+            "mark": "rock"
+          }
+        }
+      ],
+      "until": 24.696
+    },
+    {
+      "type": "custom",
+      "name": "92/a92_v3_sieve",
+      "at": 24.696,
+      "until": 29.246,
+      "props": {
+        "at": 24.696,
+        "freshAt": 24.86,
+        "bounceAt": 25.14,
+        "surviveAt": 27.14,
+        "realAt": 27.89,
+        "worthAt": 28.43,
+        "fixAt": 28.79,
+        "surv": 1,
+        "knocks": [
+          [
+            25.84,
+            0
+          ],
+          [
+            25.98,
+            4
+          ],
+          [
+            26.2,
+            3
+          ],
+          [
+            26.46,
+            2
+          ],
+          [
+            26.64,
+            1
+          ],
+          [
+            27.14,
+            1
+          ]
+        ]
+      }
+    }
+  ],
+  "sfx": [
+    [
+      24.86,
+      "clawd-poof",
+      0.3
+    ],
+    [
+      24.93,
+      "clawd-poof",
+      0.25
+    ],
+    [
+      24.98,
+      "drop-chip",
+      0.3
+    ],
+    [
+      25.08,
+      "drop-chip",
+      0.3
+    ],
+    [
+      25.14,
+      "swish-lift-medium",
+      0.3
+    ],
+    [
+      25.72,
+      "clawd-rumble",
+      0.25
+    ],
+    [
+      25.84,
+      "impact-light",
+      0.35
+    ],
+    [
+      25.86,
+      "clawd-rumble",
+      0.25
+    ],
+    [
+      25.98,
+      "impact-light",
+      0.35
+    ],
+    [
+      26.08,
+      "clawd-rumble",
+      0.25
+    ],
+    [
+      26.2,
+      "impact-light",
+      0.35
+    ],
+    [
+      26.34,
+      "clawd-rumble",
+      0.25
+    ],
+    [
+      26.46,
+      "impact-light",
+      0.35
+    ],
+    [
+      26.52,
+      "clawd-rumble",
+      0.25
+    ],
+    [
+      26.64,
+      "clawd-spring",
+      0.35
+    ],
+    [
+      27.02,
+      "clawd-rumble",
+      0.25
+    ],
+    [
+      27.14,
+      "clawd-spring",
+      0.35
+    ],
+    [
+      27.16,
+      "clawd-boing",
+      0.3
+    ],
+    [
+      27.89,
+      "shimmer-bright-short",
+      0.35
+    ],
+    [
+      27.9,
+      "stamp-thump",
+      0.4
+    ],
+    [
+      28.43,
+      "notify-in",
+      0.35
+    ],
+    [
+      28.79,
+      "pop-chip-in",
+      0.3
+    ],
+    [
+      28.82,
+      "clawd-yay",
+      0.25
+    ]
+  ],
+  "posterAt": 28.6
+}

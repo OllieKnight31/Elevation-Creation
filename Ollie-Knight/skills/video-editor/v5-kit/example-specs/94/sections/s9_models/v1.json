@@ -1,0 +1,223 @@
+{
+ "name": "TV wall (Clawd-led)",
+ "description": "clawd1211 u94_: shelves on the living room wall; Clawd stomps on '529' and TVs rain onto the shelves while 529 TV MODELS counts; screens power on on 'TV'; he runs under the second counter, 145 BRANDS climbs and the bezels tint into brand groups; on the cut screens blink off; Android TV (real mark) lights most screens on 'Android', Google TV (real mark) a few on 'Google', three stay dark; hooray on 'TV'.",
+ "face": [
+  {
+   "t0": 37.966,
+   "t1": 42.0,
+   "mode": "screen"
+  },
+  {
+   "t0": 42.0,
+   "t1": 43.534,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    38.06,
+    "THERE ARE"
+   ],
+   [
+    38.24,
+    "ALREADY"
+   ],
+   [
+    38.4,
+    "*529"
+   ],
+   [
+    39.16,
+    "TV"
+   ],
+   [
+    39.66,
+    "*MODELS"
+   ],
+   [
+    39.86,
+    "LISTED FROM"
+   ],
+   [
+    40.62,
+    "*145"
+   ],
+   [
+    41.26,
+    "*BRANDS"
+   ],
+   [
+    42.14,
+    "MOSTLY"
+   ],
+   [
+    42.32,
+    "*ANDROID"
+   ],
+   [
+    42.66,
+    "AND *GOOGLE"
+   ],
+   [
+    43.04,
+    "TV"
+   ]
+  ],
+  "gaps": [
+   [
+    41.764,
+    42.14
+   ],
+   [
+    43.423,
+    43.534
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/u94_wall",
+   "at": 37.966,
+   "until": 43.513,
+   "sfx": false,
+   "props": {
+    "at": 37.966,
+    "hopAt": 38.028,
+    "stompAt": 38.362,
+    "powerAt": 39.095,
+    "modelsAt": 39.595,
+    "runAt": 40.162,
+    "brandsCountAt": 40.562,
+    "brandsAt": 41.195,
+    "offAt": 41.995,
+    "androidAt": 42.262,
+    "googleAt": 42.795,
+    "tvAt": 42.995
+   }
+  }
+ ],
+ "posterAt": 43.095,
+ "sfx": [
+  [
+   38.028,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   38.362,
+   "clawd-land",
+   0.5
+  ],
+  [
+   38.362,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   38.382,
+   "count-up-short",
+   0.35
+  ],
+  [
+   38.412,
+   "drop-chip",
+   0.18
+  ],
+  [
+   38.512,
+   "drop-chip",
+   0.18
+  ],
+  [
+   38.612,
+   "drop-chip",
+   0.18
+  ],
+  [
+   38.712,
+   "drop-chip",
+   0.18
+  ],
+  [
+   38.812,
+   "drop-chip",
+   0.18
+  ],
+  [
+   38.922,
+   "number-land",
+   0.4
+  ],
+  [
+   39.095,
+   "tv-power-on",
+   0.4
+  ],
+  [
+   39.595,
+   "stamp-thump",
+   0.4
+  ],
+  [
+   40.162,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   40.562,
+   "count-up-short",
+   0.35
+  ],
+  [
+   40.882,
+   "number-land",
+   0.4
+  ],
+  [
+   41.195,
+   "stamp-thump",
+   0.4
+  ],
+  [
+   41.195,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   41.975,
+   "clawd-jump",
+   0.25
+  ],
+  [
+   41.995,
+   "tv-power-blip",
+   0.4
+  ],
+  [
+   42.262,
+   "pop-chip-in",
+   0.4
+  ],
+  [
+   42.795,
+   "pop-chip-in",
+   0.4
+  ],
+  [
+   42.995,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   42.995,
+   "success-soft",
+   0.3
+  ]
+ ]
+}

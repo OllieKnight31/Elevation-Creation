@@ -1,0 +1,448 @@
+{
+ "face": [
+  {
+   "t0": 29.246,
+   "t1": 32.412,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 32.412,
+   "t1": 34.645,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "holes",
+   "anyone",
+   "scary",
+   "nowhere"
+  ]
+ },
+ "name": "clawd1211 v4 s6_holes",
+ "description": "v4 picks re-staged: bigger holes, Detective Clawd climbs out of the first hole; the shadows rise and the torch shrinks three to spiders, the last one is real (all split)",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/a92_audit",
+     "at": 24.696,
+     "until": 29.246,
+     "props": {
+      "at": 21.063,
+      "wallAt": 22.45,
+      "secondAt": 21.1,
+      "secAt": 21.68,
+      "auditAt": 22.03,
+      "agentsAt": 22.46,
+      "goAt": 22.95,
+      "flags": [
+       23.7,
+       23.84,
+       24.1,
+       24.26,
+       24.38
+      ],
+      "outAt": 24.8,
+      "freshAt": 24.86,
+      "bounceAt": 25.14,
+      "knocksA": [
+       [
+        25.84,
+        0,
+        -1
+       ],
+       [
+        26.2,
+        3,
+        1
+       ],
+       [
+        26.64,
+        1,
+        1
+       ],
+       [
+        27.14,
+        1,
+        1
+       ]
+      ],
+      "knocksB": [
+       [
+        25.98,
+        4,
+        1
+       ],
+       [
+        26.46,
+        2,
+        1
+       ]
+      ],
+      "surviveAt": 27.14,
+      "realAt": 27.89,
+      "worthAt": 28.43,
+      "fixAt": 28.79,
+      "enter": "drop",
+      "boxEnter": "run"
+     }
+    }
+   ],
+   "until": 29.246
+  },
+  {
+   "type": "custom",
+   "name": "92/r92_site",
+   "at": 29.246,
+   "until": 34.645,
+   "props": {
+    "at": 29.246,
+    "until": 34.645,
+    "scene": "holes",
+    "layout": {
+     "box": [
+      50,
+      240,
+      980,
+      590
+     ],
+     "gy": 790,
+     "k": 1.15
+    },
+    "holes": [
+     {
+      "x": 360,
+      "y": 660,
+      "at": 29.246,
+      "riseAt": 32.528,
+      "px": 12,
+      "tall": 1.15,
+      "litAt": 33.662
+     },
+     {
+      "x": 540,
+      "y": 660,
+      "at": 30.162,
+      "riseAt": 32.595,
+      "px": 12,
+      "tall": 1.15,
+      "litAt": 33.862
+     },
+     {
+      "x": 720,
+      "y": 660,
+      "at": 30.262,
+      "riseAt": 32.695,
+      "px": 12,
+      "tall": 1.15,
+      "litAt": 34.195
+     },
+     {
+      "x": 900,
+      "y": 660,
+      "at": 30.395,
+      "riseAt": 32.762,
+      "px": 12,
+      "tall": 1.15,
+      "litAt": 34.395,
+      "real": true
+     }
+    ],
+    "hero": {
+     "kind": "detective",
+     "u": 9,
+     "track": [
+      {
+       "t0": 29.295,
+       "t1": 29.695,
+       "kind": "jump",
+       "from": [
+        356,
+        700
+       ],
+       "to": [
+        205,
+        790
+       ],
+       "h": 110,
+       "mood": "excited"
+      },
+      {
+       "t0": 29.695,
+       "t1": 30.395,
+       "kind": "hold",
+       "to": [
+        205,
+        790,
+        "card"
+       ],
+       "mood": "wide"
+      },
+      {
+       "t0": 30.395,
+       "t1": 30.795,
+       "kind": "hold",
+       "to": [
+        205,
+        790,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim",
+       "emoteDur": 0.3
+      },
+      {
+       "t0": 30.795,
+       "t1": 32.062,
+       "kind": "hold",
+       "to": [
+        205,
+        790,
+        "card"
+       ],
+       "pose": "shrug",
+       "dir": 1,
+       "mood": "worried",
+       "emote": "question"
+      },
+      {
+       "t0": 32.062,
+       "t1": 32.528,
+       "kind": "hold",
+       "to": [
+        205,
+        790,
+        "card"
+       ],
+       "pose": "lean",
+       "dir": 1,
+       "mood": "wide"
+      },
+      {
+       "t0": 32.528,
+       "t1": 32.728,
+       "kind": "jump",
+       "from": [
+        205,
+        790
+       ],
+       "to": [
+        185,
+        790
+       ],
+       "h": 60,
+       "mood": "wide",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 32.728,
+       "t1": 33.662,
+       "kind": "hold",
+       "to": [
+        185,
+        790,
+        "card"
+       ],
+       "mood": "worried",
+       "emote": "sweat"
+      },
+      {
+       "t0": 33.662,
+       "t1": 34.395,
+       "kind": "hold",
+       "to": [
+        185,
+        790,
+        "card"
+       ],
+       "mood": "smug"
+      },
+      {
+       "t0": 34.395,
+       "t1": 35.045,
+       "kind": "hold",
+       "to": [
+        185,
+        790,
+        "card"
+       ],
+       "mood": "wide",
+       "emote": "exclaim"
+      }
+     ],
+     "held": [
+      [
+       0,
+       "torch"
+      ]
+     ],
+     "torch": [
+      [
+       0,
+       0
+      ],
+      [
+       33.662,
+       1
+      ]
+     ],
+     "sc": [
+      [
+       29.295,
+       0.25
+      ],
+      [
+       29.495,
+       1.0
+      ]
+     ],
+     "shake": [
+      [
+       33.195,
+       0
+      ],
+      [
+       33.215,
+       6
+      ],
+      [
+       33.612,
+       6
+      ],
+      [
+       33.662,
+       0
+      ]
+     ]
+    },
+    "scaryAt": 33.195,
+    "beam": [
+     [
+      33.662,
+      0
+     ],
+     [
+      33.862,
+      1
+     ],
+     [
+      34.195,
+      2
+     ],
+     [
+      34.395,
+      3
+     ]
+    ],
+    "beamSwing": [
+     [
+      33.862,
+      33.862
+     ],
+     [
+      34.195,
+      34.195
+     ],
+     [
+      34.395,
+      34.395
+     ]
+    ]
+   },
+   "sfx": false
+  }
+ ],
+ "sfx": [
+  [
+   29.295,
+   "clawd-launch",
+   0.3
+  ],
+  [
+   29.695,
+   "clawd-land",
+   0.3
+  ],
+  [
+   30.162,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.262,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.395,
+   "impact-light",
+   0.32
+  ],
+  [
+   30.395,
+   "clawd-boing",
+   0.2
+  ],
+  [
+   30.795,
+   "clawd-cloth",
+   0.3
+  ],
+  [
+   32.062,
+   "clawd-creak",
+   0.3
+  ],
+  [
+   32.528,
+   "whoosh-face-deep",
+   0.3
+  ],
+  [
+   33.195,
+   "clawd-rumble",
+   0.4
+  ],
+  [
+   33.662,
+   "click-soft",
+   0.4
+  ],
+  [
+   33.662,
+   "pop-high",
+   0.2
+  ],
+  [
+   33.862,
+   "pop-high",
+   0.2
+  ],
+  [
+   34.195,
+   "pop-high",
+   0.2
+  ],
+  [
+   34.395,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   34.395,
+   "clawd-fall",
+   0.3
+  ]
+ ],
+ "posterAt": 33.262
+}

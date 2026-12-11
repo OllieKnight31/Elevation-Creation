@@ -1,0 +1,237 @@
+{
+ "name": "Premiere: marquee and red carpet, VIP rope, Claude writes the film strip",
+ "description": "hf_ v2 (2026-12-11 variants): Premiere: marquee and red carpet, VIP rope, Claude writes the film strip",
+ "posterAt": 34.983,
+ "face": [
+  {
+   "t0": 32.766,
+   "t1": 33.528,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 33.528,
+   "t1": 34.662,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 34.662,
+   "t1": 37.199,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    33.028,
+    "FOURTH"
+   ],
+   [
+    33.528,
+    "*HYPERFRAMES"
+   ],
+   [
+    33.895,
+    "FROM *HEYGEN"
+   ],
+   [
+    34.662,
+    "AND THIS IS"
+   ],
+   [
+    34.995,
+    "THE ONE I"
+   ],
+   [
+    35.295,
+    "TRY"
+   ],
+   [
+    35.428,
+    "*FIRST BECAUSE"
+   ],
+   [
+    35.995,
+    "*CLAUDE"
+   ],
+   [
+    36.228,
+    "*WRITES THE"
+   ],
+   [
+    36.628,
+    "*ANIMATIONS AND"
+   ]
+  ],
+  "gaps": [
+   [
+    37.39,
+    38.199
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   33.028,
+   "clawd-boing",
+   1.0
+  ],
+  [
+   33.295,
+   "clawd-land",
+   0.696
+  ],
+  [
+   33.528,
+   "tv-power-on",
+   1.0
+  ],
+  [
+   33.895,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   34.128,
+   "shutter-soft",
+   1.0
+  ],
+  [
+   34.228,
+   "shutter-soft",
+   1.0
+  ],
+  [
+   34.348,
+   "shutter-soft",
+   1.0
+  ],
+  [
+   35.095,
+   "shimmer-sparkle-short",
+   1.0
+  ],
+  [
+   35.128,
+   "unlock-soft",
+   0.749
+  ],
+  [
+   35.428,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   35.995,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   36.228,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.328,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.428,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.528,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.628,
+   "pen-tick-fine",
+   1.0
+  ],
+  [
+   36.628,
+   "success-soft",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "_shared/rollcall",
+   "at": 32.766,
+   "until": 33.528,
+   "props": {
+    "at": 32.766,
+    "until": 33.528,
+    "members": [
+     "perplexity",
+     "playwright",
+     "firecrawl",
+     "hyperframes",
+     "chrome"
+    ],
+    "active": 4,
+    "done": [
+     1,
+     2,
+     3
+    ],
+    "hopAt": 33.028
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v2_premiere",
+   "at": 33.528,
+   "until": 34.662,
+   "props": {
+    "beat": "marquee",
+    "at": 33.528,
+    "until": 34.662,
+    "line2At": 33.895,
+    "flashAt": 34.128
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v2_premiere",
+   "at": 34.662,
+   "until": 35.995,
+   "props": {
+    "beat": "vip",
+    "at": 34.662,
+    "until": 35.995,
+    "ticketAt": 35.095,
+    "take": 35.128,
+    "land": 35.428
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v2_premiere",
+   "at": 35.995,
+   "until": 37.178,
+   "props": {
+    "beat": "filmstrip",
+    "at": 35.995,
+    "until": 37.178,
+    "claudeAt": 35.995,
+    "writeAt": 36.228,
+    "playAt": 36.628
+   },
+   "sfx": false
+  }
+ ]
+}

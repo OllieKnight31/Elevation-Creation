@@ -1,0 +1,244 @@
+{
+ "name": "Parade of 529 TVs (Clawd-led)",
+ "description": "clawd1211 u94_ v2: Clawd the drum major stomps on '529' and four lanes of walking TVs march through the room (screen mode) while 529 TV MODELS counts; screens on on 'TV'; brand flags go up on '145' as 145 BRANDS counts; hooray on 'brands'. From the 42.0 cut the split TV wall: Android TV on 'Android', Google TV on 'Google'.",
+ "face": [
+  {
+   "t0": 37.966,
+   "t1": 42.0,
+   "mode": "screen"
+  },
+  {
+   "t0": 42.0,
+   "t1": 43.534,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    38.06,
+    "THERE ARE"
+   ],
+   [
+    38.24,
+    "ALREADY"
+   ],
+   [
+    38.4,
+    "*529"
+   ],
+   [
+    39.16,
+    "TV"
+   ],
+   [
+    39.66,
+    "*MODELS"
+   ],
+   [
+    39.86,
+    "LISTED FROM"
+   ],
+   [
+    40.62,
+    "*145"
+   ],
+   [
+    41.26,
+    "*BRANDS"
+   ],
+   [
+    42.14,
+    "MOSTLY"
+   ],
+   [
+    42.32,
+    "*ANDROID"
+   ],
+   [
+    42.66,
+    "AND *GOOGLE"
+   ],
+   [
+    43.04,
+    "TV"
+   ]
+  ],
+  "gaps": [
+   [
+    41.764,
+    42.14
+   ],
+   [
+    43.423,
+    43.534
+   ]
+  ]
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/u94_v2_parade",
+   "at": 37.966,
+   "until": 42.0,
+   "sfx": false,
+   "props": {
+    "at": 37.966,
+    "hopAt": 38.028,
+    "stompAt": 38.362,
+    "powerAt": 39.095,
+    "modelsAt": 39.595,
+    "brandsCountAt": 40.562,
+    "brandsAt": 41.195
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/u94_wall",
+   "at": 42.0,
+   "until": 43.513,
+   "sfx": false,
+   "props": {
+    "at": 41.0,
+    "hopAt": 38.028,
+    "stompAt": 38.362,
+    "powerAt": 39.095,
+    "modelsAt": 39.595,
+    "runAt": 40.162,
+    "brandsCountAt": 40.562,
+    "brandsAt": 41.195,
+    "offAt": 41.995,
+    "androidAt": 42.262,
+    "googleAt": 42.795,
+    "tvAt": 42.995
+   }
+  }
+ ],
+ "posterAt": 41.395,
+ "sfx": [
+  [
+   38.028,
+   "clawd-jump",
+   0.35
+  ],
+  [
+   38.362,
+   "clawd-land",
+   0.5
+  ],
+  [
+   38.362,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   38.382,
+   "count-up-short",
+   0.35
+  ],
+  [
+   38.412,
+   "tick-wood",
+   0.15
+  ],
+  [
+   38.662,
+   "tick-wood",
+   0.15
+  ],
+  [
+   38.912,
+   "tick-wood",
+   0.15
+  ],
+  [
+   38.922,
+   "number-land",
+   0.4
+  ],
+  [
+   39.095,
+   "tv-power-on",
+   0.4
+  ],
+  [
+   39.162,
+   "tick-wood",
+   0.15
+  ],
+  [
+   39.412,
+   "tick-wood",
+   0.15
+  ],
+  [
+   39.595,
+   "stamp-thump",
+   0.4
+  ],
+  [
+   39.662,
+   "tick-wood",
+   0.15
+  ],
+  [
+   39.912,
+   "tick-wood",
+   0.15
+  ],
+  [
+   40.162,
+   "tick-wood",
+   0.15
+  ],
+  [
+   40.562,
+   "count-up-short",
+   0.35
+  ],
+  [
+   40.882,
+   "number-land",
+   0.4
+  ],
+  [
+   41.195,
+   "stamp-thump",
+   0.4
+  ],
+  [
+   41.195,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   41.995,
+   "tv-power-blip",
+   0.4
+  ],
+  [
+   42.262,
+   "pop-chip-in",
+   0.4
+  ],
+  [
+   42.795,
+   "pop-chip-in",
+   0.4
+  ],
+  [
+   42.995,
+   "clawd-yay",
+   0.35
+  ],
+  [
+   42.995,
+   "success-soft",
+   0.3
+  ]
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "name": "Remix: riffle, projectionist full screen, cinema frame in frame",
+ "description": "hf_ v5 (2026-12-11 variants): Remix: riffle, projectionist full screen, cinema frame in frame",
+ "posterAt": 39.232,
+ "face": [
+  {
+   "t0": 37.199,
+   "t1": 38.228,
+   "mode": "split",
+   "z": 1.13
+  },
+  {
+   "t0": 38.228,
+   "t1": 40.162,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 40.162,
+   "t1": 41.265,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    37.328,
+    "YOU GET THE"
+   ],
+   [
+    37.728,
+    "*MOTION"
+   ],
+   [
+    37.928,
+    "GRAPHICS THAT"
+   ],
+   [
+    38.462,
+    "*LOOK LIKE IT"
+   ],
+   [
+    38.828,
+    "CAME STRAIGHT"
+   ],
+   [
+    39.228,
+    "OUT OF"
+   ],
+   [
+    39.495,
+    "*AFTER EFFECTS"
+   ],
+   [
+    40.162,
+    "LIKE WHAT"
+   ],
+   [
+    40.428,
+    "YOU'VE BEEN"
+   ],
+   [
+    40.662,
+    "*WATCHING NOW"
+   ]
+  ],
+  "gaps": [
+   [
+    39.91,
+    40.162
+   ],
+   [
+    41.21,
+    42.265
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   37.495,
+   "paper-flip",
+   1.0
+  ],
+  [
+   37.995,
+   "success-soft",
+   1.0
+  ],
+  [
+   38.228,
+   "tv-power-on",
+   1.0
+  ],
+  [
+   38.462,
+   "pop-chip-bubble",
+   1.0
+  ],
+  [
+   39.495,
+   "clawd-yay",
+   0.285
+  ],
+  [
+   40.262,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   40.662,
+   "stamp-thump",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/hf_v3_flip",
+   "at": 37.199,
+   "until": 38.228,
+   "props": {
+    "beat": "riffle",
+    "at": 37.199,
+    "until": 38.228,
+    "getAt": 37.495,
+    "prog": [
+     [
+      37.199,
+      0.0
+     ],
+     [
+      37.495,
+      0.0
+     ],
+     [
+      38.208,
+      0.86
+     ]
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v3_flip",
+   "at": 38.228,
+   "until": 40.162,
+   "props": {
+    "beat": "projector",
+    "at": 38.228,
+    "until": 40.162,
+    "lookAt": 38.462,
+    "afterAt": 39.495,
+    "seq": {
+     "dir": "reels/95/assets/seq_hfgh2",
+     "n": 189,
+     "at": 38.228,
+     "map": [
+      [
+       38.228,
+       66
+      ],
+      [
+       39.0,
+       105
+      ],
+      [
+       40.152,
+       188
+      ]
+     ]
+    }
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/hf_v2_premiere",
+   "at": 40.162,
+   "until": 41.244,
+   "props": {
+    "beat": "cinedroste",
+    "at": 40.162,
+    "until": 41.244,
+    "revealAt": 40.662
+   },
+   "sfx": false
+  }
+ ]
+}

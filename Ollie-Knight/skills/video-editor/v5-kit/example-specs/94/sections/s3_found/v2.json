@@ -1,0 +1,267 @@
+{
+ "name": "v2 clawd-led: option 2: treasure map + unplugged / giant SKIP button + builder",
+ "description": "clawd1211 v2 (w94_): map then unplug ; first beat screen",
+ "face": [
+  {
+   "t0": 11.132,
+   "t1": 12.98,
+   "mode": "screen"
+  },
+  {
+   "t0": 12.98,
+   "t1": 15.499,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    11.22,
+    "CLAUDE WENT"
+   ],
+   [
+    11.52,
+    "OUT AND"
+   ],
+   [
+    11.74,
+    "*FOUND"
+   ],
+   [
+    11.9,
+    "THE TV"
+   ],
+   [
+    12.2,
+    "ON HIS"
+   ],
+   [
+    12.34,
+    "*WIFI"
+   ],
+   [
+    12.98,
+    "IT SWITCHED"
+   ],
+   [
+    13.26,
+    "OFF"
+   ],
+   [
+    13.44,
+    "*25"
+   ],
+   [
+    14.02,
+    "*APPS"
+   ],
+   [
+    14.32,
+    "*NOBODY"
+   ],
+   [
+    14.56,
+    "EVER ASKED"
+   ],
+   [
+    15.16,
+    "FOR"
+   ]
+  ],
+  "gaps": []
+ },
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "94/w94_v2_map",
+   "at": 11.132,
+   "until": 12.98,
+   "tin": {
+    "kind": "push",
+    "at": 11.132,
+    "dur": 0.3,
+    "clip": true
+   },
+   "props": {
+    "at": 11.132,
+    "perkAt": 11.2,
+    "runAt": 11.38,
+    "foundAt": 11.72,
+    "tvAt": 12.02,
+    "wifiAt": 12.42,
+    "full": true
+   }
+  },
+  {
+   "type": "custom",
+   "name": "94/w94_v2_unplug",
+   "at": 12.98,
+   "props": {
+    "at": 12.98,
+    "runAt": 13.06,
+    "runEnd": 13.98,
+    "appsAt": 14.0,
+    "nobodyAt": 14.3,
+    "askedAt": 14.9,
+    "full": false
+   }
+  }
+ ],
+ "posterAt": 12.3,
+ "sfx": [
+  [
+   11.14,
+   "paper-slide-a",
+   0.35
+  ],
+  [
+   11.2,
+   "radar-blip",
+   0.35
+  ],
+  [
+   11.38,
+   "clawd-launch",
+   0.3
+  ],
+  [
+   11.4,
+   "marker-draw-short",
+   0.3
+  ],
+  [
+   11.72,
+   "ping-found",
+   0.45
+  ],
+  [
+   11.73,
+   "clawd-boing",
+   0.3
+  ],
+  [
+   12.02,
+   "lock-click-a",
+   0.45
+  ],
+  [
+   12.02,
+   "pop-large-in",
+   0.3
+  ],
+  [
+   12.42,
+   "pop-high",
+   0.35
+  ],
+  [
+   12.42,
+   "stamp-thump",
+   0.4
+  ],
+  [
+   12.44,
+   "clawd-yay",
+   0.3
+  ],
+  [
+   13.05,
+   "clawd-launch",
+   0.3
+  ],
+  [
+   13.08,
+   "count-up-1s",
+   0.3
+  ],
+  [
+   13.1,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.173,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.247,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.32,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.393,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.467,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.54,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.613,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.687,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.76,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.833,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.907,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.98,
+   "click-soft",
+   0.22
+  ],
+  [
+   13.98,
+   "number-land",
+   0.45
+  ],
+  [
+   14.0,
+   "impact-light",
+   0.35
+  ],
+  [
+   14.3,
+   "clawd-cloth",
+   0.35
+  ],
+  [
+   14.9,
+   "pop-chip-bubble",
+   0.35
+  ]
+ ]
+}

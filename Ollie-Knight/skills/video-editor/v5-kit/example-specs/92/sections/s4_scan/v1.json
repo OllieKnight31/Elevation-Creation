@@ -1,0 +1,181 @@
+{
+  "face": [
+    {
+      "t0": 16.563,
+      "t1": 17.62,
+      "mode": "split",
+      "z": 1.0
+    },
+    {
+      "t0": 17.62,
+      "t1": 20.06,
+      "mode": "screen"
+    },
+    {
+      "t0": 20.06,
+      "t1": 21.063,
+      "mode": "split",
+      "z": 1.13
+    }
+  ],
+  "captions": {
+    "mode": "auto",
+    "keywords": [
+      "scan",
+      "warning",
+      "noise",
+      "right",
+      "wrong"
+    ]
+  },
+  "name": "clawd1211 v1 s4_scan",
+  "description": "clawd1211: BURIED IN PAPER. Clawd hits RUN on a printer, warning sheets bury him, he pops out with one sheet and shrugs ??? (RIGHT? / WRONG?)",
+  "autoSfx": false,
+  "bed": false,
+  "items": [
+    {
+      "type": "group",
+      "carry": true,
+      "sfx": false,
+      "items": [
+        {
+          "type": "custom",
+          "name": "92/o92_attacker",
+          "at": 14.55,
+          "until": 16.563,
+          "props": {
+            "part": "wall"
+          }
+        }
+      ],
+      "until": 16.563
+    },
+    {
+      "type": "custom",
+      "name": "92/a92_paper",
+      "at": 16.563,
+      "until": 21.363,
+      "props": {
+        "at": 16.563,
+        "until": 21.363,
+        "runAt": 16.66,
+        "scanAt": 17.1,
+        "pagesAt": 17.68,
+        "warnAt": 18.18,
+        "noiseAt": 18.94,
+        "ideaAt": 19.8,
+        "whichAt": 20.08,
+        "rightAt": 20.48,
+        "wrongAt": 20.84
+      }
+    }
+  ],
+  "sfx": [
+    [
+      16.66,
+      "mouse-click-kenney",
+      0.4
+    ],
+    [
+      16.76,
+      "clawd-jump",
+      0.25
+    ],
+    [
+      16.98,
+      "clawd-land",
+      0.3
+    ],
+    [
+      17.1,
+      "swish-slide-light",
+      0.3
+    ],
+    [
+      17.46,
+      "paper-slide-a",
+      0.28
+    ],
+    [
+      17.68,
+      "clawd-boing",
+      0.2
+    ],
+    [
+      17.743,
+      "paper-slide-b",
+      0.28
+    ],
+    [
+      17.953,
+      "paper-slide-a",
+      0.28
+    ],
+    [
+      18.142,
+      "paper-slide-b",
+      0.28
+    ],
+    [
+      18.18,
+      "clawd-grr",
+      0.25
+    ],
+    [
+      18.319,
+      "paper-slide-a",
+      0.28
+    ],
+    [
+      18.486,
+      "paper-slide-b",
+      0.28
+    ],
+    [
+      18.648,
+      "paper-slide-a",
+      0.28
+    ],
+    [
+      18.94,
+      "impact-heavy-soft",
+      0.45
+    ],
+    [
+      18.96,
+      "stamp-thump",
+      0.4
+    ],
+    [
+      19.4,
+      "clawd-rumble",
+      0.3
+    ],
+    [
+      19.76,
+      "clawd-spring",
+      0.35
+    ],
+    [
+      19.78,
+      "paper-flip",
+      0.35
+    ],
+    [
+      20.08,
+      "clawd-cloth",
+      0.3
+    ],
+    [
+      20.48,
+      "pop-chip-in",
+      0.35
+    ],
+    [
+      20.84,
+      "denied-soft",
+      0.3
+    ]
+  ],
+  "posterAt": 20.3
+}

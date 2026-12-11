@@ -1,0 +1,122 @@
+{
+ "face": [
+  {
+   "t0": 12.93,
+   "t1": 15.26,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 15.26,
+   "t1": 16.563,
+   "mode": "screen",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "attacker",
+   "tested"
+  ]
+ },
+ "name": "clawd1211 v3 s3_attacker",
+ "description": "Clawd-led. burglar plan: taps the plan, eyes and Xs glow red (split); the jelly code wall wobbles, ? on every brick (screen from 'your code')",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "custom",
+   "name": "92/o92_attacker",
+   "at": 12.93,
+   "until": 14.55,
+   "props": {
+    "part": "vault",
+    "v": 3
+   }
+  },
+  {
+   "type": "custom",
+   "name": "92/o92_attacker",
+   "at": 14.55,
+   "until": 16.563,
+   "props": {
+    "part": "wall",
+    "v": 3
+   }
+  }
+ ],
+ "sfx": [
+  [
+   12.98,
+   "pen-tick-fine",
+   0.35
+  ],
+  [
+   13.26,
+   "pen-tick-fine",
+   0.35
+  ],
+  [
+   13.46,
+   "pen-tick-fine",
+   0.35
+  ],
+  [
+   13.6,
+   "blip-tick",
+   0.25
+  ],
+  [
+   14.12,
+   "breach-glitch",
+   0.35
+  ],
+  [
+   14.16,
+   "clawd-grr",
+   0.25
+  ],
+  [
+   14.62,
+   "swish-quick",
+   0.25
+  ],
+  [
+   14.74,
+   "tick-wood",
+   0.45
+  ],
+  [
+   14.96,
+   "tick-wood",
+   0.45
+  ],
+  [
+   15.24,
+   "pop-chip-in",
+   0.35
+  ],
+  [
+   15.52,
+   "clawd-boing",
+   0.45
+  ],
+  [
+   15.56,
+   "clawd-spring",
+   0.3
+  ],
+  [
+   16.04,
+   "pop-chip-bubble",
+   0.3
+  ],
+  [
+   16.12,
+   "pop-chip-bubble",
+   0.25
+  ]
+ ],
+ "posterAt": 14.2
+}
