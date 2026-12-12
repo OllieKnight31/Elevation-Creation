@@ -52,12 +52,12 @@ Each variation must be clearly different, not just recoloured. The colour look a
 1. v1: add full-screen moments to your sections. Quick. Report when done, because Ollie wants the reel 94 v1 final re-render FIRST.
 2. Build v2 to v5 specs (reels/NN/sections/SID/vK.json) with new beat files `<prefix>_v2_*.tsx` and so on. Generate them with a script, as you did for v1.
 3. Check each variation: bounds (with the FULL box), icons, carries for v1 to v5 (your joins; agree on 0-frame hard cuts), word timing. Make one contact sheet per variation, look at it, fix, and report.
-4. Same ownership rules as before. Stills only. Shared lock, concurrency 1. Scratch files on the SD card; the Mac disk is almost full.
+4. Same ownership rules as before. Stills only. Shared lock, concurrency 1. Scratch files under `v5/.scratch/` (delete them when done).
 
 ## FULL-SCREEN SYNTAX (ready now): the mode is called "screen", NOT "full"
 The kit's existing "full" mode means the face fills the frame. Do NOT use it.
-- In the spec's face list (which must cover the whole section): {"t0": a, "t1": b, "mode": "screen"}. For reel 95, use the SCREEN list in make_v1.py for v1.
+- In the spec's face list (which must cover the whole section): {"t0": a, "t1": b, "mode": "screen"}. If a generator script writes your specs, keep a SCREEN list in it next to the OUT and FULL ranges.
 - Beats receive panel = {mode: "screen", box: [35, 220, 1010, 1250]}. Read ({ t, props, panel }) and lay out from panel.box. Split-built beats do NOT resize themselves.
 - Captions sit centred at y 1405 (band 1358 to 1452), so keep the main action in y 220 to 1340. Keep x>945 below y 1160 empty.
 - clawd_bounds.py checks the screen box. rebuiltwin and presentwin default to panel.box. Details are in custom/_shared/CLAWD.md, "Screen mode".
-- An example beat: /Volumes/Untitled/_reel_scratch/screen_mode/h94_rocket_screen.tsx
+- Example beats that lay out from panel.box: the screen mode scenes in custom/94 (kit folder ROOT/reels/_batch/v5).

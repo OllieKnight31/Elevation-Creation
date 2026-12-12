@@ -1,0 +1,566 @@
+{
+ "face": [
+  {
+   "t0": 34.645,
+   "t1": 35.811,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 35.811,
+   "t1": 38.044,
+   "mode": "split",
+   "z": 1.13
+  }
+ ],
+ "captions": {
+  "mode": "auto",
+  "keywords": [
+   "raptor",
+   "researchers",
+   "break"
+  ]
+ },
+ "name": "clawd1211 v5 s7_raptor",
+ "description": "v5: Raptor Clawd poofs out of the real Star button on the Raptor repo page, stomps, holds a brick up on 'who' and karate chops it on 'break'",
+ "autoSfx": false,
+ "bed": false,
+ "items": [
+  {
+   "type": "group",
+   "carry": true,
+   "sfx": false,
+   "items": [
+    {
+     "type": "custom",
+     "name": "92/r92_v5_site",
+     "at": 30.795,
+     "until": 34.645,
+     "props": {
+      "at": 30.795,
+      "until": 34.645,
+      "scene": "probe",
+      "holes": [
+       {
+        "x": 400,
+        "y": 680,
+        "at": 29.246
+       },
+       {
+        "x": 570,
+        "y": 680,
+        "at": 29.246
+       },
+       {
+        "x": 740,
+        "y": 680,
+        "at": 29.246
+       },
+       {
+        "x": 910,
+        "y": 680,
+        "at": 29.246
+       }
+      ],
+      "hero": {
+       "kind": "detective",
+       "u": 8,
+       "track": [
+        {
+         "t0": 30.795,
+         "t1": 31.528,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "pose": "shrug",
+         "dir": 1,
+         "mood": "worried",
+         "emote": "question"
+        },
+        {
+         "t0": 31.528,
+         "t1": 32.195,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "mood": "neutral"
+        },
+        {
+         "t0": 32.195,
+         "t1": 32.528,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "mood": "wide",
+         "emote": "exclaim",
+         "emoteDur": 0.25
+        },
+        {
+         "t0": 32.528,
+         "t1": 33.195,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "mood": "neutral"
+        },
+        {
+         "t0": 33.195,
+         "t1": 33.862,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "mood": "worried",
+         "emote": "sweat"
+        },
+        {
+         "t0": 33.862,
+         "t1": 34.195,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "mood": "bored"
+        },
+        {
+         "t0": 34.195,
+         "t1": 34.462,
+         "kind": "hold",
+         "to": [
+          168,
+          790,
+          "card"
+         ],
+         "mood": "angry"
+        },
+        {
+         "t0": 34.462,
+         "t1": 34.682,
+         "kind": "jump",
+         "from": [
+          168,
+          790
+         ],
+         "to": [
+          850,
+          710
+         ],
+         "h": 30,
+         "mood": "wide",
+         "emote": "exclaim"
+        },
+        {
+         "t0": 34.682,
+         "t1": 35.045,
+         "kind": "hold",
+         "to": [
+          850,
+          710,
+          "card"
+         ],
+         "mood": "wide"
+        }
+       ],
+       "held": [
+        [
+         0,
+         ""
+        ],
+        [
+         31.528,
+         "torch"
+        ]
+       ],
+       "arms": [
+        [
+         0,
+         ""
+        ],
+        [
+         31.528,
+         "fwd"
+        ]
+       ],
+       "shake": [
+        [
+         32.195,
+         4
+        ],
+        [
+         32.345,
+         0
+        ],
+        [
+         33.862,
+         4
+        ],
+        [
+         34.012,
+         0
+        ],
+        [
+         34.195,
+         4
+        ],
+        [
+         34.345,
+         0
+        ]
+       ],
+       "sc": [
+        [
+         34.582,
+         1
+        ],
+        [
+         34.702,
+         0.3
+        ]
+       ],
+       "op": [
+        [
+         34.622,
+         1
+        ],
+        [
+         34.722,
+         0
+        ]
+       ]
+      },
+      "pokes": [
+       {
+        "at": 32.195,
+        "hole": 0
+       },
+       {
+        "at": 33.862,
+        "hole": 1
+       },
+       {
+        "at": 34.195,
+        "hole": 2
+       },
+       {
+        "at": 34.462,
+        "hole": 3,
+        "kind": "yank"
+       }
+      ],
+      "poleFrom": 31.528,
+      "poleUntil": 34.722
+     },
+     "sfx": false
+    }
+   ],
+   "until": 34.645
+  },
+  {
+   "type": "custom",
+   "name": "92/r92_site",
+   "at": 34.645,
+   "until": 38.044,
+   "props": {
+    "at": 34.645,
+    "until": 38.044,
+    "src": "reels/92/assets/r92_rap_gh.png",
+    "sw": 1720,
+    "sh": 938,
+    "url": "github.com/gadievron/raptor",
+    "favicon": "github",
+    "enter": "cut",
+    "scene": "raptor",
+    "marks": [
+     {
+      "type": "circle",
+      "at": 35.328,
+      "cx": 152,
+      "cy": 372,
+      "rx": 100,
+      "ry": 46
+     },
+     {
+      "type": "underline",
+      "at": 36.195,
+      "x0": 1224,
+      "y0": 694,
+      "x1": 1630,
+      "dur": 0.25
+     },
+     {
+      "type": "underline",
+      "at": 36.495,
+      "x0": 1224,
+      "y0": 742,
+      "x1": 1360,
+      "dur": 0.15
+     }
+    ],
+    "hero": {
+     "kind": "raptor",
+     "u": 8,
+     "track": [
+      {
+       "t0": 34.828,
+       "t1": 34.995,
+       "kind": "jump",
+       "from": [
+        909.5,
+        567.8
+       ],
+       "to": [
+        300,
+        805
+       ],
+       "h": 60,
+       "mood": "excited"
+      },
+      {
+       "t0": 34.995,
+       "t1": 35.162,
+       "kind": "jump",
+       "from": [
+        300,
+        805
+       ],
+       "to": [
+        370,
+        805
+       ],
+       "h": 28,
+       "stomp": true,
+       "mood": "angry"
+      },
+      {
+       "t0": 35.162,
+       "t1": 35.328,
+       "kind": "jump",
+       "from": [
+        370,
+        805
+       ],
+       "to": [
+        440,
+        805
+       ],
+       "h": 28,
+       "stomp": true,
+       "mood": "angry"
+      },
+      {
+       "t0": 35.328,
+       "t1": 35.928,
+       "kind": "hold",
+       "to": [
+        440,
+        805,
+        "card"
+       ],
+       "pose": "stomp",
+       "mood": "excited",
+       "emote": "exclaim"
+      },
+      {
+       "t0": 35.928,
+       "t1": 36.962,
+       "kind": "hold",
+       "to": [
+        440,
+        805,
+        "card"
+       ],
+       "mood": "smug"
+      },
+      {
+       "t0": 36.962,
+       "t1": 37.128,
+       "kind": "hold",
+       "to": [
+        440,
+        805,
+        "card"
+       ],
+       "mood": "angry"
+      },
+      {
+       "t0": 37.128,
+       "t1": 37.562,
+       "kind": "hold",
+       "to": [
+        440,
+        805,
+        "card"
+       ],
+       "pose": "press",
+       "mood": "excited",
+       "emote": "sparkles"
+      },
+      {
+       "t0": 37.562,
+       "t1": 38.444,
+       "kind": "hold",
+       "to": [
+        440,
+        805,
+        "card"
+       ],
+       "pose": "shrug",
+       "dir": 1,
+       "mood": "smug",
+       "emote": "none"
+      }
+     ],
+     "sc": [
+      [
+       34.828,
+       0.2
+      ],
+      [
+       34.995,
+       1.0
+      ]
+     ],
+     "held": [
+      [
+       0,
+       ""
+      ],
+      [
+       36.195,
+       "magnifier"
+      ],
+      [
+       36.962,
+       ""
+      ]
+     ],
+     "carry": [
+      {
+       "t0": 36.962,
+       "t1": 37.128,
+       "kind": "brick"
+      }
+     ],
+     "arms": [
+      [
+       0,
+       ""
+      ],
+      [
+       36.962,
+       "up"
+      ],
+      [
+       37.128,
+       ""
+      ]
+     ]
+    },
+    "stomps": [
+     35.162,
+     35.328
+    ],
+    "breakAt": 37.128,
+    "breakKind": "brick",
+    "poofs": [
+     {
+      "at": 34.828,
+      "x": 949.5,
+      "y": 507.8,
+      "s": 0.8
+     }
+    ]
+   },
+   "sfx": false
+  }
+ ],
+ "sfx": [
+  [
+   34.828,
+   "clawd-poof",
+   0.4
+  ],
+  [
+   34.995,
+   "clawd-land",
+   0.35
+  ],
+  [
+   35.162,
+   "impact-heavy-soft",
+   0.35
+  ],
+  [
+   35.328,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   35.328,
+   "clawd-grr",
+   0.35
+  ],
+  [
+   35.328,
+   "marker-circle",
+   0.25
+  ],
+  [
+   36.195,
+   "marker-draw-short",
+   0.25
+  ],
+  [
+   36.195,
+   "pop-chip-in",
+   0.25
+  ],
+  [
+   36.495,
+   "pen-tick-fine",
+   0.2
+  ],
+  [
+   36.962,
+   "pop-chip-in",
+   0.3
+  ],
+  [
+   37.128,
+   "punch-thud",
+   0.45
+  ],
+  [
+   37.128,
+   "impact-heavy-soft",
+   0.4
+  ],
+  [
+   37.328,
+   "drop-chip",
+   0.25
+  ],
+  [
+   37.562,
+   "clawd-cloth",
+   0.3
+  ]
+ ],
+ "posterAt": 36.195
+}

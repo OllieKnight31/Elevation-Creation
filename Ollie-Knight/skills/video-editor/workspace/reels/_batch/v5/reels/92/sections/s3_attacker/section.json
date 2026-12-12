@@ -1,0 +1,6 @@
+{
+ "id": "s3_attacker",
+ "t0": 12.93,
+ "t1": 16.563,
+ "explains": "Claude now thinks like an attacker, and nothing in your code has been tested that way yet"
+}

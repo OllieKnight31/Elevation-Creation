@@ -1,7 +1,12 @@
 # Covers (part of the video-editor skill)
 
-## Default since 2026-11-18: the brand family
-Ollie asked for covers that match each reel's own style, plus a template anyone can use. `thumb.py NN` now draws the **brand family** by default (`thumbs/brand.py`). It has three layouts:
+Every command runs from `ROOT/reels/_batch`.
+
+## The device cover
+Since 2026-11-26 `thumb.py NN` draws the DEVICE cover by default (`THUMB_LAYOUT=brand` or `--brand-card` brings back the brand family described next): the sharpest face frame of the cut beside a laptop or phone showing a real screen from the reel (`thumbs/device.py`, one entry per reel in `thumbs/device_scenes.py`, which ships with a worked example for reel "01"; reference `thumbs/reference/device-66.png`). Five different covers for the five looks of one reel: `python3 out/v5_versions/_work/covers_looks.py NN` (its `PLAN` holds one example, reel "01").
+
+## The brand family (2026-11-18)
+Ollie asked for covers that match each reel's own style, plus a template anyone can use. `thumb.py NN --brand-card` draws the **brand family** (`thumbs/brand.py`). It has three layouts:
 
 | Layout | What it shows |
 |---|---|
@@ -28,11 +33,11 @@ Ollie asked for covers that match each reel's own style, plus a template anyone 
 
 
 
-Folder: `~/Jarvis/clients/AI-Nabled/reels/_batch/`. Builder: `thumb.py`. Drawing kit: `thumbs/kit.py`. One entry per reel: `thumbs/scenes.py`. Official Claude Spark: `thumbs/assets/claude-spark.svg`. Reference grids: `thumbs/reference/`. Output: `out/thumbs/`.
+Folder: `ROOT/reels/_batch/` (ROOT is the folder that holds `reels/`). Builder: `thumb.py`. Drawing kit: `thumbs/kit.py`. One entry per reel: `thumbs/scenes.py` (ships with one worked example, reel "01"). Official Claude Spark: `thumbs/assets/claude-spark.svg`. Reference: `thumbs/reference/device-66.png` (the device cover). The screenshots of other creators' grids that these layouts were read from are not included (their content, not ours). Output: `out/thumbs/`.
 
 ## Where the style comes from
 
-Ollie rejected the first attempt (a flat vector cartoon on a dark panel): it looked AI-made. He pointed at thedigitalkinggg (340k followers, tech tips, mostly Claude) and asked for that style. What that grid does, read from the covers themselves on 2026-11-17 (`thumbs/reference/`):
+Ollie rejected the first attempt (a flat vector cartoon on a dark panel): it looked AI-made. He pointed at thedigitalkinggg (340k followers, tech tips, mostly Claude) and asked for that style. What that grid does, read from the covers themselves on 2026-11-17:
 
 - The cover is the reel's own opening frame: top half a title card, bottom half him talking to camera in his real room. Hard cut at the middle, no border.
 - The card is type first. Two or three stacked lines of heavy condensed capitals, about three to five words in total: a small kicker ("CLAUDE JUST"), one word on a tilted orange label with a dark outline and a hard shadow ("KILLED"), one huge word ("YOUTUBE").
@@ -57,7 +62,7 @@ Research across thumbnail studies backs the same choices (YouTube data, observat
 
 ## Style library (in `thumbs/scenes.py`, field `layout`)
 
-Six styles, each taken from a real AI creator's grid (screens in `thumbs/reference/`, sample of all six in `out/thumbs/style-library.jpg`). Pick by what the reel's hook is, and vary them down the grid.
+Six styles, each taken from a real AI creator's grid. Pick by what the reel's hook is, and vary them down the grid.
 
 | Layout | Look | After | Use when | Fields |
 |---|---|---|---|---|
@@ -72,7 +77,7 @@ Six styles, each taken from a real AI creator's grid (screens in `thumbs/referen
 
 Also seen and worth knowing, not built: the documentary cover (Rowan Cheung: real footage on top, the speaker in a dark studio below, no text at all) and the street interview cover with a caption pill and a score row (nateherkai). Both need footage we do not shoot.
 
-To add a style: screenshot the grid into `thumbs/reference/`, write down its formula in this table, add a `card_<name>` function to `thumb.py` and register it in `CARDS`. It returns the background, the top half and how the speaker sits (`full`, `inset`, `arch`).
+To add a style: screenshot the grid into `thumbs/reference/` (keep such screenshots on your own machine), write down its formula in this table, add a `card_<name>` function to `thumb.py` and register it in `CARDS`. It returns the background, the top half and how the speaker sits (`full`, `inset`, `arch`).
 
 ## Steps
 

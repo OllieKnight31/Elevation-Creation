@@ -1,0 +1,346 @@
+{
+ "schema": 1,
+ "version": 4,
+ "confirmed_at": "2026-12-04T07:39:32.209Z",
+ "colourways": [
+  {
+   "id": "ink",
+   "name": "Ink and orange",
+   "bg": "#0C0C0C",
+   "ink": "#FFFFFF",
+   "accent": "#FF7A1A",
+   "second": "#2A2724"
+  },
+  {
+   "id": "paper",
+   "name": "Paper",
+   "bg": "#FFFFFF",
+   "ink": "#0C0C0C",
+   "accent": "#F05A0A",
+   "second": "#EDEAE4"
+  },
+  {
+   "id": "cobalt",
+   "name": "Cobalt",
+   "bg": "#1F45FF",
+   "ink": "#FFFFFF",
+   "accent": "#0C0C0C",
+   "second": "#B8C6FF"
+  },
+  {
+   "id": "ember-night",
+   "name": "Ember night",
+   "bg": "#0B1A20",
+   "ink": "#F5F7F6",
+   "accent": "#F47C4A",
+   "second": "#12313A"
+  },
+  {
+   "id": "cream",
+   "name": "Cream classic",
+   "bg": "#F6EFE3",
+   "ink": "#1C1917",
+   "accent": "#C45200",
+   "second": "#E6D7BC"
+  },
+  {
+   "id": "signal",
+   "name": "Signal orange",
+   "bg": "#FF5B14",
+   "ink": "#0C0C0C",
+   "accent": "#FFFFFF",
+   "second": "#FF8A4F"
+  },
+  {
+   "id": "graphite",
+   "name": "Graphite and lime",
+   "bg": "#18191B",
+   "ink": "#EDEDED",
+   "accent": "#D7FF3E",
+   "second": "#2C2E31"
+  },
+  {
+   "id": "bone",
+   "name": "Bone and cobalt",
+   "bg": "#E9E4DA",
+   "ink": "#111111",
+   "accent": "#1F45FF",
+   "second": "#D6CFC1"
+  },
+  {
+   "id": "midnight",
+   "name": "Midnight and flare",
+   "bg": "#0A0F1E",
+   "ink": "#F2F4F8",
+   "accent": "#FF5A36",
+   "second": "#1A2238"
+  },
+  {
+   "id": "racing",
+   "name": "Racing green and gold",
+   "bg": "#0D3B2E",
+   "ink": "#F5F1E6",
+   "accent": "#F2B705",
+   "second": "#14523F"
+  },
+  {
+   "id": "oxblood",
+   "name": "Oxblood",
+   "bg": "#3B0A0F",
+   "ink": "#FBEDE4",
+   "accent": "#FF9E6D",
+   "second": "#561018"
+  },
+  {
+   "id": "sand",
+   "name": "Sand and brick",
+   "bg": "#E8DCC8",
+   "ink": "#1B1712",
+   "accent": "#C8321C",
+   "second": "#D9C9AE"
+  },
+  {
+   "id": "magenta",
+   "name": "Black and magenta",
+   "bg": "#111111",
+   "ink": "#FFFFFF",
+   "accent": "#FF2E88",
+   "second": "#262626"
+  },
+  {
+   "id": "sky",
+   "name": "Sky and orange",
+   "bg": "#DCEBFF",
+   "ink": "#0A1A33",
+   "accent": "#F04E12",
+   "second": "#C2DAFF"
+  },
+  {
+   "id": "ice-red",
+   "name": "Ice and red",
+   "bg": "#F4F7FA",
+   "ink": "#0B0D10",
+   "accent": "#E5242B",
+   "second": "#E3E8EE"
+  },
+  {
+   "id": "plum",
+   "name": "Plum and amber",
+   "bg": "#2A1238",
+   "ink": "#FFF4E8",
+   "accent": "#FFB020",
+   "second": "#3C1D4F"
+  },
+  {
+   "id": "taxi",
+   "name": "Taxi yellow",
+   "bg": "#FFD21F",
+   "ink": "#0C0C0C",
+   "accent": "#C8102E",
+   "second": "#F2C200"
+  },
+  {
+   "id": "slate",
+   "name": "Slate and mint",
+   "bg": "#2B3440",
+   "ink": "#FFFFFF",
+   "accent": "#7FE0C4",
+   "second": "#36414F"
+  },
+  {
+   "id": "concrete",
+   "name": "Concrete and safety orange",
+   "bg": "#CFCFCB",
+   "ink": "#111111",
+   "accent": "#FF4F00",
+   "second": "#BDBDB8"
+  },
+  {
+   "id": "deep-teal",
+   "name": "Deep teal and orange",
+   "bg": "#00403F",
+   "ink": "#FFFFFF",
+   "accent": "#FF7A1A",
+   "second": "#0A5553"
+  }
+ ],
+ "type": {
+  "head": {
+   "family": "Archivo",
+   "weight": 900,
+   "case": "upper",
+   "tracking": -0.02,
+   "size": 1,
+   "leading": 0.92
+  },
+  "sub": {
+   "family": "Inter",
+   "weight": 600,
+   "case": "none",
+   "tracking": -0.01,
+   "size": 1
+  }
+ },
+ "layouts": {
+  "device": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  },
+  "photo": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  },
+  "logo": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  },
+  "alert": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  },
+  "number": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  },
+  "before-after": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  },
+  "zoom": {
+   "face": true,
+   "stroke": "none",
+   "highlight": "line",
+   "badge": false
+  }
+ },
+ "cover": {
+  "layout": "device",
+  "colourway": "ink",
+  "rotate": false,
+  "rotation": [
+   "ink",
+   "paper"
+  ],
+  "badge_mode": "stat",
+  "badge_text": "Live demo"
+ },
+ "edit_styles": [
+  {
+   "id": "es-ink",
+   "name": "Ink",
+   "on": true,
+   "colourway": "ink",
+   "caption": {
+    "family": "Inter",
+    "weight": 800,
+    "size": 64,
+    "case": "none",
+    "style": "pill"
+   },
+   "animation": "Calm glide",
+   "transitions": [
+    "Cut",
+    "Zoom push",
+    "Fade through"
+   ],
+   "sound": 2
+  },
+  {
+   "id": "es-paper",
+   "name": "Paper",
+   "on": true,
+   "colourway": "paper",
+   "caption": {
+    "family": "Archivo",
+    "weight": 800,
+    "size": 62,
+    "case": "none",
+    "style": "highlight"
+   },
+   "animation": "Snappy pop",
+   "transitions": [
+    "Cut",
+    "Slide",
+    "Whip pan"
+   ],
+   "sound": 2
+  },
+  {
+   "id": "es-cobalt",
+   "name": "Cobalt",
+   "on": false,
+   "colourway": "cobalt",
+   "caption": {
+    "family": "Bricolage Grotesque",
+    "weight": 800,
+    "size": 66,
+    "case": "upper",
+    "style": "karaoke"
+   },
+   "animation": "Kinetic slam",
+   "transitions": [
+    "Cut",
+    "Whip pan",
+    "Zoom push"
+   ],
+   "sound": 3
+  }
+ ],
+ "text_styles": [
+  {
+   "id": "ts-hook",
+   "name": "Hook title",
+   "family": "Archivo",
+   "weight": 900,
+   "size": 96,
+   "colour": "#FFFFFF",
+   "stroke": 0,
+   "strokeColour": "#000000",
+   "bg": "",
+   "case": "upper",
+   "tracking": -0.02
+  },
+  {
+   "id": "ts-key",
+   "name": "Caption key word",
+   "family": "Instrument Serif",
+   "weight": 400,
+   "size": 84,
+   "colour": "#FF7A1A",
+   "stroke": 0,
+   "strokeColour": "#000000",
+   "bg": "",
+   "case": "none",
+   "tracking": 0
+  },
+  {
+   "id": "ts-tag",
+   "name": "Label tag",
+   "family": "JetBrains Mono",
+   "weight": 700,
+   "size": 32,
+   "colour": "#0C0C0C",
+   "stroke": 0,
+   "strokeColour": "#000000",
+   "bg": "#FF7A1A",
+   "case": "upper",
+   "tracking": 0.12
+  }
+ ],
+ "gallery": {},
+ "animations": {},
+ "seed": 2,
+ "note": "Starting set after the 2026-12-04 rebuild. v3 was a test of the animation approvals; nothing is approved yet."
+}

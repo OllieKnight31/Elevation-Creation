@@ -1,0 +1,1064 @@
+{
+ "slug": "spinkit",
+ "source": "https://github.com/tobiasahlin/SpinKit",
+ "licence": "MIT",
+ "commit": "742a71277c49b69053b5beb9fad80d720840a2ab",
+ "credit": "2020 Tobias Ahlin",
+ "css_component": [
+  {
+   "name": "sk_plane",
+   "markup": "<div class=\"§sk-plane\"></div>",
+   "css": [
+    [
+     ".§sk-plane",
+     "width:var(--sk-size);height:var(--sk-size);background-color:var(--sk-color)"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-plane",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 1.2,
+     "s": ".§sk-plane"
+    }
+   ],
+   "keyframes": {
+    "sk-plane": {
+     "0%": {
+      "rotationX": 0.0,
+      "rotationY": 0.0,
+      "transformPerspective": 120.0
+     },
+     "50%": {
+      "rotationX": -180.1,
+      "rotationY": 0.0,
+      "transformPerspective": 120.0
+     },
+     "100%": {
+      "rotationX": -180.0,
+      "rotationY": -179.9,
+      "transformPerspective": 120.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_chase",
+   "markup": "<div class=\"§sk-chase\"><div class=\"§sk-chase-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-chase-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-chase-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-chase-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-chase-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-chase-dot\"><i class=\"§pb\"></i></div></div>",
+   "css": [
+    [
+     ".§sk-chase",
+     "width:var(--sk-size);height:var(--sk-size);position:relative"
+    ],
+    [
+     ".§sk-chase-dot",
+     "width:100%;height:100%;position:absolute;left:0;top:0"
+    ],
+    [
+     ".§sk-chase-dot > .§pb",
+     "display:block;width:25%;height:25%;background-color:var(--sk-color);border-radius:100%"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-chase",
+     "i": -1,
+     "e": "none",
+     "d": 2.5,
+     "s": ".§sk-chase"
+    },
+    {
+     "n": "sk-chase-dot",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 2.0,
+     "s": ".§sk-chase-dot"
+    },
+    {
+     "n": "sk-chase-dot-before",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 2.0,
+     "s": ".§sk-chase-dot > .§pb"
+    },
+    {
+     "dl": -1.1,
+     "s": ".§sk-chase-dot:nth-child(1)"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-chase-dot:nth-child(2)"
+    },
+    {
+     "dl": -0.9,
+     "s": ".§sk-chase-dot:nth-child(3)"
+    },
+    {
+     "dl": -0.8,
+     "s": ".§sk-chase-dot:nth-child(4)"
+    },
+    {
+     "dl": -0.7,
+     "s": ".§sk-chase-dot:nth-child(5)"
+    },
+    {
+     "dl": -0.6,
+     "s": ".§sk-chase-dot:nth-child(6)"
+    },
+    {
+     "dl": -1.1,
+     "s": ".§sk-chase-dot:nth-child(1) > .§pb"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-chase-dot:nth-child(2) > .§pb"
+    },
+    {
+     "dl": -0.9,
+     "s": ".§sk-chase-dot:nth-child(3) > .§pb"
+    },
+    {
+     "dl": -0.8,
+     "s": ".§sk-chase-dot:nth-child(4) > .§pb"
+    },
+    {
+     "dl": -0.7,
+     "s": ".§sk-chase-dot:nth-child(5) > .§pb"
+    },
+    {
+     "dl": -0.6,
+     "s": ".§sk-chase-dot:nth-child(6) > .§pb"
+    }
+   ],
+   "keyframes": {
+    "sk-chase-dot": {
+     "0%": {
+      "rotation": 0
+     },
+     "80%": {
+      "rotation": 360.0
+     },
+     "100%": {
+      "rotation": 360.0
+     }
+    },
+    "sk-chase": {
+     "0%": {
+      "rotation": 0
+     },
+     "100%": {
+      "rotation": 360.0
+     }
+    },
+    "sk-chase-dot-before": {
+     "0%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "50%": {
+      "scaleX": 0.4,
+      "scaleY": 0.4
+     },
+     "100%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_bounce",
+   "markup": "<div class=\"§sk-bounce\"><div class=\"§sk-bounce-dot\"></div><div class=\"§sk-bounce-dot\"></div></div>",
+   "css": [
+    [
+     ".§sk-bounce",
+     "width:var(--sk-size);height:var(--sk-size);position:relative"
+    ],
+    [
+     ".§sk-bounce-dot",
+     "width:100%;height:100%;border-radius:50%;background-color:var(--sk-color);opacity:0.6;position:absolute;top:0;left:0"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-bounce",
+     "i": -1,
+     "e": "power2.inOut",
+     "d": 2.0,
+     "s": ".§sk-bounce-dot"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-bounce-dot:nth-child(2)"
+    }
+   ],
+   "keyframes": {
+    "sk-bounce": {
+     "0%": {
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     },
+     "45%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "55%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "100%": {
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_wave",
+   "markup": "<div class=\"§sk-wave\"><div class=\"§sk-wave-rect\"></div><div class=\"§sk-wave-rect\"></div><div class=\"§sk-wave-rect\"></div><div class=\"§sk-wave-rect\"></div><div class=\"§sk-wave-rect\"></div></div>",
+   "css": [
+    [
+     ".§sk-wave",
+     "width:var(--sk-size);height:var(--sk-size);display:flex;justify-content:space-between"
+    ],
+    [
+     ".§sk-wave-rect",
+     "background-color:var(--sk-color);height:100%;width:15%"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-wave",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 1.2,
+     "s": ".§sk-wave-rect"
+    },
+    {
+     "dl": -1.2,
+     "s": ".§sk-wave-rect:nth-child(1)"
+    },
+    {
+     "dl": -1.1,
+     "s": ".§sk-wave-rect:nth-child(2)"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-wave-rect:nth-child(3)"
+    },
+    {
+     "dl": -0.9,
+     "s": ".§sk-wave-rect:nth-child(4)"
+    },
+    {
+     "dl": -0.8,
+     "s": ".§sk-wave-rect:nth-child(5)"
+    }
+   ],
+   "keyframes": {
+    "sk-wave": {
+     "0%": {
+      "scaleY": 0.4
+     },
+     "20%": {
+      "scaleY": 1.0
+     },
+     "40%": {
+      "scaleY": 0.4
+     },
+     "100%": {
+      "scaleY": 0.4
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_pulse",
+   "markup": "<div class=\"§sk-pulse\"></div>",
+   "css": [
+    [
+     ".§sk-pulse",
+     "width:var(--sk-size);height:var(--sk-size);background-color:var(--sk-color);border-radius:100%"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-pulse",
+     "i": -1,
+     "e": "power2.inOut",
+     "d": 1.2,
+     "s": ".§sk-pulse"
+    }
+   ],
+   "keyframes": {
+    "sk-pulse": {
+     "0%": {
+      "opacity": 1,
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     },
+     "100%": {
+      "opacity": 0.0,
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_flow",
+   "markup": "<div class=\"§sk-flow\"><div class=\"§sk-flow-dot\"></div><div class=\"§sk-flow-dot\"></div><div class=\"§sk-flow-dot\"></div></div>",
+   "css": [
+    [
+     ".§sk-flow",
+     "width:calc(var(--sk-size) * 1.3);height:calc(var(--sk-size) * 1.3);display:flex;justify-content:space-between"
+    ],
+    [
+     ".§sk-flow-dot",
+     "width:25%;height:25%;background-color:var(--sk-color);border-radius:50%"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-flow",
+     "e": "power2.inOut",
+     "d": 1.4,
+     "s": ".§sk-flow-dot"
+    },
+    {
+     "dl": -0.3,
+     "s": ".§sk-flow-dot:nth-child(1)"
+    },
+    {
+     "dl": -0.15,
+     "s": ".§sk-flow-dot:nth-child(2)"
+    }
+   ],
+   "keyframes": {
+    "sk-flow": {
+     "0%": {
+      "scaleX": 0.3,
+      "scaleY": 0.3
+     },
+     "40%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "80%": {
+      "scaleX": 0.3,
+      "scaleY": 0.3
+     },
+     "100%": {
+      "scaleX": 0.3,
+      "scaleY": 0.3
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_swing",
+   "markup": "<div class=\"§sk-swing\"><div class=\"§sk-swing-dot\"></div><div class=\"§sk-swing-dot\"></div></div>",
+   "css": [
+    [
+     ".§sk-swing",
+     "width:var(--sk-size);height:var(--sk-size);position:relative"
+    ],
+    [
+     ".§sk-swing-dot",
+     "width:45%;height:45%;position:absolute;top:0;left:0;right:0;margin:auto;background-color:var(--sk-color);border-radius:100%"
+    ],
+    [
+     ".§sk-swing-dot:nth-child(2)",
+     "top:auto;bottom:0"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-swing",
+     "i": -1,
+     "e": "none",
+     "d": 1.8,
+     "s": ".§sk-swing"
+    },
+    {
+     "n": "sk-swing-dot",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 2.0,
+     "s": ".§sk-swing-dot"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-swing-dot:nth-child(2)"
+    }
+   ],
+   "keyframes": {
+    "sk-swing": {
+     "0%": {
+      "rotation": 0
+     },
+     "100%": {
+      "rotation": 360.0
+     }
+    },
+    "sk-swing-dot": {
+     "0%": {
+      "scaleX": 0.2,
+      "scaleY": 0.2
+     },
+     "50%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "100%": {
+      "scaleX": 0.2,
+      "scaleY": 0.2
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_circle",
+   "markup": "<div class=\"§sk-circle\"><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-dot\"><i class=\"§pb\"></i></div></div>",
+   "css": [
+    [
+     ".§sk-circle",
+     "width:var(--sk-size);height:var(--sk-size);position:relative"
+    ],
+    [
+     ".§sk-circle-dot",
+     "width:100%;height:100%;position:absolute;left:0;top:0"
+    ],
+    [
+     ".§sk-circle-dot > .§pb",
+     "display:block;width:15%;height:15%;background-color:var(--sk-color);border-radius:100%"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(1)",
+     "transform:rotate(30deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(2)",
+     "transform:rotate(60deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(3)",
+     "transform:rotate(90deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(4)",
+     "transform:rotate(120deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(5)",
+     "transform:rotate(150deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(6)",
+     "transform:rotate(180deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(7)",
+     "transform:rotate(210deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(8)",
+     "transform:rotate(240deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(9)",
+     "transform:rotate(270deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(10)",
+     "transform:rotate(300deg)"
+    ],
+    [
+     ".§sk-circle-dot:nth-child(11)",
+     "transform:rotate(330deg)"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-circle",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 1.2,
+     "s": ".§sk-circle-dot > .§pb"
+    },
+    {
+     "dl": -1.1,
+     "s": ".§sk-circle-dot:nth-child(1) > .§pb"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-circle-dot:nth-child(2) > .§pb"
+    },
+    {
+     "dl": -0.9,
+     "s": ".§sk-circle-dot:nth-child(3) > .§pb"
+    },
+    {
+     "dl": -0.8,
+     "s": ".§sk-circle-dot:nth-child(4) > .§pb"
+    },
+    {
+     "dl": -0.7,
+     "s": ".§sk-circle-dot:nth-child(5) > .§pb"
+    },
+    {
+     "dl": -0.6,
+     "s": ".§sk-circle-dot:nth-child(6) > .§pb"
+    },
+    {
+     "dl": -0.5,
+     "s": ".§sk-circle-dot:nth-child(7) > .§pb"
+    },
+    {
+     "dl": -0.4,
+     "s": ".§sk-circle-dot:nth-child(8) > .§pb"
+    },
+    {
+     "dl": -0.3,
+     "s": ".§sk-circle-dot:nth-child(9) > .§pb"
+    },
+    {
+     "dl": -0.2,
+     "s": ".§sk-circle-dot:nth-child(10) > .§pb"
+    },
+    {
+     "dl": -0.1,
+     "s": ".§sk-circle-dot:nth-child(11) > .§pb"
+    }
+   ],
+   "keyframes": {
+    "sk-circle": {
+     "0%": {
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     },
+     "40%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "80%": {
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     },
+     "100%": {
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_circle_fade",
+   "markup": "<div class=\"§sk-circle-fade\"><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div><div class=\"§sk-circle-fade-dot\"><i class=\"§pb\"></i></div></div>",
+   "css": [
+    [
+     ".§sk-circle-fade",
+     "width:var(--sk-size);height:var(--sk-size);position:relative"
+    ],
+    [
+     ".§sk-circle-fade-dot",
+     "width:100%;height:100%;position:absolute;left:0;top:0"
+    ],
+    [
+     ".§sk-circle-fade-dot > .§pb",
+     "display:block;width:15%;height:15%;background-color:var(--sk-color);border-radius:100%"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(1)",
+     "transform:rotate(30deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(2)",
+     "transform:rotate(60deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(3)",
+     "transform:rotate(90deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(4)",
+     "transform:rotate(120deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(5)",
+     "transform:rotate(150deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(6)",
+     "transform:rotate(180deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(7)",
+     "transform:rotate(210deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(8)",
+     "transform:rotate(240deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(9)",
+     "transform:rotate(270deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(10)",
+     "transform:rotate(300deg)"
+    ],
+    [
+     ".§sk-circle-fade-dot:nth-child(11)",
+     "transform:rotate(330deg)"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-circle-fade",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 1.2,
+     "s": ".§sk-circle-fade-dot > .§pb"
+    },
+    {
+     "dl": -1.1,
+     "s": ".§sk-circle-fade-dot:nth-child(1) > .§pb"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-circle-fade-dot:nth-child(2) > .§pb"
+    },
+    {
+     "dl": -0.9,
+     "s": ".§sk-circle-fade-dot:nth-child(3) > .§pb"
+    },
+    {
+     "dl": -0.8,
+     "s": ".§sk-circle-fade-dot:nth-child(4) > .§pb"
+    },
+    {
+     "dl": -0.7,
+     "s": ".§sk-circle-fade-dot:nth-child(5) > .§pb"
+    },
+    {
+     "dl": -0.6,
+     "s": ".§sk-circle-fade-dot:nth-child(6) > .§pb"
+    },
+    {
+     "dl": -0.5,
+     "s": ".§sk-circle-fade-dot:nth-child(7) > .§pb"
+    },
+    {
+     "dl": -0.4,
+     "s": ".§sk-circle-fade-dot:nth-child(8) > .§pb"
+    },
+    {
+     "dl": -0.3,
+     "s": ".§sk-circle-fade-dot:nth-child(9) > .§pb"
+    },
+    {
+     "dl": -0.2,
+     "s": ".§sk-circle-fade-dot:nth-child(10) > .§pb"
+    },
+    {
+     "dl": -0.1,
+     "s": ".§sk-circle-fade-dot:nth-child(11) > .§pb"
+    }
+   ],
+   "keyframes": {
+    "sk-circle-fade": {
+     "0%": {
+      "opacity": 0.0,
+      "scaleX": 0.6,
+      "scaleY": 0.6
+     },
+     "39%": {
+      "opacity": 0.0,
+      "scaleX": 0.6,
+      "scaleY": 0.6
+     },
+     "40%": {
+      "opacity": 1.0,
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "100%": {
+      "opacity": 0.0,
+      "scaleX": 0.6,
+      "scaleY": 0.6
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_grid",
+   "markup": "<div class=\"§sk-grid\"><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div><div class=\"§sk-grid-cube\"></div></div>",
+   "css": [
+    [
+     ".§sk-grid",
+     "width:var(--sk-size);height:var(--sk-size)"
+    ],
+    [
+     ".§sk-grid-cube",
+     "width:33.33%;height:33.33%;background-color:var(--sk-color);float:left"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-grid",
+     "i": -1,
+     "e": "power1.inOut",
+     "d": 1.3,
+     "s": ".§sk-grid-cube"
+    },
+    {
+     "dl": 0.2,
+     "s": ".§sk-grid-cube:nth-child(1)"
+    },
+    {
+     "dl": 0.3,
+     "s": ".§sk-grid-cube:nth-child(2)"
+    },
+    {
+     "dl": 0.4,
+     "s": ".§sk-grid-cube:nth-child(3)"
+    },
+    {
+     "dl": 0.1,
+     "s": ".§sk-grid-cube:nth-child(4)"
+    },
+    {
+     "dl": 0.2,
+     "s": ".§sk-grid-cube:nth-child(5)"
+    },
+    {
+     "dl": 0.3,
+     "s": ".§sk-grid-cube:nth-child(6)"
+    },
+    {
+     "dl": 0.0,
+     "s": ".§sk-grid-cube:nth-child(7)"
+    },
+    {
+     "dl": 0.1,
+     "s": ".§sk-grid-cube:nth-child(8)"
+    },
+    {
+     "dl": 0.2,
+     "s": ".§sk-grid-cube:nth-child(9)"
+    }
+   ],
+   "keyframes": {
+    "sk-grid": {
+     "0%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "35%": {
+      "scaleX": 0.0,
+      "scaleY": 0.0
+     },
+     "70%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     },
+     "100%": {
+      "scaleX": 1.0,
+      "scaleY": 1.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_fold",
+   "markup": "<div class=\"§sk-fold\"><div class=\"§sk-fold-cube\"><i class=\"§pb\"></i></div><div class=\"§sk-fold-cube\"><i class=\"§pb\"></i></div><div class=\"§sk-fold-cube\"><i class=\"§pb\"></i></div><div class=\"§sk-fold-cube\"><i class=\"§pb\"></i></div></div>",
+   "css": [
+    [
+     ".§sk-fold",
+     "width:var(--sk-size);height:var(--sk-size);position:relative;transform:rotateZ(45deg)"
+    ],
+    [
+     ".§sk-fold-cube",
+     "float:left;width:50%;height:50%;position:relative;transform:scale(1.1)"
+    ],
+    [
+     ".§sk-fold-cube > .§pb",
+     "position:absolute;top:0;left:0;width:100%;height:100%;background-color:var(--sk-color);transform-origin:100% 100%"
+    ],
+    [
+     ".§sk-fold-cube:nth-child(2)",
+     "transform:scale(1.1) rotateZ(90deg)"
+    ],
+    [
+     ".§sk-fold-cube:nth-child(4)",
+     "transform:scale(1.1) rotateZ(180deg)"
+    ],
+    [
+     ".§sk-fold-cube:nth-child(3)",
+     "transform:scale(1.1) rotateZ(270deg)"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-fold",
+     "i": -1,
+     "e": "none",
+     "d": 2.4,
+     "s": ".§sk-fold-cube > .§pb"
+    },
+    {
+     "dl": 0.3,
+     "s": ".§sk-fold-cube:nth-child(2) > .§pb"
+    },
+    {
+     "dl": 0.6,
+     "s": ".§sk-fold-cube:nth-child(4) > .§pb"
+    },
+    {
+     "dl": 0.9,
+     "s": ".§sk-fold-cube:nth-child(3) > .§pb"
+    }
+   ],
+   "keyframes": {
+    "sk-fold": {
+     "0%": {
+      "opacity": 0.0,
+      "rotationX": -180.0,
+      "rotationY": 0,
+      "transformPerspective": 140.0
+     },
+     "10%": {
+      "opacity": 0.0,
+      "rotationX": -180.0,
+      "rotationY": 0,
+      "transformPerspective": 140.0
+     },
+     "25%": {
+      "opacity": 1.0,
+      "rotationX": 0.0,
+      "rotationY": 0,
+      "transformPerspective": 140.0
+     },
+     "75%": {
+      "opacity": 1.0,
+      "rotationX": 0.0,
+      "rotationY": 0,
+      "transformPerspective": 140.0
+     },
+     "90%": {
+      "opacity": 0.0,
+      "rotationX": 0,
+      "rotationY": 180.0,
+      "transformPerspective": 140.0
+     },
+     "100%": {
+      "opacity": 0.0,
+      "rotationX": 0,
+      "rotationY": 180.0,
+      "transformPerspective": 140.0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  },
+  {
+   "name": "sk_wander",
+   "markup": "<div class=\"§sk-wander\"><div class=\"§sk-wander-cube\"></div><div class=\"§sk-wander-cube\"></div><div class=\"§sk-wander-cube\"></div><div class=\"§sk-wander-cube\"></div></div>",
+   "css": [
+    [
+     ".§sk-wander",
+     "width:var(--sk-size);height:var(--sk-size);position:relative"
+    ],
+    [
+     ".§sk-wander-cube",
+     "background-color:var(--sk-color);width:20%;height:20%;position:absolute;top:0;left:0;--sk-wander-distance:calc(var(--sk-size) * 0.75)"
+    ]
+   ],
+   "rules": [
+    {
+     "n": "sk-wander",
+     "e": "power1.inOut",
+     "i": -1,
+     "d": 2.0,
+     "dl": -2.0,
+     "s": ".§sk-wander-cube"
+    },
+    {
+     "dl": -0.5,
+     "s": ".§sk-wander-cube:nth-child(2)"
+    },
+    {
+     "dl": -1.0,
+     "s": ".§sk-wander-cube:nth-child(3)"
+    }
+   ],
+   "keyframes": {
+    "sk-wander": {
+     "0%": {
+      "rotation": 0.0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "x": 0,
+      "y": 0
+     },
+     "25%": {
+      "rotation": -90.0,
+      "scaleX": 0.6,
+      "scaleY": 0.6,
+      "x": 0.0,
+      "y": 0
+     },
+     "50%": {
+      "rotation": -179.0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "x": 0.0,
+      "y": 0.0
+     },
+     "50.1%": {
+      "rotation": -180.0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "x": 0.0,
+      "y": 0.0
+     },
+     "75%": {
+      "rotation": -270.0,
+      "scaleX": 0.6,
+      "scaleY": 0.6,
+      "x": 0.0,
+      "y": 0.0
+     },
+     "100%": {
+      "rotation": -360.0,
+      "scaleX": 1,
+      "scaleY": 1,
+      "x": 0,
+      "y": 0
+     }
+    }
+   },
+   "vars": {
+    "--sk-size": {
+     "kind": "size",
+     "share": 1.0
+    },
+    "--sk-color": {
+     "kind": "colour"
+    }
+   },
+   "from": "spinkit.css"
+  }
+ ]
+}

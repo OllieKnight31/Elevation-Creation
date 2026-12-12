@@ -1,0 +1,18 @@
+/* shared look for showcase scenes: real macOS surfaces, system fonts (offline, always installed on a Mac) */
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#1e1f22;-webkit-font-smoothing:antialiased}
+body{font-family:-apple-system,"SF Pro Text","Helvetica Neue",Arial,sans-serif;color:#1d1d1f}
+#cam{position:absolute;left:0;top:0;width:1080px;will-change:transform}
+#stage{position:relative;width:1080px;min-height:1920px}
+.mono{font-family:"SF Mono",Menlo,Monaco,monospace}
+.sc-mark{position:absolute;border-radius:14px;border:4px solid var(--brand,#F0652E);box-shadow:0 0 0 6px color-mix(in srgb,var(--brand,#F0652E) 22%,transparent),0 0 34px color-mix(in srgb,var(--brand,#F0652E) 45%,transparent);pointer-events:none;z-index:50}
+.sc-tag{position:absolute;z-index:51;background:var(--brand,#F0652E);color:#fff;font:700 24px/1 -apple-system,"SF Pro Text",sans-serif;letter-spacing:.02em;padding:9px 14px;border-radius:9px;box-shadow:0 8px 22px rgba(0,0,0,.28);white-space:nowrap}
+#sc-cursor{position:absolute;left:0;top:0;z-index:60;pointer-events:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.35))}
+#sc-cursor svg{display:block}
+#sc-cursor .ring{position:absolute;left:-26px;top:-26px;width:52px;height:52px;border-radius:50%;border:4px solid var(--brand,#F0652E);opacity:0}
+/* a macOS window */
+.win{position:absolute;border-radius:22px;overflow:hidden;background:#fff;box-shadow:0 40px 90px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.25)}
+.win .bar{height:64px;display:flex;align-items:center;gap:14px;padding:0 24px;background:linear-gradient(#ececec,#dcdcdc);border-bottom:1px solid #c6c6c6;font:600 25px/1 -apple-system,sans-serif;color:#3a3a3c}
+.win .dots{display:flex;gap:11px;margin-right:12px}.win .dots i{width:18px;height:18px;border-radius:50%;display:block}
+.win .dots i:nth-child(1){background:#ff5f57}.win .dots i:nth-child(2){background:#febc2e}.win .dots i:nth-child(3){background:#28c840}
+.win.dark{background:#1b1b1d}.win.dark .bar{background:linear-gradient(#3a3a3d,#2c2c2f);border-bottom:1px solid #111;color:#c7c7cc}

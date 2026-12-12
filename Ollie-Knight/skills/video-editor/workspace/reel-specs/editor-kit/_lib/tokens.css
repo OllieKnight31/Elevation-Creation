@@ -1,0 +1,44 @@
+/* Ainable editor kit tokens (round 6).
+   Source: rev/part1.md section 1 (six colour tokens, three fonts, safe zones, split seam).
+   Every anim/*.html fragment inlines the :root block below (props.html must be self-contained).
+   These six hex values are the ONLY colours allowed in any fragment; rgba() of a token is allowed. */
+:root {
+  /* colour tokens */
+  --ink: #0E0E10;       /* rgb(14,14,16)    plates on light, transition ink */
+  --paper: #F6F6F4;     /* rgb(246,246,244) light plates */
+  --night: #0A0A0B;     /* rgb(10,10,11)    dark plates, T3 plate, seam plate */
+  --bone: #F5F5F7;      /* rgb(245,245,247) type on dark, strokes, brand accent */
+  --graphite: #45454A;  /* rgb(69,69,74)    rules, secondary fills */
+  --mist: #A8A8B0;      /* rgb(168,168,176) secondary type, edges */
+
+  /* fonts (load with the Google Fonts link in FORMAT.md section 4) */
+  --font-display: "Fraunces", Georgia, serif;          /* 600, italic 600 for the emphasised word */
+  --font-body: "Inter", Helvetica, Arial, sans-serif;   /* 500 / 700 */
+  --font-mono: "JetBrains Mono", Menlo, monospace;      /* 500 / 700, labels and terminal text, never a figure */
+
+  /* canvas */
+  --w: 1080px;
+  --h: 1920px;
+
+  /* safe zone for text and key shapes (fact: render/src/hyperframes/index.ts:39) */
+  --safe-x0: 108px;
+  --safe-x1: 888px;
+  --safe-y0: 288px;
+  --safe-y1: 1248px;
+  --safe-w: 780px;   /* 888 - 108 */
+  --safe-h: 960px;   /* 1248 - 288 */
+
+  /* split layout (fact: render/src/composition/ext/multicam.tsx slotsFor, gap 4 px):
+     screen panel y 0 to 958, camera panel y 962 to 1920 */
+  --split-top-y0: 0px;
+  --split-top-y1: 958px;
+  --split-bottom-y0: 962px;
+  --split-bottom-y1: 1920px;
+
+  /* seam word (Part 1 section 1): plate y 880 to 1040, night at 70 percent, radius 24 */
+  --seam-y0: 880px;
+  --seam-h: 160px;
+  --seam-plate: rgba(10,10,11,0.70);
+  --seam-radius: 24px;
+  --seam-pad-x: 48px;
+}

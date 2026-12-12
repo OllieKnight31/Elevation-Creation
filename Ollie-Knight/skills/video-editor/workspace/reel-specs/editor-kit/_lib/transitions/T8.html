@@ -1,0 +1,45 @@
+<!--
+id: {{ID}}
+reel: {{REEL}}
+transition: T8 Word Bridge (rev/part1.md section 2)
+purpose: {{PURPOSE}}
+duration: 2.60 s (78 frames at 30 fps); overlay runs c - 1.30 to c + 1.30
+in/out (output s): {{IN}} to {{OUT}}; frames {{IN_F}} to {{OUT_F}}; cut c = {{C}} (frame {{C_F}})
+cover frame: none (T8 needs an A-roll boundary; footage shows only through the letters c - 0.5 to c + 0.5)
+sfx pair (exactly 2, linkedTo this id): riser.wav -18 dB @ c-1.6 (starts 0.3 s before this overlay) ; hit.wav -14 dB @ c+0.0
+params: word = outgoing bold word (never a figure); x,y = its centre in px; size = its font size in px
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block">
+<style>
+  :root{--ink:#0E0E10;--paper:#F6F6F4;--night:#0A0A0B;--bone:#F5F5F7;--graphite:#45454A;--mist:#A8A8B0}
+  #t8{position:absolute;left:0;top:0;width:1080px;height:1920px}
+  #t8txt{font-family:"Fraunces",serif;font-style:italic;font-weight:600}
+</style>
+<svg id="t8" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="t8m" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1920">
+      <rect x="0" y="0" width="1080" height="1920" fill="#FFFFFF"/>
+      <g id="t8g"><text id="t8txt" x="0" y="0" text-anchor="middle" dominant-baseline="central" fill="#000000"></text></g>
+    </mask>
+  </defs>
+  <rect id="t8ink" x="0" y="0" width="1080" height="1920" fill="#0E0E10" mask="url(#t8m)" opacity="0"/>
+</svg>
+<script>
+(function(){
+  var P = /*P*/{"word":"inbox","x":540,"y":960,"size":132}/*P*/;
+  var D = 2.6, H = D / 2;
+  function at(r){ return +(H + r).toFixed(3); }
+  var t = document.getElementById("t8txt");
+  t.textContent = P.word; t.setAttribute("font-size", P.size);
+  var st = {s:1};
+  function apply(){ document.getElementById("t8g").setAttribute("transform", "translate(" + P.x + " " + P.y + ") scale(" + st.s.toFixed(4) + ")"); }
+  apply();
+  // c-1.3 to c-0.5: word scales 1 to 4.5 from its position, ink opacity 0 to 1, expo.in
+  tl.fromTo(st, {s:1}, {s:4.5, duration:0.8, ease:"expo.in", onUpdate:apply}, at(-1.3));
+  tl.fromTo("#t8ink", {opacity:0}, {opacity:1, duration:0.8, ease:"expo.in"}, at(-1.3));
+  // c-0.5 to c+0.5: hold (the EDL dissolve happens inside the letters)
+  // c+0.5 to c+1.3: word scales 4.5 to 18 past camera, expo.in, ink fades out
+  tl.to(st, {s:18, duration:0.8, ease:"expo.in", onUpdate:apply}, at(0.5));
+  tl.to("#t8ink", {opacity:0, duration:0.8, ease:"expo.in"}, at(0.5));
+})();
+</script>

@@ -1,0 +1,54 @@
+{
+ "reel": "92", "t0": 0, "t1": 7.29, "id": "proof", "name": "Sample v5 opening through the generic template",
+ "description": "Same beats as work/92/sample_v5/src/Sample.tsx 0 to 7.29 s, written as spec JSON.",
+ "posterAt": 2.0,
+ "face": [
+  {"t0": 0, "t1": 2.06, "mode": "split", "z": 1.0},
+  {"t0": 2.06, "t1": 3.98, "mode": "out"},
+  {"t0": 3.98, "t1": 5.76, "mode": "split", "z": 1.13},
+  {"t0": 5.76, "t1": 7.29, "mode": "full", "z": 1.0, "punchAt": 6.6}
+ ],
+ "captions": {"mode": "list",
+  "list": [[0.0, "CLAUDE SHOULD"], [0.44, "*HACK"], [0.68, "YOUR APP"], [0.98, "BEFORE YOU"], [1.46, "EVEN"], [1.66, "*PUBLISH IT"],
+   [2.18, "AND THESE"], [2.38, "ARE THE"], [2.6, "*THREE"], [2.8, "SKILLS"], [3.04, "TO HELP"], [3.38, "YOU DO SO"],
+   [4.2, "CLAUDE"], [4.28, "WRITES"], [4.52, "YOUR APP"], [4.82, "THE WAY"], [5.14, "A *BUILDER"], [5.48, "WOULD"],
+   [5.86, "IT *NEVER"], [6.06, "CHECKS IT"], [6.42, "FOR AN"], [6.6, "*ATTACKER'S"], [7.04, "EYES"]],
+  "gaps": [[3.9, 4.2], [7.16, 7.5]]},
+ "autoSfx": false,
+ "sfx": [[0.44, "pop-large-in", 0.55], [0.46, "marker-draw-short", 0.5], [0.68, "pop-high", 0.45],
+  [1.64, "whoosh-fast-medium", 0.5], [1.78, "marker-draw-short", 0.55], [1.95, "punch-thud", 0.75],
+  [2.06, "whoosh-fast-airy", 0.5], [2.38, "whoosh-fast-medium", 0.45], [2.6, "data-number-land", 0.6],
+  [2.8, "click-1", 0.6], [3.22, "click-1", 0.6], [3.54, "click-1", 0.6],
+  [3.98, "whoosh-fast-airy", 0.45], [4.2, "pop-high", 0.45],
+  [4.3, "keyboard-letter-soft", 0.5], [4.42, "keyboard-letter-soft", 0.5], [4.55, "keyboard-letter-soft", 0.5], [4.68, "keyboard-letter-soft", 0.5], [4.8, "keyboard-letter-soft", 0.5],
+  [5.24, "whoosh-fast-medium", 0.5], [5.3, "punch-thud", 0.6], [5.76, "whoosh-fast-airy", 0.35], [6.6, "pop-large-in", 0.45], [7.27, "whoosh-fast-medium", 0.5]],
+ "items": [
+  {"type": "group", "at": 0, "until": 2.38, "drift": 0.025, "driftFrom": 0, "origin": [540, 520], "grow": {"at": 2.06, "scale": 1.12, "dy": 260}, "items": [
+    {"type": "group", "out": {"at": 1.62, "dur": 0.1, "dy": -160}, "items": [
+      {"type": "img", "src": "shared/logos/claude.icon.svg", "x": 460, "y": 268, "w": 160, "h": 160, "wobble": true},
+      {"type": "word", "text": "HACK", "y": 430, "size": 250, "punchAt": 0.44},
+      {"type": "underline", "at": 0.44, "dur": 0.26, "x0": 250, "y0": 700, "x1": 830, "y1": 690, "bend": 14, "color": "ember", "w": 14},
+      {"type": "block", "text": "YOUR APP", "at": 0.68, "x": 540, "y": 780, "size": 64}
+    ]},
+    {"type": "group", "at": 1.66, "items": [
+      {"type": "word", "text": "PUBLISH", "at": 1.66, "y": 400, "size": 150, "enter": "slam", "dimAt": 1.95},
+      {"type": "strike", "at": 1.78, "x0": 150, "y0": 500, "x1": 930, "y1": 455, "bend": -10},
+      {"type": "stamp", "text": "NOT YET", "at": 1.95, "x": 560, "y": 680, "size": 110, "rot": -8}
+    ]}
+  ]},
+  {"type": "group", "at": 2.38, "until": 3.98, "items": [
+    {"type": "bignum", "at": 2.6, "num": "3", "label": "SKILLS", "fills": [2.8, 3.22, 3.54]},
+    {"type": "unblurlist", "enterAt": 2.38, "x": 150, "y": 640, "w": 700, "h": 128, "gap": 170,
+     "plane": {"rx": 14, "rz": -3, "push": 0.03, "ox": 540, "oy": 860},
+     "rows": [{"src": "reels/92/assets/red_name.png", "at": 2.8, "imgHeight": 120}, {"src": "reels/92/assets/sa_name.png", "at": 3.22, "imgHeight": 120}, {"src": "reels/92/assets/rap_name.png", "at": 3.54, "imgHeight": 120}]}
+  ]},
+  {"type": "group", "at": 3.98, "until": 5.76, "drift": 0.02, "origin": [540, 500], "items": [
+    {"type": "typeon", "text": "WRITES YOUR APP", "at": 4.28, "end": 4.82, "logo": "shared/logos/claude.icon.svg", "logoAt": 4.2, "x": 90, "y": 280, "size": 64, "logoSize": 96},
+    {"type": "group", "at": 5.26, "enter": {"from": "right", "dist": 1000, "at": 5.26}, "plane": {"rx": 6, "ry": -12, "rz": -1.5, "push": 0.03, "ox": 540, "oy": 610}, "items": [
+      {"type": "card", "x": 110, "y": 420, "w": 800, "h": 340, "radius": 18, "at": 5.26, "src": "reels/92/assets/builders.jpg", "img": {"left": 0, "top": -40, "width": 800, "panY": 30, "zoom": 0.04}},
+      {"type": "stamp", "text": "BUILDER", "at": 5.3, "x": 300, "y": 450, "size": 84, "rot": -6}
+    ]},
+    {"type": "label", "text": "Photo: NIOSH, public domain, via Wikimedia Commons", "at": 5.26, "fadeAt": 5.26, "x": 120, "y": 788}
+  ]}
+ ]
+}

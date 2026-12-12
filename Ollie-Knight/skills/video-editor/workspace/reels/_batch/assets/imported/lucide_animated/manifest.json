@@ -1,0 +1,3222 @@
+{
+ "slug": "lucide_animated",
+ "source": "https://github.com/pqoqubbw/icons",
+ "licence": "MIT",
+ "commit": "0f9920917a5d45d1d263299d56f9015c69c21b70",
+ "credit": "2024-2026 pqoqubbw",
+ "svg": [
+  {
+   "name": "icon",
+   "file": "svg/icon.svg",
+   "from": "app/icon.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "card",
+   "file": "svg/card.svg",
+   "from": "components/card.tsx",
+   "stroked": false,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "header",
+   "file": "svg/header.svg",
+   "from": "components/header.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "amount_selector",
+   "file": "svg/amount_selector.svg",
+   "from": "components/sponsorship/amount-selector.tsx",
+   "stroked": false,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "stamp",
+   "file": "svg/stamp.svg",
+   "from": "components/sponsorship/stamp.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "tooltip",
+   "file": "svg/tooltip.svg",
+   "from": "components/ui/tooltip.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "a_arrow_down",
+   "file": "svg/a_arrow_down.svg",
+   "from": "icons/a-arrow-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, y over 0.3 s, plays once"
+  },
+  {
+   "name": "a_arrow_up",
+   "file": "svg/a_arrow_up.svg",
+   "from": "icons/a-arrow-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, y over 0.3 s, plays once"
+  },
+  {
+   "name": "accessibility",
+   "file": "svg/accessibility.svg",
+   "from": "icons/accessibility.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, rotate, x, y over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "activity",
+   "file": "svg/activity.svg",
+   "from": "icons/activity.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, ease linear, plays once"
+  },
+  {
+   "name": "air_vent",
+   "file": "svg/air_vent.svg",
+   "from": "icons/air-vent.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "airplane",
+   "file": "svg/airplane.svg",
+   "from": "icons/airplane.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, scale, translateX, translateY, x, y over 0.5 s, plays once"
+  },
+  {
+   "name": "alarm_clock_check",
+   "file": "svg/alarm_clock_check.svg",
+   "from": "icons/alarm-clock-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x, y over 0.2 s, ease linear, plays once"
+  },
+  {
+   "name": "alarm_clock_minus",
+   "file": "svg/alarm_clock_minus.svg",
+   "from": "icons/alarm-clock-minus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x, y over 0.2 s, ease linear, plays once"
+  },
+  {
+   "name": "alarm_clock_plus",
+   "file": "svg/alarm_clock_plus.svg",
+   "from": "icons/alarm-clock-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x, y over 0.2 s, ease linear, plays once"
+  },
+  {
+   "name": "alarm_clock",
+   "file": "svg/alarm_clock.svg",
+   "from": "icons/alarm-clock.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x, y over 0.2 s, ease linear, plays once"
+  },
+  {
+   "name": "alarm_smoke",
+   "file": "svg/alarm_smoke.svg",
+   "from": "icons/alarm-smoke.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, y over 0.5 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "align_center",
+   "file": "svg/align_center.svg",
+   "from": "icons/align-center.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX over 1 s, ease linear, plays once"
+  },
+  {
+   "name": "align_horizontal",
+   "file": "svg/align_horizontal.svg",
+   "from": "icons/align-horizontal.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scaleX, scaleY, translateX, plays once"
+  },
+  {
+   "name": "align_left",
+   "file": "svg/align_left.svg",
+   "from": "icons/align-left.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "align_right",
+   "file": "svg/align_right.svg",
+   "from": "icons/align-right.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "align_vertical",
+   "file": "svg/align_vertical.svg",
+   "from": "icons/align-vertical.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scaleX, scaleY, translateY, plays once"
+  },
+  {
+   "name": "ambulance",
+   "file": "svg/ambulance.svg",
+   "from": "icons/ambulance.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scaleX, x, y over 0.4 s, ease easeInOut, easeOut, linear, plays once"
+  },
+  {
+   "name": "angry",
+   "file": "svg/angry.svg",
+   "from": "icons/angry.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, translateY, ease easeInOut, plays once"
+  },
+  {
+   "name": "annoyed",
+   "file": "svg/annoyed.svg",
+   "from": "icons/annoyed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, scaleX, x, y over 0.2 s, ease easeOut, plays once"
+  },
+  {
+   "name": "archive",
+   "file": "svg/archive.svg",
+   "from": "icons/archive.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateY over 0.2 s, plays once"
+  },
+  {
+   "name": "arrow_big_down_dash",
+   "file": "svg/arrow_big_down_dash.svg",
+   "from": "icons/arrow-big-down-dash.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_down",
+   "file": "svg/arrow_big_down.svg",
+   "from": "icons/arrow-big-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateY over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_left_dash",
+   "file": "svg/arrow_big_left_dash.svg",
+   "from": "icons/arrow-big-left-dash.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_left",
+   "file": "svg/arrow_big_left.svg",
+   "from": "icons/arrow-big-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateX over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_right_dash",
+   "file": "svg/arrow_big_right_dash.svg",
+   "from": "icons/arrow-big-right-dash.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_right",
+   "file": "svg/arrow_big_right.svg",
+   "from": "icons/arrow-big-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateX over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_up_dash",
+   "file": "svg/arrow_big_up_dash.svg",
+   "from": "icons/arrow-big-up-dash.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_big_up",
+   "file": "svg/arrow_big_up.svg",
+   "from": "icons/arrow-big-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateY over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_down_0_1",
+   "file": "svg/arrow_down_0_1.svg",
+   "from": "icons/arrow-down-0-1.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY, plays once"
+  },
+  {
+   "name": "arrow_down_1_0",
+   "file": "svg/arrow_down_1_0.svg",
+   "from": "icons/arrow-down-1-0.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY, plays once"
+  },
+  {
+   "name": "arrow_down_a_z",
+   "file": "svg/arrow_down_a_z.svg",
+   "from": "icons/arrow-down-a-z.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY, plays once"
+  },
+  {
+   "name": "arrow_down_left",
+   "file": "svg/arrow_down_left.svg",
+   "from": "icons/arrow-down-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "arrow_down_right",
+   "file": "svg/arrow_down_right.svg",
+   "from": "icons/arrow-down-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "arrow_down_z_a",
+   "file": "svg/arrow_down_z_a.svg",
+   "from": "icons/arrow-down-z-a.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY, plays once"
+  },
+  {
+   "name": "arrow_down",
+   "file": "svg/arrow_down.svg",
+   "from": "icons/arrow-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateY over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_left",
+   "file": "svg/arrow_left.svg",
+   "from": "icons/arrow-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateX over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_right",
+   "file": "svg/arrow_right.svg",
+   "from": "icons/arrow-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateX over 0.4 s, plays once"
+  },
+  {
+   "name": "arrow_up_left",
+   "file": "svg/arrow_up_left.svg",
+   "from": "icons/arrow-up-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "arrow_up_right",
+   "file": "svg/arrow_up_right.svg",
+   "from": "icons/arrow-up-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "arrow_up",
+   "file": "svg/arrow_up.svg",
+   "from": "icons/arrow-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, translateY over 0.4 s, plays once"
+  },
+  {
+   "name": "at_sign",
+   "file": "svg/at_sign.svg",
+   "from": "icons/at-sign.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "atom",
+   "file": "svg/atom.svg",
+   "from": "icons/atom.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "attach_file",
+   "file": "svg/attach_file.svg",
+   "from": "icons/attach-file.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "audio_lines",
+   "file": "svg/audio_lines.svg",
+   "from": "icons/audio-lines.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d over 1.5 s, plays once"
+  },
+  {
+   "name": "axe",
+   "file": "svg/axe.svg",
+   "from": "icons/axe.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.3 s, ease easeOut, plays once"
+  },
+  {
+   "name": "badge_alert",
+   "file": "svg/badge_alert.svg",
+   "from": "icons/badge-alert.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "badge_percent",
+   "file": "svg/badge_percent.svg",
+   "from": "icons/badge-percent.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, plays once"
+  },
+  {
+   "name": "ban",
+   "file": "svg/ban.svg",
+   "from": "icons/ban.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "banana",
+   "file": "svg/banana.svg",
+   "from": "icons/banana.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "battery_charging",
+   "file": "svg/battery_charging.svg",
+   "from": "icons/battery-charging.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "battery_full",
+   "file": "svg/battery_full.svg",
+   "from": "icons/battery-full.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "battery_low",
+   "file": "svg/battery_low.svg",
+   "from": "icons/battery-low.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "battery_medium",
+   "file": "svg/battery_medium.svg",
+   "from": "icons/battery-medium.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "battery_plus",
+   "file": "svg/battery_plus.svg",
+   "from": "icons/battery-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "battery_warning",
+   "file": "svg/battery_warning.svg",
+   "from": "icons/battery-warning.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "battery",
+   "file": "svg/battery.svg",
+   "from": "icons/battery.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, ease easeOut, plays once"
+  },
+  {
+   "name": "bell_electric",
+   "file": "svg/bell_electric.svg",
+   "from": "icons/bell-electric.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, translateX, translateY over 0.9 s, plays once"
+  },
+  {
+   "name": "bell",
+   "file": "svg/bell.svg",
+   "from": "icons/bell.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "biceps_flexed",
+   "file": "svg/biceps_flexed.svg",
+   "from": "icons/biceps-flexed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "binary",
+   "file": "svg/binary.svg",
+   "from": "icons/binary.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotateX, plays once"
+  },
+  {
+   "name": "blocks",
+   "file": "svg/blocks.svg",
+   "from": "icons/blocks.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "bold",
+   "file": "svg/bold.svg",
+   "from": "icons/bold.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "bone",
+   "file": "svg/bone.svg",
+   "from": "icons/bone.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, ease circIn, plays once"
+  },
+  {
+   "name": "book_text",
+   "file": "svg/book_text.svg",
+   "from": "icons/book-text.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, y over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "bookmark_check",
+   "file": "svg/bookmark_check.svg",
+   "from": "icons/bookmark-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, scaleY, strokeDashoffset over 0.6 s, ease easeOut, plays once"
+  },
+  {
+   "name": "bookmark_minus",
+   "file": "svg/bookmark_minus.svg",
+   "from": "icons/bookmark-minus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, scaleY, strokeDashoffset over 0.6 s, ease easeOut, plays once"
+  },
+  {
+   "name": "bookmark_plus",
+   "file": "svg/bookmark_plus.svg",
+   "from": "icons/bookmark-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, scaleY, strokeDashoffset over 0.6 s, ease easeOut, plays once"
+  },
+  {
+   "name": "bookmark_x",
+   "file": "svg/bookmark_x.svg",
+   "from": "icons/bookmark-x.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, scaleY, strokeDashoffset over 0.6 s, ease easeOut, plays once"
+  },
+  {
+   "name": "bookmark",
+   "file": "svg/bookmark.svg",
+   "from": "icons/bookmark.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scaleX, scaleY over 0.6 s, ease easeOut, plays once"
+  },
+  {
+   "name": "bot_message_square",
+   "file": "svg/bot_message_square.svg",
+   "from": "icons/bot-message-square.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale, scaleY, y over 1 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "bot",
+   "file": "svg/bot.svg",
+   "from": "icons/bot.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "box",
+   "file": "svg/box.svg",
+   "from": "icons/box.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "boxes",
+   "file": "svg/boxes.svg",
+   "from": "icons/boxes.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "brain",
+   "file": "svg/brain.svg",
+   "from": "icons/brain.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, pathOffset, scale over 1.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "briefcase_business",
+   "file": "svg/briefcase_business.svg",
+   "from": "icons/briefcase-business.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.3 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "calendar_check_2",
+   "file": "svg/calendar_check_2.svg",
+   "from": "icons/calendar-check-2.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "calendar_check",
+   "file": "svg/calendar_check.svg",
+   "from": "icons/calendar-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "calendar_cog",
+   "file": "svg/calendar_cog.svg",
+   "from": "icons/calendar-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "calendar_days",
+   "file": "svg/calendar_days.svg",
+   "from": "icons/calendar-days.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.2 s, plays once"
+  },
+  {
+   "name": "car",
+   "file": "svg/car.svg",
+   "from": "icons/car.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, scaleY, x, y over 0.2 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "cart",
+   "file": "svg/cart.svg",
+   "from": "icons/cart.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, y over 0.3 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "cast",
+   "file": "svg/cast.svg",
+   "from": "icons/cast.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.5 s, plays once"
+  },
+  {
+   "name": "cctv",
+   "file": "svg/cctv.svg",
+   "from": "icons/cctv.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, x, y over 1.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "chart_bar_decreasing",
+   "file": "svg/chart_bar_decreasing.svg",
+   "from": "icons/chart-bar-decreasing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_bar_increasing",
+   "file": "svg/chart_bar_increasing.svg",
+   "from": "icons/chart-bar-increasing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_column_decreasing",
+   "file": "svg/chart_column_decreasing.svg",
+   "from": "icons/chart-column-decreasing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_column_increasing",
+   "file": "svg/chart_column_increasing.svg",
+   "from": "icons/chart-column-increasing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_line",
+   "file": "svg/chart_line.svg",
+   "from": "icons/chart-line.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_no_axes_column_decreasing",
+   "file": "svg/chart_no_axes_column_decreasing.svg",
+   "from": "icons/chart-no-axes-column-decreasing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_no_axes_column_increasing",
+   "file": "svg/chart_no_axes_column_increasing.svg",
+   "from": "icons/chart-no-axes-column-increasing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_pie",
+   "file": "svg/chart_pie.svg",
+   "from": "icons/chart-pie.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "chart_scatter",
+   "file": "svg/chart_scatter.svg",
+   "from": "icons/chart-scatter.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "chart_spline",
+   "file": "svg/chart_spline.svg",
+   "from": "icons/chart-spline.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "check_check",
+   "file": "svg/check_check.svg",
+   "from": "icons/check-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, scale over 0.3 s, plays once"
+  },
+  {
+   "name": "check",
+   "file": "svg/check.svg",
+   "from": "icons/check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, scale over 0.3 s, plays once"
+  },
+  {
+   "name": "chess_bishop",
+   "file": "svg/chess_bishop.svg",
+   "from": "icons/chess-bishop.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, x, y over 1.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "chess_king",
+   "file": "svg/chess_king.svg",
+   "from": "icons/chess-king.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, y over 1.1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "chess_knight",
+   "file": "svg/chess_knight.svg",
+   "from": "icons/chess-knight.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, y over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "chess_pawn",
+   "file": "svg/chess_pawn.svg",
+   "from": "icons/chess-pawn.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, x, y over 2.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "chevron_down",
+   "file": "svg/chevron_down.svg",
+   "from": "icons/chevron-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "chevron_first",
+   "file": "svg/chevron_first.svg",
+   "from": "icons/chevron-first.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX over 0.3 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "chevron_left",
+   "file": "svg/chevron_left.svg",
+   "from": "icons/chevron-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "chevron_right",
+   "file": "svg/chevron_right.svg",
+   "from": "icons/chevron-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "chevron_up",
+   "file": "svg/chevron_up.svg",
+   "from": "icons/chevron-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "chevrons_down_up",
+   "file": "svg/chevrons_down_up.svg",
+   "from": "icons/chevrons-down-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY, plays once"
+  },
+  {
+   "name": "chevrons_left_right",
+   "file": "svg/chevrons_left_right.svg",
+   "from": "icons/chevrons-left-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, plays once"
+  },
+  {
+   "name": "chevrons_right_left",
+   "file": "svg/chevrons_right_left.svg",
+   "from": "icons/chevrons-right-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, plays once"
+  },
+  {
+   "name": "chevrons_up_down",
+   "file": "svg/chevrons_up_down.svg",
+   "from": "icons/chevrons-up-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateY, plays once"
+  },
+  {
+   "name": "cigarette_off",
+   "file": "svg/cigarette_off.svg",
+   "from": "icons/cigarette-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 1.5 s, ease easeInOut, linear, plays once"
+  },
+  {
+   "name": "cigarette",
+   "file": "svg/cigarette.svg",
+   "from": "icons/cigarette.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, y over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "circle_check",
+   "file": "svg/circle_check.svg",
+   "from": "icons/circle-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "circle_chevron_down",
+   "file": "svg/circle_chevron_down.svg",
+   "from": "icons/circle-chevron-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "circle_chevron_left",
+   "file": "svg/circle_chevron_left.svg",
+   "from": "icons/circle-chevron-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "circle_chevron_right",
+   "file": "svg/circle_chevron_right.svg",
+   "from": "icons/circle-chevron-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "circle_chevron_up",
+   "file": "svg/circle_chevron_up.svg",
+   "from": "icons/circle-chevron-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "circle_dashed",
+   "file": "svg/circle_dashed.svg",
+   "from": "icons/circle-dashed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "circle_dollar_sign",
+   "file": "svg/circle_dollar_sign.svg",
+   "from": "icons/circle-dollar-sign.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "circle_gauge",
+   "file": "svg/circle_gauge.svg",
+   "from": "icons/circle-gauge.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "circle_help",
+   "file": "svg/circle_help.svg",
+   "from": "icons/circle-help.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "clap",
+   "file": "svg/clap.svg",
+   "from": "icons/clap.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "clipboard_check",
+   "file": "svg/clipboard_check.svg",
+   "from": "icons/clipboard-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "clock",
+   "file": "svg/clock.svg",
+   "from": "icons/clock.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_backup",
+   "file": "svg/cloud_backup.svg",
+   "from": "icons/cloud-backup.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_cog",
+   "file": "svg/cloud_cog.svg",
+   "from": "icons/cloud-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "cloud_download",
+   "file": "svg/cloud_download.svg",
+   "from": "icons/cloud-download.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.3 s, plays once"
+  },
+  {
+   "name": "cloud_lightning",
+   "file": "svg/cloud_lightning.svg",
+   "from": "icons/cloud-lightning.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_rain_wind",
+   "file": "svg/cloud_rain_wind.svg",
+   "from": "icons/cloud-rain-wind.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_rain",
+   "file": "svg/cloud_rain.svg",
+   "from": "icons/cloud-rain.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_snow",
+   "file": "svg/cloud_snow.svg",
+   "from": "icons/cloud-snow.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_sun",
+   "file": "svg/cloud_sun.svg",
+   "from": "icons/cloud-sun.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, x, y over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_sync",
+   "file": "svg/cloud_sync.svg",
+   "from": "icons/cloud-sync.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 1.2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cloud_upload",
+   "file": "svg/cloud_upload.svg",
+   "from": "icons/cloud-upload.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.3 s, plays once"
+  },
+  {
+   "name": "coffee",
+   "file": "svg/coffee.svg",
+   "from": "icons/coffee.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, y over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cog",
+   "file": "svg/cog.svg",
+   "from": "icons/cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "compass",
+   "file": "svg/compass.svg",
+   "from": "icons/compass.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "concierge_bell",
+   "file": "svg/concierge_bell.svg",
+   "from": "icons/concierge-bell.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale, y over 0.1 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "connect",
+   "file": "svg/connect.svg",
+   "from": "icons/connect.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, x, y, plays once"
+  },
+  {
+   "name": "construction",
+   "file": "svg/construction.svg",
+   "from": "icons/construction.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 1 s, ease linear, plays once"
+  },
+  {
+   "name": "contrast",
+   "file": "svg/contrast.svg",
+   "from": "icons/contrast.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "cooking_pot",
+   "file": "svg/cooking_pot.svg",
+   "from": "icons/cooking-pot.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "copy",
+   "file": "svg/copy.svg",
+   "from": "icons/copy.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, x, y, plays once"
+  },
+  {
+   "name": "corner_down_left",
+   "file": "svg/corner_down_left.svg",
+   "from": "icons/corner-down-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, x over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_down_right",
+   "file": "svg/corner_down_right.svg",
+   "from": "icons/corner-down-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, x over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_left_down",
+   "file": "svg/corner_left_down.svg",
+   "from": "icons/corner-left-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleY, y over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_left_up",
+   "file": "svg/corner_left_up.svg",
+   "from": "icons/corner-left-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleY, y over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_right_down",
+   "file": "svg/corner_right_down.svg",
+   "from": "icons/corner-right-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleY, y over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_right_up",
+   "file": "svg/corner_right_up.svg",
+   "from": "icons/corner-right-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleY, y over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_up_left",
+   "file": "svg/corner_up_left.svg",
+   "from": "icons/corner-up-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, x over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "corner_up_right",
+   "file": "svg/corner_up_right.svg",
+   "from": "icons/corner-up-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scaleX, x over 0.45 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cpu",
+   "file": "svg/cpu.svg",
+   "from": "icons/cpu.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale, scaleX, scaleY over 0.5 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "credit_card",
+   "file": "svg/credit_card.svg",
+   "from": "icons/credit-card.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.7 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "cup_soda",
+   "file": "svg/cup_soda.svg",
+   "from": "icons/cup-soda.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, scaleY, y over 0.25 s, ease easeIn, easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "cursor_click",
+   "file": "svg/cursor_click.svg",
+   "from": "icons/cursor-click.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, x, y over 1 s, plays once"
+  },
+  {
+   "name": "database_backup",
+   "file": "svg/database_backup.svg",
+   "from": "icons/database-backup.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "delete",
+   "file": "svg/delete.svg",
+   "from": "icons/delete.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, y, plays once"
+  },
+  {
+   "name": "disc_3",
+   "file": "svg/disc_3.svg",
+   "from": "icons/disc-3.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "dollar_sign",
+   "file": "svg/dollar_sign.svg",
+   "from": "icons/dollar-sign.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "download",
+   "file": "svg/download.svg",
+   "from": "icons/download.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y, plays once"
+  },
+  {
+   "name": "downvote",
+   "file": "svg/downvote.svg",
+   "from": "icons/downvote.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, translateX, translateY, plays once"
+  },
+  {
+   "name": "droplet",
+   "file": "svg/droplet.svg",
+   "from": "icons/droplet.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.6 s, plays once"
+  },
+  {
+   "name": "drum",
+   "file": "svg/drum.svg",
+   "from": "icons/drum.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, plays once"
+  },
+  {
+   "name": "earth",
+   "file": "svg/earth.svg",
+   "from": "icons/earth.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.3 s, plays once"
+  },
+  {
+   "name": "euro",
+   "file": "svg/euro.svg",
+   "from": "icons/euro.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "ev_charger",
+   "file": "svg/ev_charger.svg",
+   "from": "icons/ev-charger.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "expand",
+   "file": "svg/expand.svg",
+   "from": "icons/expand.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "external_link",
+   "file": "svg/external_link.svg",
+   "from": "icons/external-link.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "eye_off",
+   "file": "svg/eye_off.svg",
+   "from": "icons/eye-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.6 s, plays once"
+  },
+  {
+   "name": "eye",
+   "file": "svg/eye.svg",
+   "from": "icons/eye.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, scaleY over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "fan",
+   "file": "svg/fan.svg",
+   "from": "icons/fan.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, plays once"
+  },
+  {
+   "name": "feather",
+   "file": "svg/feather.svg",
+   "from": "icons/feather.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y over 1.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "file_chart_line",
+   "file": "svg/file_chart_line.svg",
+   "from": "icons/file-chart-line.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "file_check_2",
+   "file": "svg/file_check_2.svg",
+   "from": "icons/file-check-2.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "file_check",
+   "file": "svg/file_check.svg",
+   "from": "icons/file-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "file_cog",
+   "file": "svg/file_cog.svg",
+   "from": "icons/file-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "file_pen_line",
+   "file": "svg/file_pen_line.svg",
+   "from": "icons/file-pen-line.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, rotate, x, y over 0.5 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "file_stack",
+   "file": "svg/file_stack.svg",
+   "from": "icons/file-stack.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "file_text",
+   "file": "svg/file_text.svg",
+   "from": "icons/file-text.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, scale over 0.3 s, ease easeOut, plays once"
+  },
+  {
+   "name": "fingerprint",
+   "file": "svg/fingerprint.svg",
+   "from": "icons/fingerprint.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.5 s, plays once"
+  },
+  {
+   "name": "fish_symbol",
+   "file": "svg/fish_symbol.svg",
+   "from": "icons/fish-symbol.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "flame",
+   "file": "svg/flame.svg",
+   "from": "icons/flame.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "flask",
+   "file": "svg/flask.svg",
+   "from": "icons/flask.tsx",
+   "stroked": false,
+   "idea": "React icon: animates rotate, scale, translateY over 0.8 s, ease linear, plays once"
+  },
+  {
+   "name": "folder_archive",
+   "file": "svg/folder_archive.svg",
+   "from": "icons/folder-archive.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_check",
+   "file": "svg/folder_check.svg",
+   "from": "icons/folder-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_clock",
+   "file": "svg/folder_clock.svg",
+   "from": "icons/folder-clock.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_code",
+   "file": "svg/folder_code.svg",
+   "from": "icons/folder-code.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, x over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_cog",
+   "file": "svg/folder_cog.svg",
+   "from": "icons/folder-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "folder_dot",
+   "file": "svg/folder_dot.svg",
+   "from": "icons/folder-dot.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_down",
+   "file": "svg/folder_down.svg",
+   "from": "icons/folder-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "folder_git_2",
+   "file": "svg/folder_git_2.svg",
+   "from": "icons/folder-git-2.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "folder_git",
+   "file": "svg/folder_git.svg",
+   "from": "icons/folder-git.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "folder_heart",
+   "file": "svg/folder_heart.svg",
+   "from": "icons/folder-heart.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_input",
+   "file": "svg/folder_input.svg",
+   "from": "icons/folder-input.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "folder_kanban",
+   "file": "svg/folder_kanban.svg",
+   "from": "icons/folder-kanban.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_key",
+   "file": "svg/folder_key.svg",
+   "from": "icons/folder-key.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_lock",
+   "file": "svg/folder_lock.svg",
+   "from": "icons/folder-lock.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, y over 0.7 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_minus",
+   "file": "svg/folder_minus.svg",
+   "from": "icons/folder-minus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_open",
+   "file": "svg/folder_open.svg",
+   "from": "icons/folder-open.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_output",
+   "file": "svg/folder_output.svg",
+   "from": "icons/folder-output.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "folder_plus",
+   "file": "svg/folder_plus.svg",
+   "from": "icons/folder-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_root",
+   "file": "svg/folder_root.svg",
+   "from": "icons/folder-root.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_sync",
+   "file": "svg/folder_sync.svg",
+   "from": "icons/folder-sync.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 1.2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "folder_tree",
+   "file": "svg/folder_tree.svg",
+   "from": "icons/folder-tree.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "folder_up",
+   "file": "svg/folder_up.svg",
+   "from": "icons/folder-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "folder_x",
+   "file": "svg/folder_x.svg",
+   "from": "icons/folder-x.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "folders",
+   "file": "svg/folders.svg",
+   "from": "icons/folders.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, translateX, translateY, plays once"
+  },
+  {
+   "name": "frame",
+   "file": "svg/frame.svg",
+   "from": "icons/frame.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, translateX, translateY, plays once"
+  },
+  {
+   "name": "frown",
+   "file": "svg/frown.svg",
+   "from": "icons/frown.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, pathLength, rotate, scale, y over 0.3 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "gallery_horizontal_end",
+   "file": "svg/gallery_horizontal_end.svg",
+   "from": "icons/gallery-horizontal-end.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, translateX, plays once"
+  },
+  {
+   "name": "gallery_thumbnails",
+   "file": "svg/gallery_thumbnails.svg",
+   "from": "icons/gallery-thumbnails.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.2 s, plays once"
+  },
+  {
+   "name": "gallery_vertical_end",
+   "file": "svg/gallery_vertical_end.svg",
+   "from": "icons/gallery-vertical-end.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, translateY, plays once"
+  },
+  {
+   "name": "gauge",
+   "file": "svg/gauge.svg",
+   "from": "icons/gauge.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, translateX, translateY, plays once"
+  },
+  {
+   "name": "gavel",
+   "file": "svg/gavel.svg",
+   "from": "icons/gavel.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.3 s, ease easeOut, plays once"
+  },
+  {
+   "name": "georgian_lari",
+   "file": "svg/georgian_lari.svg",
+   "from": "icons/georgian-lari.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "git_branch",
+   "file": "svg/git_branch.svg",
+   "from": "icons/git-branch.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_commit_horizontal",
+   "file": "svg/git_commit_horizontal.svg",
+   "from": "icons/git-commit-horizontal.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "git_commit_vertical",
+   "file": "svg/git_commit_vertical.svg",
+   "from": "icons/git-commit-vertical.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "git_compare_arrows",
+   "file": "svg/git_compare_arrows.svg",
+   "from": "icons/git-compare-arrows.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_compare",
+   "file": "svg/git_compare.svg",
+   "from": "icons/git-compare.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_fork",
+   "file": "svg/git_fork.svg",
+   "from": "icons/git-fork.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_graph",
+   "file": "svg/git_graph.svg",
+   "from": "icons/git-graph.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_merge",
+   "file": "svg/git_merge.svg",
+   "from": "icons/git-merge.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_pull_request_closed",
+   "file": "svg/git_pull_request_closed.svg",
+   "from": "icons/git-pull-request-closed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_pull_request_create",
+   "file": "svg/git_pull_request_create.svg",
+   "from": "icons/git-pull-request-create.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "git_pull_request",
+   "file": "svg/git_pull_request.svg",
+   "from": "icons/git-pull-request.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "graduation_cap",
+   "file": "svg/graduation_cap.svg",
+   "from": "icons/graduation-cap.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, y over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "grip_horizontal",
+   "file": "svg/grip_horizontal.svg",
+   "from": "icons/grip-horizontal.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale over 0.25 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "grip_vertical",
+   "file": "svg/grip_vertical.svg",
+   "from": "icons/grip-vertical.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale over 0.25 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "grip",
+   "file": "svg/grip.svg",
+   "from": "icons/grip.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.25 s, plays once"
+  },
+  {
+   "name": "hammer",
+   "file": "svg/hammer.svg",
+   "from": "icons/hammer.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.3 s, ease easeOut, plays once"
+  },
+  {
+   "name": "hand_coins",
+   "file": "svg/hand_coins.svg",
+   "from": "icons/hand-coins.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, translateY over 0.2 s, plays once"
+  },
+  {
+   "name": "hand_fist",
+   "file": "svg/hand_fist.svg",
+   "from": "icons/hand-fist.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, y over 0.4 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "hand_grab",
+   "file": "svg/hand_grab.svg",
+   "from": "icons/hand-grab.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "hand_heart",
+   "file": "svg/hand_heart.svg",
+   "from": "icons/hand-heart.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateY over 0.2 s, plays once"
+  },
+  {
+   "name": "hand_helping",
+   "file": "svg/hand_helping.svg",
+   "from": "icons/hand-helping.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x, y over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "hand_metal",
+   "file": "svg/hand_metal.svg",
+   "from": "icons/hand-metal.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "hand",
+   "file": "svg/hand.svg",
+   "from": "icons/hand.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "hard_drive_download",
+   "file": "svg/hard_drive_download.svg",
+   "from": "icons/hard-drive-download.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y, plays once"
+  },
+  {
+   "name": "hard_drive_upload",
+   "file": "svg/hard_drive_upload.svg",
+   "from": "icons/hard-drive-upload.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y, plays once"
+  },
+  {
+   "name": "hat_glasses",
+   "file": "svg/hat_glasses.svg",
+   "from": "icons/hat-glasses.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, y over 0.5 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "heart_handshake",
+   "file": "svg/heart_handshake.svg",
+   "from": "icons/heart-handshake.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.7 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "heart_pulse",
+   "file": "svg/heart_pulse.svg",
+   "from": "icons/heart-pulse.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, scale over 0 s, ease easeInOut, easeOut, linear, repeats"
+  },
+  {
+   "name": "heart",
+   "file": "svg/heart.svg",
+   "from": "icons/heart.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale over 0.45 s, repeats"
+  },
+  {
+   "name": "history",
+   "file": "svg/history.svg",
+   "from": "icons/history.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "home",
+   "file": "svg/home.svg",
+   "from": "icons/home.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.6 s, plays once"
+  },
+  {
+   "name": "hourglass",
+   "file": "svg/hourglass.svg",
+   "from": "icons/hourglass.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "id_card",
+   "file": "svg/id_card.svg",
+   "from": "icons/id-card.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "indian_rupee",
+   "file": "svg/indian_rupee.svg",
+   "from": "icons/indian-rupee.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "italic",
+   "file": "svg/italic.svg",
+   "from": "icons/italic.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.2 s, plays once"
+  },
+  {
+   "name": "japanese_yen",
+   "file": "svg/japanese_yen.svg",
+   "from": "icons/japanese-yen.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "key_circle",
+   "file": "svg/key_circle.svg",
+   "from": "icons/key-circle.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, y over 0.9 s, plays once"
+  },
+  {
+   "name": "key_square",
+   "file": "svg/key_square.svg",
+   "from": "icons/key-square.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.6 s, plays once"
+  },
+  {
+   "name": "key",
+   "file": "svg/key.svg",
+   "from": "icons/key.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "keyboard",
+   "file": "svg/keyboard.svg",
+   "from": "icons/keyboard.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity over 1.5 s, repeats"
+  },
+  {
+   "name": "languages",
+   "file": "svg/languages.svg",
+   "from": "icons/languages.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.01 s, plays once"
+  },
+  {
+   "name": "laptop_minimal_check",
+   "file": "svg/laptop_minimal_check.svg",
+   "from": "icons/laptop-minimal-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "laugh",
+   "file": "svg/laugh.svg",
+   "from": "icons/laugh.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, pathLength, rotate, scale, scaleY, y over 0.3 s, ease easeInOut, easeOut, repeats"
+  },
+  {
+   "name": "layers",
+   "file": "svg/layers.svg",
+   "from": "icons/layers.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y, plays once"
+  },
+  {
+   "name": "layout_grid",
+   "file": "svg/layout_grid.svg",
+   "from": "icons/layout-grid.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY over 0.8 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "layout_panel_top",
+   "file": "svg/layout_panel_top.svg",
+   "from": "icons/layout-panel-top.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, translateX, translateY over 0.5 s, plays once"
+  },
+  {
+   "name": "leaf",
+   "file": "svg/leaf.svg",
+   "from": "icons/leaf.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y over 1.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "leafy_green",
+   "file": "svg/leafy_green.svg",
+   "from": "icons/leafy-green.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y over 1.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "link_2",
+   "file": "svg/link_2.svg",
+   "from": "icons/link-2.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "link",
+   "file": "svg/link.svg",
+   "from": "icons/link.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, pathOffset, rotate over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "loader_circle",
+   "file": "svg/loader_circle.svg",
+   "from": "icons/loader-circle.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.8 s, ease linear, plays once"
+  },
+  {
+   "name": "loader_pinwheel",
+   "file": "svg/loader_pinwheel.svg",
+   "from": "icons/loader-pinwheel.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 1 s, ease linear, plays once"
+  },
+  {
+   "name": "loader",
+   "file": "svg/loader.svg",
+   "from": "icons/loader.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.8 s, ease linear, plays once"
+  },
+  {
+   "name": "locate",
+   "file": "svg/locate.svg",
+   "from": "icons/locate.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "lock_keyhole_open",
+   "file": "svg/lock_keyhole_open.svg",
+   "from": "icons/lock-keyhole-open.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, scale over 1 s, plays once"
+  },
+  {
+   "name": "lock_keyhole",
+   "file": "svg/lock_keyhole.svg",
+   "from": "icons/lock-keyhole.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, scale over 1 s, plays once"
+  },
+  {
+   "name": "lock_open",
+   "file": "svg/lock_open.svg",
+   "from": "icons/lock-open.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, scale over 1 s, plays once"
+  },
+  {
+   "name": "lock",
+   "file": "svg/lock.svg",
+   "from": "icons/lock.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, scale over 1 s, plays once"
+  },
+  {
+   "name": "login",
+   "file": "svg/login.svg",
+   "from": "icons/login.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, x over 0.4 s, plays once"
+  },
+  {
+   "name": "logout",
+   "file": "svg/logout.svg",
+   "from": "icons/logout.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, x over 0.4 s, plays once"
+  },
+  {
+   "name": "mail_check",
+   "file": "svg/mail_check.svg",
+   "from": "icons/mail-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "mailbox",
+   "file": "svg/mailbox.svg",
+   "from": "icons/mailbox.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "map_pin_check_inside",
+   "file": "svg/map_pin_check_inside.svg",
+   "from": "icons/map-pin-check-inside.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_check",
+   "file": "svg/map_pin_check.svg",
+   "from": "icons/map-pin-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_house",
+   "file": "svg/map_pin_house.svg",
+   "from": "icons/map-pin-house.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_minus_inside",
+   "file": "svg/map_pin_minus_inside.svg",
+   "from": "icons/map-pin-minus-inside.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_minus",
+   "file": "svg/map_pin_minus.svg",
+   "from": "icons/map-pin-minus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_off",
+   "file": "svg/map_pin_off.svg",
+   "from": "icons/map-pin-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_plus_inside",
+   "file": "svg/map_pin_plus_inside.svg",
+   "from": "icons/map-pin-plus-inside.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_plus",
+   "file": "svg/map_pin_plus.svg",
+   "from": "icons/map-pin-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin_x_inside",
+   "file": "svg/map_pin_x_inside.svg",
+   "from": "icons/map-pin-x-inside.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, y over 0.5 s, plays once"
+  },
+  {
+   "name": "map_pin",
+   "file": "svg/map_pin.svg",
+   "from": "icons/map-pin.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, y over 0.5 s, plays once"
+  },
+  {
+   "name": "maximize_2",
+   "file": "svg/maximize_2.svg",
+   "from": "icons/maximize-2.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "maximize",
+   "file": "svg/maximize.svg",
+   "from": "icons/maximize.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "meh",
+   "file": "svg/meh.svg",
+   "from": "icons/meh.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, scaleX, x, y over 0.3 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "menu",
+   "file": "svg/menu.svg",
+   "from": "icons/menu.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, y, plays once"
+  },
+  {
+   "name": "message_circle_check",
+   "file": "svg/message_circle_check.svg",
+   "from": "icons/message-circle-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_circle_dashed",
+   "file": "svg/message_circle_dashed.svg",
+   "from": "icons/message-circle-dashed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "message_circle_more",
+   "file": "svg/message_circle_more.svg",
+   "from": "icons/message-circle-more.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1.5 s, plays once"
+  },
+  {
+   "name": "message_circle_plus",
+   "file": "svg/message_circle_plus.svg",
+   "from": "icons/message-circle-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_circle_x",
+   "file": "svg/message_circle_x.svg",
+   "from": "icons/message-circle-x.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_circle",
+   "file": "svg/message_circle.svg",
+   "from": "icons/message-circle.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_square_check",
+   "file": "svg/message_square_check.svg",
+   "from": "icons/message-square-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_square_dashed",
+   "file": "svg/message_square_dashed.svg",
+   "from": "icons/message-square-dashed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "message_square_more",
+   "file": "svg/message_square_more.svg",
+   "from": "icons/message-square-more.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1.5 s, plays once"
+  },
+  {
+   "name": "message_square_plus",
+   "file": "svg/message_square_plus.svg",
+   "from": "icons/message-square-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_square_x",
+   "file": "svg/message_square_x.svg",
+   "from": "icons/message-square-x.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "message_square",
+   "file": "svg/message_square.svg",
+   "from": "icons/message-square.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "mic_off",
+   "file": "svg/mic_off.svg",
+   "from": "icons/mic-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "mic",
+   "file": "svg/mic.svg",
+   "from": "icons/mic.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "minimize",
+   "file": "svg/minimize.svg",
+   "from": "icons/minimize.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "monitor_check",
+   "file": "svg/monitor_check.svg",
+   "from": "icons/monitor-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "monitor_cog",
+   "file": "svg/monitor_cog.svg",
+   "from": "icons/monitor-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "moon",
+   "file": "svg/moon.svg",
+   "from": "icons/moon.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 1.2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "nfc",
+   "file": "svg/nfc.svg",
+   "from": "icons/nfc.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, plays once"
+  },
+  {
+   "name": "palette",
+   "file": "svg/palette.svg",
+   "from": "icons/palette.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, strokeDashoffset over 0.2 s, plays once"
+  },
+  {
+   "name": "panel_left_close",
+   "file": "svg/panel_left_close.svg",
+   "from": "icons/panel-left-close.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "panel_left_open",
+   "file": "svg/panel_left_open.svg",
+   "from": "icons/panel-left-open.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "panel_right_open",
+   "file": "svg/panel_right_open.svg",
+   "from": "icons/panel-right-open.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "party_popper",
+   "file": "svg/party_popper.svg",
+   "from": "icons/party-popper.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, scale, translateX, translateY over 0.7 s, plays once"
+  },
+  {
+   "name": "pause",
+   "file": "svg/pause.svg",
+   "from": "icons/pause.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "pen_tool",
+   "file": "svg/pen_tool.svg",
+   "from": "icons/pen-tool.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, rotate, translateX, translateY over 1 s, plays once"
+  },
+  {
+   "name": "philippine_peso",
+   "file": "svg/philippine_peso.svg",
+   "from": "icons/philippine-peso.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "phone_call",
+   "file": "svg/phone_call.svg",
+   "from": "icons/phone-call.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "phone_forwarded",
+   "file": "svg/phone_forwarded.svg",
+   "from": "icons/phone-forwarded.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, translateX over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "phone_incoming",
+   "file": "svg/phone_incoming.svg",
+   "from": "icons/phone-incoming.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, translateX, translateY, y over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "phone_missed",
+   "file": "svg/phone_missed.svg",
+   "from": "icons/phone-missed.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, scale, y over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "phone_off",
+   "file": "svg/phone_off.svg",
+   "from": "icons/phone-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength over 0.4 s, ease linear, plays once"
+  },
+  {
+   "name": "phone",
+   "file": "svg/phone.svg",
+   "from": "icons/phone.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale over 0.9 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "pickaxe",
+   "file": "svg/pickaxe.svg",
+   "from": "icons/pickaxe.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.3 s, ease easeOut, plays once"
+  },
+  {
+   "name": "plane_landing",
+   "file": "svg/plane_landing.svg",
+   "from": "icons/plane-landing.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale, x, y over 1.1 s, plays once"
+  },
+  {
+   "name": "plane_takeoff",
+   "file": "svg/plane_takeoff.svg",
+   "from": "icons/plane-takeoff.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale, x, y over 1.1 s, plays once"
+  },
+  {
+   "name": "play",
+   "file": "svg/play.svg",
+   "from": "icons/play.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x over 0.5 s, plays once"
+  },
+  {
+   "name": "plug_zap",
+   "file": "svg/plug_zap.svg",
+   "from": "icons/plug-zap.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "plus",
+   "file": "svg/plus.svg",
+   "from": "icons/plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "pound_sterling",
+   "file": "svg/pound_sterling.svg",
+   "from": "icons/pound-sterling.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "projector",
+   "file": "svg/projector.svg",
+   "from": "icons/projector.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, scale, y over 0.4 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "rabbit",
+   "file": "svg/rabbit.svg",
+   "from": "icons/rabbit.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y over 0.6 s, plays once"
+  },
+  {
+   "name": "radio_tower",
+   "file": "svg/radio_tower.svg",
+   "from": "icons/radio-tower.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, plays once"
+  },
+  {
+   "name": "radio",
+   "file": "svg/radio.svg",
+   "from": "icons/radio.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_cent",
+   "file": "svg/receipt_cent.svg",
+   "from": "icons/receipt-cent.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_euro",
+   "file": "svg/receipt_euro.svg",
+   "from": "icons/receipt-euro.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_indian_rupee",
+   "file": "svg/receipt_indian_rupee.svg",
+   "from": "icons/receipt-indian-rupee.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_japanese_yen",
+   "file": "svg/receipt_japanese_yen.svg",
+   "from": "icons/receipt-japanese-yen.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_pound_sterling",
+   "file": "svg/receipt_pound_sterling.svg",
+   "from": "icons/receipt-pound-sterling.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_russian_ruble",
+   "file": "svg/receipt_russian_ruble.svg",
+   "from": "icons/receipt-russian-ruble.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_swiss_franc",
+   "file": "svg/receipt_swiss_franc.svg",
+   "from": "icons/receipt-swiss-franc.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt_text",
+   "file": "svg/receipt_text.svg",
+   "from": "icons/receipt-text.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.35 s, ease linear, plays once"
+  },
+  {
+   "name": "receipt_turkish_lira",
+   "file": "svg/receipt_turkish_lira.svg",
+   "from": "icons/receipt-turkish-lira.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "receipt",
+   "file": "svg/receipt.svg",
+   "from": "icons/receipt.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "redo_dot",
+   "file": "svg/redo_dot.svg",
+   "from": "icons/redo-dot.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, scale, translateX, translateY over 0.6 s, plays once"
+  },
+  {
+   "name": "redo",
+   "file": "svg/redo.svg",
+   "from": "icons/redo.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, translateX, translateY over 0.6 s, plays once"
+  },
+  {
+   "name": "refresh_ccw_dot",
+   "file": "svg/refresh_ccw_dot.svg",
+   "from": "icons/refresh-ccw-dot.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "refresh_ccw",
+   "file": "svg/refresh_ccw.svg",
+   "from": "icons/refresh-ccw.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "refresh_cw_off",
+   "file": "svg/refresh_cw_off.svg",
+   "from": "icons/refresh-cw-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.4 s, plays once"
+  },
+  {
+   "name": "refresh_cw",
+   "file": "svg/refresh_cw.svg",
+   "from": "icons/refresh-cw.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "rocket",
+   "file": "svg/rocket.svg",
+   "from": "icons/rocket.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, x, y over 6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "rocking_chair",
+   "file": "svg/rocking_chair.svg",
+   "from": "icons/rocking-chair.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 1.2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "roller_coaster",
+   "file": "svg/roller_coaster.svg",
+   "from": "icons/roller-coaster.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "rotate_ccw",
+   "file": "svg/rotate_ccw.svg",
+   "from": "icons/rotate-ccw.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "rotate_cw",
+   "file": "svg/rotate_cw.svg",
+   "from": "icons/rotate-cw.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "route",
+   "file": "svg/route.svg",
+   "from": "icons/route.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.3 s, plays once"
+  },
+  {
+   "name": "router",
+   "file": "svg/router.svg",
+   "from": "icons/router.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, plays once"
+  },
+  {
+   "name": "russian_ruble",
+   "file": "svg/russian_ruble.svg",
+   "from": "icons/russian-ruble.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "satellite_dish",
+   "file": "svg/satellite_dish.svg",
+   "from": "icons/satellite-dish.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, y over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "saudi_riyal",
+   "file": "svg/saudi_riyal.svg",
+   "from": "icons/saudi-riyal.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.4 s, plays once"
+  },
+  {
+   "name": "scan_face",
+   "file": "svg/scan_face.svg",
+   "from": "icons/scan-face.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale over 0.3 s, plays once"
+  },
+  {
+   "name": "scan_text",
+   "file": "svg/scan_text.svg",
+   "from": "icons/scan-text.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "search",
+   "file": "svg/search.svg",
+   "from": "icons/search.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x, y over 1 s, plays once"
+  },
+  {
+   "name": "send",
+   "file": "svg/send.svg",
+   "from": "icons/send.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, scale, translateX, translateY, x, y over 0.5 s, plays once"
+  },
+  {
+   "name": "server_cog",
+   "file": "svg/server_cog.svg",
+   "from": "icons/server-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "server_crash",
+   "file": "svg/server_crash.svg",
+   "from": "icons/server-crash.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength over 0.4 s, ease linear, plays once"
+  },
+  {
+   "name": "server",
+   "file": "svg/server.svg",
+   "from": "icons/server.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.9 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "settings",
+   "file": "svg/settings.svg",
+   "from": "icons/settings.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "shield_check",
+   "file": "svg/shield_check.svg",
+   "from": "icons/shield-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, scale over 0.3 s, plays once"
+  },
+  {
+   "name": "ship_wheel",
+   "file": "svg/ship_wheel.svg",
+   "from": "icons/ship-wheel.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "ship",
+   "file": "svg/ship.svg",
+   "from": "icons/ship.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, rotate over 1.2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "shower_head",
+   "file": "svg/shower_head.svg",
+   "from": "icons/shower-head.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "shredder",
+   "file": "svg/shredder.svg",
+   "from": "icons/shredder.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, x, y over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "shrink",
+   "file": "svg/shrink.svg",
+   "from": "icons/shrink.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, translateY, plays once"
+  },
+  {
+   "name": "sliders_horizontal",
+   "file": "svg/sliders_horizontal.svg",
+   "from": "icons/sliders-horizontal.tsx",
+   "stroked": true,
+   "idea": "React icon: no motion values found"
+  },
+  {
+   "name": "smartphone_charging",
+   "file": "svg/smartphone_charging.svg",
+   "from": "icons/smartphone-charging.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 1 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "smartphone_nfc",
+   "file": "svg/smartphone_nfc.svg",
+   "from": "icons/smartphone-nfc.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.4 s, plays once"
+  },
+  {
+   "name": "smile_plus",
+   "file": "svg/smile_plus.svg",
+   "from": "icons/smile-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, plays once"
+  },
+  {
+   "name": "smile",
+   "file": "svg/smile.svg",
+   "from": "icons/smile.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, pathLength, pathOffset, rotate, scale over 0.3 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "snowflake",
+   "file": "svg/snowflake.svg",
+   "from": "icons/snowflake.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.4 s, plays once"
+  },
+  {
+   "name": "soup",
+   "file": "svg/soup.svg",
+   "from": "icons/soup.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, y over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "sparkles",
+   "file": "svg/sparkles.svg",
+   "from": "icons/sparkles.tsx",
+   "stroked": true,
+   "idea": "React icon: animates fill, opacity, x, y over 1 s, plays once"
+  },
+  {
+   "name": "spray_can",
+   "file": "svg/spray_can.svg",
+   "from": "icons/spray-can.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity over 0.2 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "square_activity",
+   "file": "svg/square_activity.svg",
+   "from": "icons/square-activity.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, ease easeInOut, linear, plays once"
+  },
+  {
+   "name": "square_arrow_down",
+   "file": "svg/square_arrow_down.svg",
+   "from": "icons/square-arrow-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, translateY over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "square_arrow_left",
+   "file": "svg/square_arrow_left.svg",
+   "from": "icons/square-arrow-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, translateX over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "square_arrow_right",
+   "file": "svg/square_arrow_right.svg",
+   "from": "icons/square-arrow-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, translateX over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "square_arrow_up",
+   "file": "svg/square_arrow_up.svg",
+   "from": "icons/square-arrow-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, translateY over 0.4 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "square_chevron_down",
+   "file": "svg/square_chevron_down.svg",
+   "from": "icons/square-chevron-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "square_chevron_left",
+   "file": "svg/square_chevron_left.svg",
+   "from": "icons/square-chevron-left.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "square_chevron_right",
+   "file": "svg/square_chevron_right.svg",
+   "from": "icons/square-chevron-right.tsx",
+   "stroked": true,
+   "idea": "React icon: animates x over 0.5 s, plays once"
+  },
+  {
+   "name": "square_chevron_up",
+   "file": "svg/square_chevron_up.svg",
+   "from": "icons/square-chevron-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y over 0.5 s, plays once"
+  },
+  {
+   "name": "square_pen",
+   "file": "svg/square_pen.svg",
+   "from": "icons/square-pen.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y, plays once"
+  },
+  {
+   "name": "square_stack",
+   "file": "svg/square_stack.svg",
+   "from": "icons/square-stack.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale over 0.4 s, plays once"
+  },
+  {
+   "name": "stethoscope",
+   "file": "svg/stethoscope.svg",
+   "from": "icons/stethoscope.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, plays once"
+  },
+  {
+   "name": "sun_dim",
+   "file": "svg/sun_dim.svg",
+   "from": "icons/sun-dim.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "sun_medium",
+   "file": "svg/sun_medium.svg",
+   "from": "icons/sun-medium.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "sun_moon",
+   "file": "svg/sun_moon.svg",
+   "from": "icons/sun-moon.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate over 1.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "sun",
+   "file": "svg/sun.svg",
+   "from": "icons/sun.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.3 s, plays once"
+  },
+  {
+   "name": "sunset",
+   "file": "svg/sunset.svg",
+   "from": "icons/sunset.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, y over 0.3 s, plays once"
+  },
+  {
+   "name": "swiss_franc",
+   "file": "svg/swiss_franc.svg",
+   "from": "icons/swiss-franc.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "switch_camera",
+   "file": "svg/switch_camera.svg",
+   "from": "icons/switch-camera.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength over 0.4 s, ease linear, plays once"
+  },
+  {
+   "name": "syringe",
+   "file": "svg/syringe.svg",
+   "from": "icons/syringe.tsx",
+   "stroked": false,
+   "idea": "React icon: animates rotate, translateX, translateY, plays once"
+  },
+  {
+   "name": "telescope",
+   "file": "svg/telescope.svg",
+   "from": "icons/telescope.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "terminal",
+   "file": "svg/terminal.svg",
+   "from": "icons/terminal.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity over 0.8 s, ease linear, plays once"
+  },
+  {
+   "name": "thermometer",
+   "file": "svg/thermometer.svg",
+   "from": "icons/thermometer.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.4 s, plays once"
+  },
+  {
+   "name": "ticket",
+   "file": "svg/ticket.svg",
+   "from": "icons/ticket.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, plays once"
+  },
+  {
+   "name": "timer",
+   "file": "svg/timer.svg",
+   "from": "icons/timer.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, scale, y over 0.6 s, plays once"
+  },
+  {
+   "name": "tornado",
+   "file": "svg/tornado.svg",
+   "from": "icons/tornado.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, x over 0.3 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "train_track",
+   "file": "svg/train_track.svg",
+   "from": "icons/train-track.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "tree_deciduous",
+   "file": "svg/tree_deciduous.svg",
+   "from": "icons/tree-deciduous.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "tree_pine",
+   "file": "svg/tree_pine.svg",
+   "from": "icons/tree-pine.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "trending_down",
+   "file": "svg/trending_down.svg",
+   "from": "icons/trending-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, translateX, translateY, x, y over 0.5 s, plays once"
+  },
+  {
+   "name": "trending_up_down",
+   "file": "svg/trending_up_down.svg",
+   "from": "icons/trending-up-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, translateX, x, y over 0.5 s, plays once"
+  },
+  {
+   "name": "trending_up",
+   "file": "svg/trending_up.svg",
+   "from": "icons/trending-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, translateX, translateY, x, y over 0.5 s, plays once"
+  },
+  {
+   "name": "truck",
+   "file": "svg/truck.svg",
+   "from": "icons/truck.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scaleX, x, y over 0.4 s, ease easeInOut, easeOut, linear, plays once"
+  },
+  {
+   "name": "turkish_lira",
+   "file": "svg/turkish_lira.svg",
+   "from": "icons/turkish-lira.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.4 s, plays once"
+  },
+  {
+   "name": "underline",
+   "file": "svg/underline.svg",
+   "from": "icons/underline.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.3 s, plays once"
+  },
+  {
+   "name": "undo_dot",
+   "file": "svg/undo_dot.svg",
+   "from": "icons/undo-dot.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, scale, translateX, translateY over 0.6 s, plays once"
+  },
+  {
+   "name": "undo",
+   "file": "svg/undo.svg",
+   "from": "icons/undo.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength, rotate, translateX, translateY over 0.6 s, plays once"
+  },
+  {
+   "name": "upload",
+   "file": "svg/upload.svg",
+   "from": "icons/upload.tsx",
+   "stroked": true,
+   "idea": "React icon: animates y, plays once"
+  },
+  {
+   "name": "upvote",
+   "file": "svg/upvote.svg",
+   "from": "icons/upvote.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, translateX, translateY, plays once"
+  },
+  {
+   "name": "user_check",
+   "file": "svg/user_check.svg",
+   "from": "icons/user-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "user_plus",
+   "file": "svg/user_plus.svg",
+   "from": "icons/user-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, rotate, scale over 0.3 s, ease easeOut, plays once"
+  },
+  {
+   "name": "user_round_check",
+   "file": "svg/user_round_check.svg",
+   "from": "icons/user-round-check.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "user_round_cog",
+   "file": "svg/user_round_cog.svg",
+   "from": "icons/user-round-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "user_round_plus",
+   "file": "svg/user_round_plus.svg",
+   "from": "icons/user-round-plus.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.2 s, plays once"
+  },
+  {
+   "name": "user",
+   "file": "svg/user.svg",
+   "from": "icons/user.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, scale over 0.4 s, plays once"
+  },
+  {
+   "name": "users_round",
+   "file": "svg/users_round.svg",
+   "from": "icons/users-round.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, translateX, plays once"
+  },
+  {
+   "name": "users",
+   "file": "svg/users.svg",
+   "from": "icons/users.tsx",
+   "stroked": true,
+   "idea": "React icon: animates translateX, plays once"
+  },
+  {
+   "name": "vibrate",
+   "file": "svg/vibrate.svg",
+   "from": "icons/vibrate.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.4 s, plays once"
+  },
+  {
+   "name": "volume",
+   "file": "svg/volume.svg",
+   "from": "icons/volume.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "wallet",
+   "file": "svg/wallet.svg",
+   "from": "icons/wallet.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, y over 0.3 s, ease easeInOut, easeOut, plays once"
+  },
+  {
+   "name": "washing_machine",
+   "file": "svg/washing_machine.svg",
+   "from": "icons/washing-machine.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y over 0.8 s, ease easeInOut, linear, plays once"
+  },
+  {
+   "name": "waves_arrow_down",
+   "file": "svg/waves_arrow_down.svg",
+   "from": "icons/waves-arrow-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "waves_arrow_up",
+   "file": "svg/waves_arrow_up.svg",
+   "from": "icons/waves-arrow-up.tsx",
+   "stroked": true,
+   "idea": "React icon: animates scale, translateX, translateY over 0.5 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "waves_ladder",
+   "file": "svg/waves_ladder.svg",
+   "from": "icons/waves-ladder.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, y over 1 s, repeats"
+  },
+  {
+   "name": "waves",
+   "file": "svg/waves.svg",
+   "from": "icons/waves.tsx",
+   "stroked": true,
+   "idea": "React icon: animates pathLength over 0.4 s, ease linear, plays once"
+  },
+  {
+   "name": "waypoints",
+   "file": "svg/waypoints.svg",
+   "from": "icons/waypoints.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "webhook",
+   "file": "svg/webhook.svg",
+   "from": "icons/webhook.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "wifi_cog",
+   "file": "svg/wifi_cog.svg",
+   "from": "icons/wifi-cog.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, plays once"
+  },
+  {
+   "name": "wifi_low",
+   "file": "svg/wifi_low.svg",
+   "from": "icons/wifi-low.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity, scale over 0.2 s, plays once"
+  },
+  {
+   "name": "wifi_pen",
+   "file": "svg/wifi_pen.svg",
+   "from": "icons/wifi-pen.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate, x, y over 0.5 s, ease easeInOut, repeats"
+  },
+  {
+   "name": "wifi_sync",
+   "file": "svg/wifi_sync.svg",
+   "from": "icons/wifi-sync.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.6 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "wifi",
+   "file": "svg/wifi.svg",
+   "from": "icons/wifi.tsx",
+   "stroked": true,
+   "idea": "React icon: animates d, opacity over 0.2 s, plays once"
+  },
+  {
+   "name": "wind_arrow_down",
+   "file": "svg/wind_arrow_down.svg",
+   "from": "icons/wind-arrow-down.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset, y over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "wind",
+   "file": "svg/wind.svg",
+   "from": "icons/wind.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, pathOffset over 0.3 s, ease easeInOut, plays once"
+  },
+  {
+   "name": "workflow",
+   "file": "svg/workflow.svg",
+   "from": "icons/workflow.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.3 s, plays once"
+  },
+  {
+   "name": "wrench",
+   "file": "svg/wrench.svg",
+   "from": "icons/wrench.tsx",
+   "stroked": true,
+   "idea": "React icon: animates rotate over 0.25 s, ease easeOut, plays once"
+  },
+  {
+   "name": "x",
+   "file": "svg/x.svg",
+   "from": "icons/x.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength, plays once"
+  },
+  {
+   "name": "zap_off",
+   "file": "svg/zap_off.svg",
+   "from": "icons/zap-off.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.6 s, plays once"
+  },
+  {
+   "name": "zap",
+   "file": "svg/zap.svg",
+   "from": "icons/zap.tsx",
+   "stroked": true,
+   "idea": "React icon: animates opacity, pathLength over 0.6 s, plays once"
+  },
+  {
+   "name": "cow_boi_stamp",
+   "file": "svg/cow_boi_stamp.svg",
+   "from": "public/assets/cow-boi-stamp.svg",
+   "stroked": true,
+   "idea": "static SVG"
+  },
+  {
+   "name": "duck_stamp",
+   "file": "svg/duck_stamp.svg",
+   "from": "public/assets/duck-stamp.svg",
+   "stroked": true,
+   "idea": "static SVG"
+  }
+ ]
+}

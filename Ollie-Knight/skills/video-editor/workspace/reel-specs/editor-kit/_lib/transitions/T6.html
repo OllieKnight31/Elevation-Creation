@@ -1,0 +1,39 @@
+<!--
+id: {{ID}}
+reel: {{REEL}}
+transition: T6 Streak Whip (rev/part1.md section 2)
+purpose: {{PURPOSE}}
+duration: 2.00 s (60 frames at 30 fps); overlay runs c - 1.00 to c + 1.00 (streaks live c - 0.4 to c + 0.4)
+in/out (output s): {{IN}} to {{OUT}}; frames {{IN_F}} to {{OUT_F}}; cut c = {{C}} (frame {{C_F}})
+cover frame: none (T6 needs an A-roll boundary; the EDL whip moves the footage)
+sfx pair (exactly 2, linkedTo this id): whoosh.wav -10 dB @ c-0.3 ; swoosh-short.wav -16 dB @ c+0.2
+params: none (fixed streak table)
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block">
+<style>
+  :root{--ink:#0E0E10;--paper:#F6F6F4;--night:#0A0A0B;--bone:#F5F5F7;--graphite:#45454A;--mist:#A8A8B0}
+  #t6{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;opacity:0}
+  .t6s{position:absolute;background:#A8A8B0;border-radius:3px}
+</style>
+<div id="t6"></div>
+<script>
+(function(){
+  var D = 2.0, H = D / 2;
+  function at(r){ return +(H + r).toFixed(3); }
+  // 12 streaks: [y px, height px, length px, start x px] (fixed table, y inside 288..1248)
+  var S = [[300,2,620,980],[352,4,880,1120],[418,3,340,860],[476,6,700,1200],[540,2,460,940],[612,5,900,1060],
+           [688,3,520,1180],[750,4,300,900],[826,6,760,1010],[904,2,640,1150],[1010,5,420,880],[1180,3,820,1090]];
+  var host = document.getElementById("t6"), els = [];
+  S.forEach(function(s){
+    var d = document.createElement("div");
+    d.className = "t6s"; d.style.top = s[0] + "px"; d.style.height = s[1] + "px"; d.style.width = s[2] + "px"; d.style.left = s[3] + "px";
+    host.appendChild(d); els.push(d);
+  });
+  // travel right to left 1400 px: c-0.4 to c power2.in (first 700 px), c to c+0.4 power2.out (last 700 px)
+  tl.fromTo(els, {x:0}, {x:-700, duration:0.4, ease:"power2.in"}, at(-0.4));
+  tl.to(els, {x:-1400, duration:0.4, ease:"power2.out"}, at(0.0));
+  // opacity 0 to 0.6 to 0
+  tl.fromTo("#t6", {opacity:0}, {opacity:0.6, duration:0.4, ease:"power2.in"}, at(-0.4));
+  tl.to("#t6", {opacity:0, duration:0.4, ease:"power2.out"}, at(0.0));
+})();
+</script>

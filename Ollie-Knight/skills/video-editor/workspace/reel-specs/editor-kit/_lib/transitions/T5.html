@@ -1,0 +1,52 @@
+<!--
+id: {{ID}}
+reel: {{REEL}}
+transition: T5 Signal Break (rev/part1.md section 2)
+purpose: {{PURPOSE}}
+duration: 2.00 s (60 frames at 30 fps); overlay runs c - 1.00 to c + 1.00
+in/out (output s): {{IN}} to {{OUT}}; frames {{IN_F}} to {{OUT_F}}; cut c = {{C}} (frame {{C_F}})
+cover frame: all six bands ink, 100 percent opaque, from c - 0.10 to c + 0.10
+sfx pair (exactly 2, linkedTo this id): glitch.wav -12 dB @ c-0.3 ; bass-drop.wav -18 dB @ c+0.0
+params: label = optional mono word (capital letters, never a figure), "" for none
+kit note (FORMAT.md section 6): bands are 1280 px wide (x -100 to 1180) so the fixed offsets (max 90 px) never open a gap;
+c-0.4 to c-0.1 the graphite bands step to ink (steps(2)) so the cover frame is solid ink as Part 1 requires.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block">
+<style>
+  :root{--ink:#0E0E10;--paper:#F6F6F4;--night:#0A0A0B;--bone:#F5F5F7;--graphite:#45454A;--mist:#A8A8B0}
+  .t5b{position:absolute;left:-100px;width:1280px}
+  #t5label{position:absolute;left:108px;width:780px;top:936px;height:48px;text-align:center;font-family:"JetBrains Mono",monospace;font-weight:500;font-size:40px;line-height:48px;color:#A8A8B0;opacity:0;letter-spacing:0.08em}
+</style>
+<div id="t5bands"></div>
+<div id="t5label"></div>
+<script>
+(function(){
+  var P = /*P*/{"label":""}/*P*/;
+  var D = 2.0, H = D / 2;
+  function at(r){ return +(H + r).toFixed(3); }
+  var HS = [220, 380, 140, 460, 300, 420];          // sum 1920
+  var OFF = [-80, 60, -40, 90, -60, 30];            // fixed x offsets, px
+  var COL = ["#0E0E10", "#45454A", "#0E0E10", "#45454A", "#0E0E10", "#45454A"];
+  var host = document.getElementById("t5bands"), y = 0, bands = [];
+  HS.forEach(function(h, i){
+    var d = document.createElement("div");
+    d.className = "t5b"; d.style.top = y + "px"; d.style.height = h + "px"; d.style.background = COL[i];
+    host.appendChild(d); bands.push(d); y += h;
+  });
+  if (P.label) document.getElementById("t5label").textContent = P.label;
+  bands.forEach(function(b, i){
+    var side = i % 2 === 0 ? -1 : 1;                 // alternate sides
+    // c-1.0 to c-0.4: slide in to the fixed offset, steps(4)
+    tl.fromTo(b, {x:side * 1280}, {x:OFF[i], duration:0.6, ease:"steps(4)"}, at(-1.0));
+    // c-0.4 to c-0.1: every band steps to ink
+    tl.to(b, {backgroundColor:"#0E0E10", duration:0.3, ease:"steps(2)"}, at(-0.4));
+    // c+0.1: colours return; c+0.1 to c+0.8: slide out the opposite way, steps(4)
+    tl.set(b, {backgroundColor:COL[i]}, at(0.1));
+    tl.to(b, {x:-side * 1280, duration:0.7, ease:"steps(4)"}, at(0.1));
+  });
+  if (P.label) {
+    tl.set("#t5label", {opacity:1}, at(-0.4));
+    tl.set("#t5label", {opacity:0}, at(0.4));
+  }
+})();
+</script>

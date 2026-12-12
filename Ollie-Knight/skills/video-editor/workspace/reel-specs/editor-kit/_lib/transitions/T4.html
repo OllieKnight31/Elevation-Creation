@@ -1,0 +1,57 @@
+<!--
+id: {{ID}}
+reel: {{REEL}}
+transition: T4 Card Stack (rev/part1.md section 2)
+purpose: {{PURPOSE}}
+duration: 2.00 s (60 frames at 30 fps); overlay runs c - 1.00 to c + 1.00
+in/out (output s): {{IN}} to {{OUT}}; frames {{IN_F}} to {{OUT_F}}; cut c = {{C}} (frame {{C_F}})
+cover frame: ink 100 percent opaque from c - 0.10 to c + 0.10 (both windows fully off frame)
+sfx pair (exactly 2, linkedTo this id): whoosh.wav -14 dB @ c-0.4 ; pop.wav -14 dB @ c+0.5
+params: none (fixed geometry)
+kit correction (FORMAT.md section 6): Part 1 says the card slides "up to y -1400" and the new one rises "from y +1400";
+read as window centre y, +1400 leaves the window on screen. The kit uses centre y -1400 (bottom edge at -780) for the
+exit and centre y 2560 (top edge exactly at 1940, below the frame) for the entry, so the cover frame is solid ink.
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block">
+<style>
+  :root{--ink:#0E0E10;--paper:#F6F6F4;--night:#0A0A0B;--bone:#F5F5F7;--graphite:#45454A;--mist:#A8A8B0}
+  #t4{position:absolute;left:0;top:0;width:1080px;height:1920px}
+</style>
+<svg id="t4" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="t4m" maskUnits="userSpaceOnUse" x="0" y="0" width="1080" height="1920">
+      <rect x="0" y="0" width="1080" height="1920" fill="#FFFFFF"/>
+      <rect id="t4hole" x="0" y="0" width="1080" height="1920" rx="0" ry="0" fill="#000000"/>
+    </mask>
+    <filter id="t4sh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  </defs>
+  <g id="t4ink" opacity="0">
+    <rect x="0" y="0" width="1080" height="1920" fill="#0E0E10" mask="url(#t4m)"/>
+    <g mask="url(#t4m)"><rect id="t4shadow" x="0" y="40" width="1080" height="1920" rx="0" fill="#0A0A0B" opacity="0.9" filter="url(#t4sh)"/></g>
+  </g>
+  <rect id="t4edge" x="0" y="0" width="1080" height="1920" rx="0" ry="0" fill="none" stroke="#A8A8B0" stroke-width="2" opacity="0"/>
+</svg>
+<script>
+(function(){
+  var D = 2.0, H = D / 2;
+  function at(r){ return +(H + r).toFixed(3); }
+  var W = 860, Hh = 1240, CY = 900, RAD = 36;
+  var targets = ["#t4hole", "#t4shadow", "#t4edge"];
+  function rect(cx, cy, w, h, r, extra){ return {attr:{x:cx - w/2, y:cy - h/2 + (extra||0), width:w, height:h, rx:r, ry:r}}; }
+  tl.set("#t4ink", {opacity:1}, at(-1.0));
+  tl.set("#t4edge", {opacity:1}, at(-1.0));
+  // c-1.0 to c-0.4: window shrinks 1080x1920 r0 to 860x1240 r36, centred y 900, power3.inOut
+  tl.fromTo("#t4hole",   rect(540, 960, 1080, 1920, 0), Object.assign(rect(540, CY, W, Hh, RAD), {duration:0.6, ease:"power3.inOut"}), at(-1.0));
+  tl.fromTo("#t4edge",   rect(540, 960, 1080, 1920, 0), Object.assign(rect(540, CY, W, Hh, RAD), {duration:0.6, ease:"power3.inOut"}), at(-1.0));
+  tl.fromTo("#t4shadow", rect(540, 960, 1080, 1920, 0, 40), Object.assign(rect(540, CY, W, Hh, RAD, 40), {duration:0.6, ease:"power3.inOut"}), at(-1.0));
+  // c-0.4 to c-0.1: window slides up to centre y -1400, power4.in
+  targets.forEach(function(s){ tl.to(s, {attr:{y:-1400 - Hh/2 + (s === "#t4shadow" ? 40 : 0)}, duration:0.3, ease:"power4.in"}, at(-0.4)); });
+  // c+0.1 to c+0.5: new window rises from centre y 2560 to 900, power4.out
+  targets.forEach(function(s){ tl.fromTo(s, {attr:{y:2560 - Hh/2 + (s === "#t4shadow" ? 40 : 0)}}, {attr:{y:CY - Hh/2 + (s === "#t4shadow" ? 40 : 0)}, duration:0.4, ease:"power4.out", immediateRender:false}, at(0.1)); });
+  // c+0.5 to c+1.0: window expands back to full frame, power3.inOut
+  tl.to("#t4hole",   Object.assign(rect(540, 960, 1080, 1920, 0), {duration:0.5, ease:"power3.inOut"}), at(0.5));
+  tl.to("#t4edge",   Object.assign(rect(540, 960, 1080, 1920, 0), {duration:0.5, ease:"power3.inOut"}), at(0.5));
+  tl.to("#t4shadow", Object.assign(rect(540, 960, 1080, 1920, 0, 40), {duration:0.5, ease:"power3.inOut"}), at(0.5));
+  tl.set(["#t4ink", "#t4edge"], {opacity:0}, at(1.0) - 0.001);
+})();
+</script>

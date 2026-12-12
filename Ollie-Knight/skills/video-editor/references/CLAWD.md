@@ -1,7 +1,9 @@
 # Clawd: the pixel Claude character (V5 kit)
 
+Paths in this document are relative to the kit folder `ROOT/reels/_batch/v5` (ROOT is the folder that holds `reels/`).
+
 Files: `custom/_shared/clawd.tsx` (sprite, tracks, moods, emotes, acting) and `custom/_shared/clawd_entrance.tsx`
-(opening entrances). Backup of the pre personality file: `clawd.tsx.bak-persona1210`. Every addition is optional:
+(opening entrances). Every addition is optional:
 a track without the new fields renders pixel for pixel as before (checked on reel 95 s02, s04, s06, s09, s11 stills).
 
 This doc supersedes the "no mascot" line in rule 11 of `V5-STANDARD.md`: Ollie brought Clawd back on 2026-12-09 and
@@ -146,7 +148,7 @@ moto use the rumble plus 8 bit cues.
 Burnt orange kit only: his body `#D27A5E`, props in INK `#F5F7F6`, RUST `#B5451B`, EMBER `#F47C4A`, PEN `#D9531E`,
 TEAL `#0B5563`, outlines TEAL_D `#0B1A20`. Everything is rect built SVG with crispEdges on his 1 unit grid, so it stays
 sharp at any scale. Motion uses squash and stretch, anticipation crouches, springs on every landing and overlap (emotes
-and props lag the body). Demo of every mood, emote, pose and entrance: `~/Desktop/Clawd personality sheet.jpg`.
+and props lag the body). For a demo of every mood, emote, pose and entrance, render stills of the example beats in `custom/95` with `tools/stills.mjs` (the owner's personality sheet image is not part of this kit).
 
 ## Icon tiles (2026-12-11, fix1211)
 
@@ -227,7 +229,7 @@ box `[35, 220, 1010, 1250]` (x 35..1045, y 220..1470). Nothing important at x > 
 
 How a spec marks a range: list it in the spec's `face` segments, which must cover the section end to end, for example
 `"face": [{"t0": 3.433, "t1": 4.928, "mode": "split", "z": 1.13}, {"t0": 4.928, "t1": 6.566, "mode": "screen"}]`.
-In make_v1.py, add the range to a SCREEN list the same way OUT and FULL ranges are listed in `face_plan`.
+If a generator script writes your specs, give it a SCREEN list next to its OUT and FULL ranges (the owner's generator for reel 95 did this; that script is not part of this kit).
 
 What a beat gets: every custom beat now receives `panel = {mode, box}` next to `props` (`box` is the current panel
 `[x, y, w, h]`: split [50, 240, 980, 590], out [50, 232, 980, 782], screen [35, 220, 1010, 1250]; null on a full face
@@ -243,5 +245,5 @@ the tall area like this:
   (stack: window top, action middle, payoff low) instead of a split-sized scene floating in the middle.
 - The bottom band 1340..1470 is the caption band: background, ground or floor only.
 - Keep the bottom right (x > 945, y > 1160) empty of anything important: no Clawd, no text, no buttons.
-- A beat built for the split box does not resize itself. Switching mid-beat means the beat reads `panel.box` (test:
-  /Volumes/Untitled/_reel_scratch/screen_mode/h94_rocket_screen.tsx, a scratch copy of reel 94's rocket).
+- A beat built for the split box does not resize itself. Switching mid-beat means the beat reads `panel.box` (for screen mode scenes
+  that do this, see the beats in `custom/94`).

@@ -1,0 +1,491 @@
+{
+ "name": "Parachute drop: the five land on installed, a gust takes them on missing out",
+ "description": "gd_ var1211 v3: Parachute drop: the five land on installed, a gust takes them on missing out (reels/95/gd_var/make_gd.py)",
+ "posterAt": 1.766,
+ "face": [
+  {
+   "t0": 0.0,
+   "t1": 0.928,
+   "mode": "split",
+   "z": 1.0
+  },
+  {
+   "t0": 0.928,
+   "t1": 2.762,
+   "mode": "screen",
+   "z": 1.0
+  },
+  {
+   "t0": 2.762,
+   "t1": 3.533,
+   "mode": "split",
+   "z": 1.0
+  }
+ ],
+ "captions": {
+  "mode": "list",
+  "list": [
+   [
+    -0.005,
+    "IF YOU'RE USING"
+   ],
+   [
+    0.395,
+    "*CLAUDE AND YOU"
+   ],
+   [
+    0.728,
+    "DON'T HAVE"
+   ],
+   [
+    0.928,
+    "THESE"
+   ],
+   [
+    1.062,
+    "*FIVE"
+   ],
+   [
+    1.295,
+    "*MCPS INSTALLED"
+   ],
+   [
+    2.228,
+    "YOU'RE"
+   ],
+   [
+    2.395,
+    "GENERALLY"
+   ],
+   [
+    2.762,
+    "*MISSING OUT"
+   ]
+  ],
+  "gaps": [
+   [
+    3.49,
+    4.533
+   ]
+  ],
+  "snap": true
+ },
+ "autoSfx": false,
+ "bed": false,
+ "sfx": [
+  [
+   0.728,
+   "pop-high",
+   0.585
+  ],
+  [
+   0.928,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   1.062,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.128,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.195,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.262,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.295,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.328,
+   "pop-chip-in",
+   0.854
+  ],
+  [
+   1.362,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.428,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.495,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.562,
+   "pluck-chip",
+   1.0
+  ],
+  [
+   1.828,
+   "clawd-land",
+   1.0
+  ],
+  [
+   1.858,
+   "success-soft",
+   1.0
+  ],
+  [
+   2.762,
+   "clawd-cloth",
+   1.0
+  ],
+  [
+   3.128,
+   "clawd-fall",
+   0.538
+  ],
+  [
+   3.212,
+   "clawd-poof",
+   1.0
+  ],
+  [
+   3.345,
+   "clawd-poof",
+   1.0
+  ],
+  [
+   3.478,
+   "clawd-poof",
+   1.0
+  ]
+ ],
+ "items": [
+  {
+   "type": "custom",
+   "name": "95/gd_sky",
+   "at": 0,
+   "until": 0.928,
+   "props": {
+    "card": [
+     50,
+     240,
+     980,
+     590
+    ],
+    "ground": 790,
+    "pad": {
+     "x": 540,
+     "w": 860
+    },
+    "clouds": [
+     [
+      260,
+      300,
+      220
+     ],
+     [
+      760,
+      360,
+      260
+     ]
+    ],
+    "actors": [
+     {
+      "id": "hero",
+      "u": 7,
+      "track": [
+       {
+        "t0": 0,
+        "t1": 0.728,
+        "kind": "hold",
+        "to": [
+         540,
+         790,
+         "card"
+        ],
+        "mood": "happy"
+       },
+       {
+        "t0": 0.728,
+        "t1": 1.028,
+        "kind": "hold",
+        "to": [
+         540,
+         790,
+         "card"
+        ],
+        "mood": "worried",
+        "emote": "question"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/gd_sky",
+   "at": 0.928,
+   "until": 2.762,
+   "props": {
+    "card": [
+     35,
+     220,
+     1010,
+     1250
+    ],
+    "ground": 1250,
+    "pad": {
+     "x": 540,
+     "w": 960
+    },
+    "clouds": [
+     [
+      250,
+      330,
+      300
+     ],
+     [
+      800,
+      420,
+      340
+     ],
+     [
+      500,
+      560,
+      260
+     ]
+    ],
+    "chutes": [
+     {
+      "uniform": "perplexity",
+      "x": 326,
+      "dropAt": 1.062,
+      "landAt": 1.768,
+      "badgeAt": 1.295,
+      "u": 7,
+      "topY": 520,
+      "cw": 160
+     },
+     {
+      "uniform": "playwright",
+      "x": 452,
+      "dropAt": 1.128,
+      "landAt": 1.798,
+      "badgeAt": 1.362,
+      "u": 7,
+      "topY": 520,
+      "cw": 160
+     },
+     {
+      "uniform": "firecrawl",
+      "x": 578,
+      "dropAt": 1.195,
+      "landAt": 1.828,
+      "badgeAt": 1.428,
+      "u": 7,
+      "topY": 520,
+      "cw": 160
+     },
+     {
+      "uniform": "hyperframes",
+      "x": 704,
+      "dropAt": 1.262,
+      "landAt": 1.858,
+      "badgeAt": 1.495,
+      "u": 7,
+      "topY": 520,
+      "cw": 160
+     },
+     {
+      "uniform": "chrome",
+      "x": 830,
+      "dropAt": 1.328,
+      "landAt": 1.888,
+      "badgeAt": 1.562,
+      "u": 7,
+      "topY": 520,
+      "cw": 160
+     }
+    ],
+    "actors": [
+     {
+      "id": "hero",
+      "u": 7.5,
+      "track": [
+       {
+        "t0": 0.928,
+        "t1": 1.828,
+        "kind": "hold",
+        "to": [
+         148,
+         1250,
+         "card"
+        ],
+        "mood": "wide",
+        "emote": "exclaim",
+        "dir": 1
+       },
+       {
+        "t0": 1.828,
+        "t1": 2.862,
+        "kind": "hold",
+        "to": [
+         148,
+         1250,
+         "card"
+        ],
+        "pose": "hooray"
+       }
+      ]
+     }
+    ]
+   },
+   "sfx": false
+  },
+  {
+   "type": "custom",
+   "name": "95/gd_sky",
+   "at": 2.762,
+   "until": 3.512,
+   "props": {
+    "card": [
+     50,
+     240,
+     980,
+     590
+    ],
+    "ground": 790,
+    "pad": {
+     "x": 540,
+     "w": 860
+    },
+    "clouds": [
+     [
+      260,
+      300,
+      220
+     ],
+     [
+      760,
+      360,
+      260
+     ]
+    ],
+    "chutes": [
+     {
+      "uniform": "perplexity",
+      "x": 330,
+      "dropAt": 0,
+      "landAt": 0.01,
+      "liftAt": 2.762,
+      "goneAt": 3.212,
+      "u": 5,
+      "topY": 480,
+      "cw": 120,
+      "drift": 60
+     },
+     {
+      "uniform": "playwright",
+      "x": 460,
+      "dropAt": 0,
+      "landAt": 0.01,
+      "liftAt": 2.828,
+      "goneAt": 3.278,
+      "u": 5,
+      "topY": 480,
+      "cw": 120,
+      "drift": 60
+     },
+     {
+      "uniform": "firecrawl",
+      "x": 590,
+      "dropAt": 0,
+      "landAt": 0.01,
+      "liftAt": 2.895,
+      "goneAt": 3.345,
+      "u": 5,
+      "topY": 480,
+      "cw": 120,
+      "drift": 60
+     },
+     {
+      "uniform": "hyperframes",
+      "x": 720,
+      "dropAt": 0,
+      "landAt": 0.01,
+      "liftAt": 2.962,
+      "goneAt": 3.412,
+      "u": 5,
+      "topY": 480,
+      "cw": 120,
+      "drift": 60
+     },
+     {
+      "uniform": "chrome",
+      "x": 850,
+      "dropAt": 0,
+      "landAt": 0.01,
+      "liftAt": 3.028,
+      "goneAt": 3.478,
+      "u": 5,
+      "topY": 480,
+      "cw": 120,
+      "drift": 60
+     }
+    ],
+    "actors": [
+     {
+      "id": "hero",
+      "u": 6,
+      "track": [
+       {
+        "t0": 2.762,
+        "t1": 3.128,
+        "kind": "hold",
+        "to": [
+         170,
+         790,
+         "card"
+        ],
+        "mood": "wide",
+        "emote": "sweat",
+        "dir": 1
+       },
+       {
+        "t0": 3.128,
+        "t1": 3.733,
+        "kind": "hold",
+        "to": [
+         170,
+         790,
+         "card"
+        ],
+        "pose": "facepalm",
+        "dir": 1
+       }
+      ]
+     }
+    ],
+    "gust": {
+     "at": 2.732,
+     "until": 3.733,
+     "y0": 300,
+     "y1": 700
+    }
+   },
+   "sfx": false
+  }
+ ]
+}

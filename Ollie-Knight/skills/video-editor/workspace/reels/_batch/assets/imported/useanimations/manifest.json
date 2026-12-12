@@ -1,0 +1,2457 @@
+{
+ "slug": "useanimations",
+ "source": "https://github.com/useAnimations/react-useanimations",
+ "licence": "MIT",
+ "commit": "f7af6f53f6f1a97486ad95756b281a34e9f7c670",
+ "credit": "2018-2026 useAnimations (https://useanimations.com)",
+ "lottie": [
+  {
+   "name": "activity",
+   "file": "lottie/activity.json",
+   "from": "icons/activity.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "alert_circle",
+   "file": "lottie/alert_circle.json",
+   "from": "icons/alertCircle.json",
+   "fr": 30,
+   "frames": 45,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "alert_octagon",
+   "file": "lottie/alert_octagon.json",
+   "from": "icons/alertOctagon.json",
+   "fr": 30,
+   "frames": 45,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "alert_triangle",
+   "file": "lottie/alert_triangle.json",
+   "from": "icons/alertTriangle.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "align_center",
+   "file": "lottie/align_center.json",
+   "from": "icons/alignCenter.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "align_justify",
+   "file": "lottie/align_justify.json",
+   "from": "icons/alignJustify.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "align_left",
+   "file": "lottie/align_left.json",
+   "from": "icons/alignLeft.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "align_right",
+   "file": "lottie/align_right.json",
+   "from": "icons/alignRight.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "anchor",
+   "file": "lottie/anchor.json",
+   "from": "icons/anchor.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "aperture",
+   "file": "lottie/aperture.json",
+   "from": "icons/aperture.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "archive",
+   "file": "lottie/archive.json",
+   "from": "icons/archive.json",
+   "fr": 30,
+   "frames": 5,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_down",
+   "file": "lottie/arrow_down.json",
+   "from": "icons/arrowDown.json",
+   "fr": 60,
+   "frames": 180,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_down_circle",
+   "file": "lottie/arrow_down_circle.json",
+   "from": "icons/arrowDownCircle.json",
+   "fr": 30,
+   "frames": 75,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_down_left",
+   "file": "lottie/arrow_down_left.json",
+   "from": "icons/arrowDownLeft.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_down_right",
+   "file": "lottie/arrow_down_right.json",
+   "from": "icons/arrowDownRight.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_left",
+   "file": "lottie/arrow_left.json",
+   "from": "icons/arrowLeft.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_left_circle",
+   "file": "lottie/arrow_left_circle.json",
+   "from": "icons/arrowLeftCircle.json",
+   "fr": 30,
+   "frames": 75,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_right",
+   "file": "lottie/arrow_right.json",
+   "from": "icons/arrowRight.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_right_circle",
+   "file": "lottie/arrow_right_circle.json",
+   "from": "icons/arrowRightCircle.json",
+   "fr": 30,
+   "frames": 75,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_up",
+   "file": "lottie/arrow_up.json",
+   "from": "icons/arrowUp.json",
+   "fr": 60,
+   "frames": 180,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_up_circle",
+   "file": "lottie/arrow_up_circle.json",
+   "from": "icons/arrowUpCircle.json",
+   "fr": 30,
+   "frames": 75,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_up_left",
+   "file": "lottie/arrow_up_left.json",
+   "from": "icons/arrowUpLeft.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "arrow_up_right",
+   "file": "lottie/arrow_up_right.json",
+   "from": "icons/arrowUpRight.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "at_sign",
+   "file": "lottie/at_sign.json",
+   "from": "icons/atSign.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "award",
+   "file": "lottie/award.json",
+   "from": "icons/award.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "bar_chart",
+   "file": "lottie/bar_chart.json",
+   "from": "icons/barChart.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "bar_chart2",
+   "file": "lottie/bar_chart2.json",
+   "from": "icons/barChart2.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "battery",
+   "file": "lottie/battery.json",
+   "from": "icons/battery.json",
+   "fr": 30,
+   "frames": 44,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "battery_charging",
+   "file": "lottie/battery_charging.json",
+   "from": "icons/batteryCharging.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "bold",
+   "file": "lottie/bold.json",
+   "from": "icons/bold.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "book",
+   "file": "lottie/book.json",
+   "from": "icons/book.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "book_open",
+   "file": "lottie/book_open.json",
+   "from": "icons/bookOpen.json",
+   "fr": 30,
+   "frames": 44,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "bookmark",
+   "file": "lottie/bookmark.json",
+   "from": "icons/bookmark.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "box",
+   "file": "lottie/box.json",
+   "from": "icons/box.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "briefcase",
+   "file": "lottie/briefcase.json",
+   "from": "icons/briefcase.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "calendar",
+   "file": "lottie/calendar.json",
+   "from": "icons/calendar.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "camera",
+   "file": "lottie/camera.json",
+   "from": "icons/camera.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "camera_off",
+   "file": "lottie/camera_off.json",
+   "from": "icons/cameraOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cast",
+   "file": "lottie/cast.json",
+   "from": "icons/cast.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "check",
+   "file": "lottie/check.json",
+   "from": "icons/check.json",
+   "fr": 30,
+   "frames": 44,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "check_box",
+   "file": "lottie/check_box.json",
+   "from": "icons/checkBox.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "check_circle",
+   "file": "lottie/check_circle.json",
+   "from": "icons/checkCircle.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "checkmark",
+   "file": "lottie/checkmark.json",
+   "from": "icons/checkmark.json",
+   "fr": 30,
+   "frames": 45,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevron_down",
+   "file": "lottie/chevron_down.json",
+   "from": "icons/chevronDown.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevron_left",
+   "file": "lottie/chevron_left.json",
+   "from": "icons/chevronLeft.json",
+   "fr": 29.9700012207031,
+   "frames": 30.0000012219251,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevron_right",
+   "file": "lottie/chevron_right.json",
+   "from": "icons/chevronRight.json",
+   "fr": 29.9700012207031,
+   "frames": 30.0000012219251,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevron_up",
+   "file": "lottie/chevron_up.json",
+   "from": "icons/chevronUp.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevrons_down",
+   "file": "lottie/chevrons_down.json",
+   "from": "icons/chevronsDown.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevrons_left",
+   "file": "lottie/chevrons_left.json",
+   "from": "icons/chevronsLeft.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevrons_right",
+   "file": "lottie/chevrons_right.json",
+   "from": "icons/chevronsRight.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "chevrons_up",
+   "file": "lottie/chevrons_up.json",
+   "from": "icons/chevronsUp.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "circle",
+   "file": "lottie/circle.json",
+   "from": "icons/circle.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "clipboard",
+   "file": "lottie/clipboard.json",
+   "from": "icons/clipboard.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "clock",
+   "file": "lottie/clock.json",
+   "from": "icons/clock.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cloud",
+   "file": "lottie/cloud.json",
+   "from": "icons/cloud.json",
+   "fr": 30,
+   "frames": 48,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cloud_drizzle",
+   "file": "lottie/cloud_drizzle.json",
+   "from": "icons/cloudDrizzle.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cloud_lightning",
+   "file": "lottie/cloud_lightning.json",
+   "from": "icons/cloudLightning.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cloud_off",
+   "file": "lottie/cloud_off.json",
+   "from": "icons/cloudOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cloud_rain",
+   "file": "lottie/cloud_rain.json",
+   "from": "icons/cloudRain.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cloud_snow",
+   "file": "lottie/cloud_snow.json",
+   "from": "icons/cloudSnow.json",
+   "fr": 30,
+   "frames": 44,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "code",
+   "file": "lottie/code.json",
+   "from": "icons/code.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "coffee",
+   "file": "lottie/coffee.json",
+   "from": "icons/coffee.json",
+   "fr": 30,
+   "frames": 44,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "columns",
+   "file": "lottie/columns.json",
+   "from": "icons/columns.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "command",
+   "file": "lottie/command.json",
+   "from": "icons/command.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "copy",
+   "file": "lottie/copy.json",
+   "from": "icons/copy.json",
+   "fr": 30,
+   "frames": 5,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_down_left",
+   "file": "lottie/corner_down_left.json",
+   "from": "icons/cornerDownLeft.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_down_right",
+   "file": "lottie/corner_down_right.json",
+   "from": "icons/cornerDownRight.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_left_down",
+   "file": "lottie/corner_left_down.json",
+   "from": "icons/cornerLeftDown.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_left_up",
+   "file": "lottie/corner_left_up.json",
+   "from": "icons/cornerLeftUp.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_right_down",
+   "file": "lottie/corner_right_down.json",
+   "from": "icons/cornerRightDown.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_right_up",
+   "file": "lottie/corner_right_up.json",
+   "from": "icons/cornerRightUp.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_up_left",
+   "file": "lottie/corner_up_left.json",
+   "from": "icons/cornerUpLeft.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "corner_up_right",
+   "file": "lottie/corner_up_right.json",
+   "from": "icons/cornerUpRight.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "cpu",
+   "file": "lottie/cpu.json",
+   "from": "icons/cpu.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "credit_card",
+   "file": "lottie/credit_card.json",
+   "from": "icons/creditCard.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "crop",
+   "file": "lottie/crop.json",
+   "from": "icons/crop.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "crosshair",
+   "file": "lottie/crosshair.json",
+   "from": "icons/crosshair.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "database",
+   "file": "lottie/database.json",
+   "from": "icons/database.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "delete",
+   "file": "lottie/delete.json",
+   "from": "icons/delete.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "disc",
+   "file": "lottie/disc.json",
+   "from": "icons/disc.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "divide",
+   "file": "lottie/divide.json",
+   "from": "icons/divide.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "divide_circle",
+   "file": "lottie/divide_circle.json",
+   "from": "icons/divideCircle.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "divide_square",
+   "file": "lottie/divide_square.json",
+   "from": "icons/divideSquare.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "dollar_sign",
+   "file": "lottie/dollar_sign.json",
+   "from": "icons/dollarSign.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "download",
+   "file": "lottie/download.json",
+   "from": "icons/download.json",
+   "fr": 30,
+   "frames": 120,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "download2",
+   "file": "lottie/download2.json",
+   "from": "icons/download2.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "download_cloud",
+   "file": "lottie/download_cloud.json",
+   "from": "icons/downloadCloud.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "droplet",
+   "file": "lottie/droplet.json",
+   "from": "icons/droplet.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "edit",
+   "file": "lottie/edit.json",
+   "from": "icons/edit.json",
+   "fr": 30,
+   "frames": 60,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "edit2",
+   "file": "lottie/edit2.json",
+   "from": "icons/edit2.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "edit3",
+   "file": "lottie/edit3.json",
+   "from": "icons/edit3.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "explore",
+   "file": "lottie/explore.json",
+   "from": "icons/explore.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "external_link",
+   "file": "lottie/external_link.json",
+   "from": "icons/externalLink.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "fast_forward",
+   "file": "lottie/fast_forward.json",
+   "from": "icons/fastForward.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "file",
+   "file": "lottie/file.json",
+   "from": "icons/file.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "file_minus",
+   "file": "lottie/file_minus.json",
+   "from": "icons/fileMinus.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "file_plus",
+   "file": "lottie/file_plus.json",
+   "from": "icons/filePlus.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "file_text",
+   "file": "lottie/file_text.json",
+   "from": "icons/fileText.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "film",
+   "file": "lottie/film.json",
+   "from": "icons/film.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "filter",
+   "file": "lottie/filter.json",
+   "from": "icons/filter.json",
+   "fr": 30,
+   "frames": 60,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "flag",
+   "file": "lottie/flag.json",
+   "from": "icons/flag.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "folder",
+   "file": "lottie/folder.json",
+   "from": "icons/folder.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "folder_minus",
+   "file": "lottie/folder_minus.json",
+   "from": "icons/folderMinus.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "folder_plus",
+   "file": "lottie/folder_plus.json",
+   "from": "icons/folderPlus.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "frown",
+   "file": "lottie/frown.json",
+   "from": "icons/frown.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "gift",
+   "file": "lottie/gift.json",
+   "from": "icons/gift.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "git_branch",
+   "file": "lottie/git_branch.json",
+   "from": "icons/gitBranch.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "git_commit",
+   "file": "lottie/git_commit.json",
+   "from": "icons/gitCommit.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "git_merge",
+   "file": "lottie/git_merge.json",
+   "from": "icons/gitMerge.json",
+   "fr": 30,
+   "frames": 44,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "git_pull_request",
+   "file": "lottie/git_pull_request.json",
+   "from": "icons/gitPullRequest.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "globe",
+   "file": "lottie/globe.json",
+   "from": "icons/globe.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "grid",
+   "file": "lottie/grid.json",
+   "from": "icons/grid.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "hard_drive",
+   "file": "lottie/hard_drive.json",
+   "from": "icons/hardDrive.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "hash",
+   "file": "lottie/hash.json",
+   "from": "icons/hash.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "headphones",
+   "file": "lottie/headphones.json",
+   "from": "icons/headphones.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "heart",
+   "file": "lottie/heart.json",
+   "from": "icons/heart.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "heart2",
+   "file": "lottie/heart2.json",
+   "from": "icons/heart2.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "help",
+   "file": "lottie/help.json",
+   "from": "icons/help.json",
+   "fr": 30,
+   "frames": 45,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "hexagon",
+   "file": "lottie/hexagon.json",
+   "from": "icons/hexagon.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "home",
+   "file": "lottie/home.json",
+   "from": "icons/home.json",
+   "fr": 60,
+   "frames": 31,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "image",
+   "file": "lottie/image.json",
+   "from": "icons/image.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "inbox",
+   "file": "lottie/inbox.json",
+   "from": "icons/inbox.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "infinity",
+   "file": "lottie/infinity.json",
+   "from": "icons/infinity.json",
+   "fr": 30,
+   "frames": 120,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "info",
+   "file": "lottie/info.json",
+   "from": "icons/info.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "italic",
+   "file": "lottie/italic.json",
+   "from": "icons/italic.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "key",
+   "file": "lottie/key.json",
+   "from": "icons/key.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "layers",
+   "file": "lottie/layers.json",
+   "from": "icons/layers.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "layout",
+   "file": "lottie/layout.json",
+   "from": "icons/layout.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "life_buoy",
+   "file": "lottie/life_buoy.json",
+   "from": "icons/lifeBuoy.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "link",
+   "file": "lottie/link.json",
+   "from": "icons/link.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "link2",
+   "file": "lottie/link2.json",
+   "from": "icons/link2.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "list",
+   "file": "lottie/list.json",
+   "from": "icons/list.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "loading",
+   "file": "lottie/loading.json",
+   "from": "icons/loading.json",
+   "fr": 30,
+   "frames": 150,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "loading2",
+   "file": "lottie/loading2.json",
+   "from": "icons/loading2.json",
+   "fr": 30,
+   "frames": 46,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "loading3",
+   "file": "lottie/loading3.json",
+   "from": "icons/loading3.json",
+   "fr": 24.0010070800781,
+   "frames": 48.0000141595663,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "loading4",
+   "file": "lottie/loading4.json",
+   "from": "icons/loading4.json",
+   "fr": 25,
+   "frames": 72,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "lock",
+   "file": "lottie/lock.json",
+   "from": "icons/lock.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "log_in",
+   "file": "lottie/log_in.json",
+   "from": "icons/logIn.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "log_out",
+   "file": "lottie/log_out.json",
+   "from": "icons/logOut.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "mail",
+   "file": "lottie/mail.json",
+   "from": "icons/mail.json",
+   "fr": 30,
+   "frames": 20,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "map",
+   "file": "lottie/map.json",
+   "from": "icons/map.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "map_pin",
+   "file": "lottie/map_pin.json",
+   "from": "icons/mapPin.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "maximize2",
+   "file": "lottie/maximize2.json",
+   "from": "icons/maximize2.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "maximize_minimize",
+   "file": "lottie/maximize_minimize.json",
+   "from": "icons/maximizeMinimize.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "maximize_minimize2",
+   "file": "lottie/maximize_minimize2.json",
+   "from": "icons/maximizeMinimize2.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "meh",
+   "file": "lottie/meh.json",
+   "from": "icons/meh.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "menu",
+   "file": "lottie/menu.json",
+   "from": "icons/menu.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "menu2",
+   "file": "lottie/menu2.json",
+   "from": "icons/menu2.json",
+   "fr": 30,
+   "frames": 60,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "menu3",
+   "file": "lottie/menu3.json",
+   "from": "icons/menu3.json",
+   "fr": 30,
+   "frames": 45,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "menu4",
+   "file": "lottie/menu4.json",
+   "from": "icons/menu4.json",
+   "fr": 30,
+   "frames": 21,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "message_circle",
+   "file": "lottie/message_circle.json",
+   "from": "icons/messageCircle.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "message_square",
+   "file": "lottie/message_square.json",
+   "from": "icons/messageSquare.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "mic_off",
+   "file": "lottie/mic_off.json",
+   "from": "icons/micOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "microphone",
+   "file": "lottie/microphone.json",
+   "from": "icons/microphone.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "microphone2",
+   "file": "lottie/microphone2.json",
+   "from": "icons/microphone2.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "minimize2",
+   "file": "lottie/minimize2.json",
+   "from": "icons/minimize2.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "minus",
+   "file": "lottie/minus.json",
+   "from": "icons/minus.json",
+   "fr": 30,
+   "frames": 32,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "minus_circle",
+   "file": "lottie/minus_circle.json",
+   "from": "icons/minusCircle.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "minus_square",
+   "file": "lottie/minus_square.json",
+   "from": "icons/minusSquare.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "monitor",
+   "file": "lottie/monitor.json",
+   "from": "icons/monitor.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "moon",
+   "file": "lottie/moon.json",
+   "from": "icons/moon.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "more_horizontal",
+   "file": "lottie/more_horizontal.json",
+   "from": "icons/moreHorizontal.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "more_vertical",
+   "file": "lottie/more_vertical.json",
+   "from": "icons/moreVertical.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "mouse_pointer",
+   "file": "lottie/mouse_pointer.json",
+   "from": "icons/mousePointer.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "move",
+   "file": "lottie/move.json",
+   "from": "icons/move.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "music",
+   "file": "lottie/music.json",
+   "from": "icons/music.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "navigation",
+   "file": "lottie/navigation.json",
+   "from": "icons/navigation.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "navigation2",
+   "file": "lottie/navigation2.json",
+   "from": "icons/navigation2.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "notification",
+   "file": "lottie/notification.json",
+   "from": "icons/notification.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "notification2",
+   "file": "lottie/notification2.json",
+   "from": "icons/notification2.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "notification3",
+   "file": "lottie/notification3.json",
+   "from": "icons/notification3.json",
+   "fr": 29.9700012207031,
+   "frames": 60.0000024438501,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "notification4",
+   "file": "lottie/notification4.json",
+   "from": "icons/notification4.json",
+   "fr": 29.9700012207031,
+   "frames": 60.0000024438501,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "octagon",
+   "file": "lottie/octagon.json",
+   "from": "icons/octagon.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "paperclip",
+   "file": "lottie/paperclip.json",
+   "from": "icons/paperclip.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "pen_tool",
+   "file": "lottie/pen_tool.json",
+   "from": "icons/penTool.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "percent",
+   "file": "lottie/percent.json",
+   "from": "icons/percent.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone",
+   "file": "lottie/phone.json",
+   "from": "icons/phone.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone_call",
+   "file": "lottie/phone_call.json",
+   "from": "icons/phoneCall.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone_forwarded",
+   "file": "lottie/phone_forwarded.json",
+   "from": "icons/phoneForwarded.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone_incoming",
+   "file": "lottie/phone_incoming.json",
+   "from": "icons/phoneIncoming.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone_missed",
+   "file": "lottie/phone_missed.json",
+   "from": "icons/phoneMissed.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone_off",
+   "file": "lottie/phone_off.json",
+   "from": "icons/phoneOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "phone_outgoing",
+   "file": "lottie/phone_outgoing.json",
+   "from": "icons/phoneOutgoing.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "pie_chart",
+   "file": "lottie/pie_chart.json",
+   "from": "icons/pieChart.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "play_pause",
+   "file": "lottie/play_pause.json",
+   "from": "icons/playPause.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "play_pause_circle",
+   "file": "lottie/play_pause_circle.json",
+   "from": "icons/playPauseCircle.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "plus_circle",
+   "file": "lottie/plus_circle.json",
+   "from": "icons/plusCircle.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "plus_square",
+   "file": "lottie/plus_square.json",
+   "from": "icons/plusSquare.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "plus_to_x",
+   "file": "lottie/plus_to_x.json",
+   "from": "icons/plusToX.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "power",
+   "file": "lottie/power.json",
+   "from": "icons/power.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "printer",
+   "file": "lottie/printer.json",
+   "from": "icons/printer.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "radio",
+   "file": "lottie/radio.json",
+   "from": "icons/radio.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "radio_button",
+   "file": "lottie/radio_button.json",
+   "from": "icons/radioButton.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "refresh",
+   "file": "lottie/refresh.json",
+   "from": "icons/refresh.json",
+   "fr": 30,
+   "frames": 60,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "refresh2",
+   "file": "lottie/refresh2.json",
+   "from": "icons/refresh2.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "refresh_ccw",
+   "file": "lottie/refresh_ccw.json",
+   "from": "icons/refreshCcw.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "repeat",
+   "file": "lottie/repeat.json",
+   "from": "icons/repeat.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "rewind",
+   "file": "lottie/rewind.json",
+   "from": "icons/rewind.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "rotate_ccw",
+   "file": "lottie/rotate_ccw.json",
+   "from": "icons/rotateCcw.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "rotate_cw",
+   "file": "lottie/rotate_cw.json",
+   "from": "icons/rotateCw.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "rss",
+   "file": "lottie/rss.json",
+   "from": "icons/rss.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "save",
+   "file": "lottie/save.json",
+   "from": "icons/save.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "scissors",
+   "file": "lottie/scissors.json",
+   "from": "icons/scissors.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "scroll_down",
+   "file": "lottie/scroll_down.json",
+   "from": "icons/scrollDown.json",
+   "fr": 30,
+   "frames": 90,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "search_to_x",
+   "file": "lottie/search_to_x.json",
+   "from": "icons/searchToX.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "send",
+   "file": "lottie/send.json",
+   "from": "icons/send.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "server",
+   "file": "lottie/server.json",
+   "from": "icons/server.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "settings",
+   "file": "lottie/settings.json",
+   "from": "icons/settings.json",
+   "fr": 30,
+   "frames": 50,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "settings2",
+   "file": "lottie/settings2.json",
+   "from": "icons/settings2.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "share",
+   "file": "lottie/share.json",
+   "from": "icons/share.json",
+   "fr": 30,
+   "frames": 75,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "shield",
+   "file": "lottie/shield.json",
+   "from": "icons/shield.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "shield_off",
+   "file": "lottie/shield_off.json",
+   "from": "icons/shieldOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "shopping_bag",
+   "file": "lottie/shopping_bag.json",
+   "from": "icons/shoppingBag.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "shopping_cart",
+   "file": "lottie/shopping_cart.json",
+   "from": "icons/shoppingCart.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "shuffle",
+   "file": "lottie/shuffle.json",
+   "from": "icons/shuffle.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "sidebar",
+   "file": "lottie/sidebar.json",
+   "from": "icons/sidebar.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "skip_back",
+   "file": "lottie/skip_back.json",
+   "from": "icons/skipBack.json",
+   "fr": 30,
+   "frames": 60,
+   "w": 24,
+   "h": 24
+  },
+  {
+   "name": "skip_forward",
+   "file": "lottie/skip_forward.json",
+   "from": "icons/skipForward.json",
+   "fr": 30,
+   "frames": 60,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "slash",
+   "file": "lottie/slash.json",
+   "from": "icons/slash.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "smartphone",
+   "file": "lottie/smartphone.json",
+   "from": "icons/smartphone.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "smile",
+   "file": "lottie/smile.json",
+   "from": "icons/smile.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "speaker",
+   "file": "lottie/speaker.json",
+   "from": "icons/speaker.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "square",
+   "file": "lottie/square.json",
+   "from": "icons/square.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "star",
+   "file": "lottie/star.json",
+   "from": "icons/star.json",
+   "fr": 30,
+   "frames": 10,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "stop_circle",
+   "file": "lottie/stop_circle.json",
+   "from": "icons/stopCircle.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "sun",
+   "file": "lottie/sun.json",
+   "from": "icons/sun.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "sunrise",
+   "file": "lottie/sunrise.json",
+   "from": "icons/sunrise.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "sunset",
+   "file": "lottie/sunset.json",
+   "from": "icons/sunset.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "table",
+   "file": "lottie/table.json",
+   "from": "icons/table.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "tablet",
+   "file": "lottie/tablet.json",
+   "from": "icons/tablet.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "tag",
+   "file": "lottie/tag.json",
+   "from": "icons/tag.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "target",
+   "file": "lottie/target.json",
+   "from": "icons/target.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "terminal",
+   "file": "lottie/terminal.json",
+   "from": "icons/terminal.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "thermometer",
+   "file": "lottie/thermometer.json",
+   "from": "icons/thermometer.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "thumb_up",
+   "file": "lottie/thumb_up.json",
+   "from": "icons/thumbUp.json",
+   "fr": 30,
+   "frames": 22,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "thumbs_down",
+   "file": "lottie/thumbs_down.json",
+   "from": "icons/thumbsDown.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "toggle",
+   "file": "lottie/toggle.json",
+   "from": "icons/toggle.json",
+   "fr": 30,
+   "frames": 15,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "tool",
+   "file": "lottie/tool.json",
+   "from": "icons/tool.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "trash",
+   "file": "lottie/trash.json",
+   "from": "icons/trash.json",
+   "fr": 30,
+   "frames": 5,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "trash2",
+   "file": "lottie/trash2.json",
+   "from": "icons/trash2.json",
+   "fr": 30,
+   "frames": 5,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "trending_down",
+   "file": "lottie/trending_down.json",
+   "from": "icons/trendingDown.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "trending_up",
+   "file": "lottie/trending_up.json",
+   "from": "icons/trendingUp.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "triangle",
+   "file": "lottie/triangle.json",
+   "from": "icons/triangle.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "truck",
+   "file": "lottie/truck.json",
+   "from": "icons/truck.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "tv",
+   "file": "lottie/tv.json",
+   "from": "icons/tv.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "type",
+   "file": "lottie/type.json",
+   "from": "icons/type.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "umbrella",
+   "file": "lottie/umbrella.json",
+   "from": "icons/umbrella.json",
+   "fr": 30,
+   "frames": 36,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "underline",
+   "file": "lottie/underline.json",
+   "from": "icons/underline.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "upload",
+   "file": "lottie/upload.json",
+   "from": "icons/upload.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "upload_cloud",
+   "file": "lottie/upload_cloud.json",
+   "from": "icons/uploadCloud.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "user",
+   "file": "lottie/user.json",
+   "from": "icons/user.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "user_check",
+   "file": "lottie/user_check.json",
+   "from": "icons/userCheck.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "user_minus",
+   "file": "lottie/user_minus.json",
+   "from": "icons/userMinus.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "user_plus",
+   "file": "lottie/user_plus.json",
+   "from": "icons/userPlus.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "user_x",
+   "file": "lottie/user_x.json",
+   "from": "icons/userX.json",
+   "fr": 30,
+   "frames": 8,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "users",
+   "file": "lottie/users.json",
+   "from": "icons/users.json",
+   "fr": 30,
+   "frames": 38,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "video",
+   "file": "lottie/video.json",
+   "from": "icons/video.json",
+   "fr": 30,
+   "frames": 16,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "video2",
+   "file": "lottie/video2.json",
+   "from": "icons/video2.json",
+   "fr": 30,
+   "frames": 16,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "video_off",
+   "file": "lottie/video_off.json",
+   "from": "icons/videoOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "visibility",
+   "file": "lottie/visibility.json",
+   "from": "icons/visibility.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "visibility2",
+   "file": "lottie/visibility2.json",
+   "from": "icons/visibility2.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "visibility3",
+   "file": "lottie/visibility3.json",
+   "from": "icons/visibility3.json",
+   "fr": 29.9700012207031,
+   "frames": 17.0000006924242,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "voicemail",
+   "file": "lottie/voicemail.json",
+   "from": "icons/voicemail.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "volume",
+   "file": "lottie/volume.json",
+   "from": "icons/volume.json",
+   "fr": 30,
+   "frames": 30,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "watch",
+   "file": "lottie/watch.json",
+   "from": "icons/watch.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "wifi",
+   "file": "lottie/wifi.json",
+   "from": "icons/wifi.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "wifi_off",
+   "file": "lottie/wifi_off.json",
+   "from": "icons/wifiOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "wind",
+   "file": "lottie/wind.json",
+   "from": "icons/wind.json",
+   "fr": 30,
+   "frames": 40,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "x_octagon",
+   "file": "lottie/x_octagon.json",
+   "from": "icons/xOctagon.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "x_square",
+   "file": "lottie/x_square.json",
+   "from": "icons/xSquare.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "zap",
+   "file": "lottie/zap.json",
+   "from": "icons/zap.json",
+   "fr": 30,
+   "frames": 34,
+   "w": 32,
+   "h": 32
+  },
+  {
+   "name": "zap_off",
+   "file": "lottie/zap_off.json",
+   "from": "icons/zapOff.json",
+   "fr": 30,
+   "frames": 25,
+   "w": 32,
+   "h": 32
+  }
+ ]
+}

@@ -1,14 +1,19 @@
 # Pipeline reference (part of the video-editor skill, v3 2026-12-03)
 
-`../SKILL.md` has the run; `_batch/showcase/EDITING-STANDARD.md` has the standard. This file has the detail. Where they disagree,
-the standard wins, then SKILL.md. The previous version of this file (with stale rules from before 2026-11-22) is
-`pipeline.md.bak-1203b`.
+`../SKILL.md` has the run; `EDITING-STANDARD.md` (also at `ROOT/reels/_batch/showcase/EDITING-STANDARD.md`) has the standard. This
+file has the detail. Where they disagree, the standard wins, then SKILL.md.
+
+ROOT is the folder that holds `reels/` (your copy of the skill's `workspace/`). Every command runs from `ROOT/reels/_batch`,
+written `_batch` below; the editor app is `ROOT/ai-video-editor/app`, written `app`. Machine setup: `first-run.md`.
+The pipeline has two halves. The cut and the styled build (this file) need the editor server. The animated sections are
+drawn by the Remotion kit in `_batch/v5` (`V5-STANDARD.md`), which reads the cut through `v5/tools/prep.py`.
 
 ## Scripts in order
 
 | Step | Command | Writes |
 |---|---|---|
-| Transcribe a card clip | `python3 work/_remake/txnew1203.py C1242 ...` | `tx/<CLIP>.json` (card seconds, word times) |
+| Bring any video in | `python3 adopt.py <video> --kw WORD --title "..."` | a `takes.json` entry, `tx/<CLIP>.json`, a draft plan (`first-run.md` step 5) |
+| Transcribe a card clip | `REEL_CARD=<clip folder> python3 work/_remake/txnew1203.py <CLIP> ...` | `tx/<CLIP>.json` (card seconds, word times) |
 | Merge a plan | `python3 work/_remake/merge_plan.py NN` | takes.json, beats.py, scenes.py, style_copy.py, thumbs/scenes.py |
 | Ingest | `./ingest.sh NN` | graded 1.14x take in the editor project, editor transcript |
 | First cut | `python3 build.py NN` (retake.py inside) | `work/NN/edl.json`, `cuts.json`, `retakes.json` |
@@ -22,6 +27,9 @@ the standard wins, then SKILL.md. The previous version of this file (with stale 
 | Cover on, deliver | `zsh ./cover_styled.sh NN < /dev/null` | Desktop copy, Drive, `out/delivered/NN/` |
 | Cut check | `CUT_MODEL=medium.en python3 work/_remake/agents/lead/cutaudio.py NN` | words of the delivered reel against the script |
 | Look at frames | `node style_preview.mjs NN out.jpg <sec> ...` | stills without a render |
+| Kit inputs | `cd v5 && python3 tools/prep.py NN` (phone footage: then `python3 tools/prep_phone.py NN`) | `v5/public/reels/NN/` face plate, voice, words, scenes, meta |
+| Animated sections | `V5-STANDARD.md` section 3 | `v5/reels/NN/sections/`, clips in `brand/anim_variants/NN/` |
+| Join and check | `python3 out/v5_versions/_work/assemble.py NN K`, `python3 out/v5_versions/_work/qa.py NN K` | `out/v5_versions/NN/reel-NN-v5-K.mp4` |
 
 Time bases: TUNE `keep`/`cut` are in take seconds after the 1.14x speed-up; card time = a + take x 1.14; delivered reels carry
 0.1 s of cover in front.
@@ -37,6 +45,9 @@ Time bases: TUNE `keep`/`cut` are in take seconds after the 1.14x speed-up; card
 - **`showcase/provenance.py`** and **`showcase/slop_review.py`**: EDITING-STANDARD.md section 9.
 
 ## Brand styles
+
+With a brand set up (`ROOT/brand.config.json`, `setup.mjs`) the looks are `custom` and `custom2` from `brand_styles.json`, built on
+style `a` (light) or `b` (dark) with your colours and fonts. The two house looks below are what they are built from.
 
 Rotate `a` and `b` reel by reel (`takes.json` `style`; a new reel takes the letter the previous one did not have).
 
@@ -63,7 +74,7 @@ showcase (top panel, seam at 1000, him below), caption (face full frame, no fade
 
 ## Animations: the library, the planner, the importer
 
-> **Off for every reel from 92 (Ollie, 2026-12-04: no AI slop animations).** New reels set `TUNE[NN]["anims"] = False`. This section is kept for older reels and for someone else's copy of the skill; do not turn the planner back on for Ollie's reels unless he asks.
+> **Off for every reel animated with the v5 kit (Ollie, 2026-12-04: no AI slop animations).** New reels go in the "anims off" list near the end of `fixes.py`. This section is kept for reels that use the older planner; do not turn it on unless the user asks.
 
 Every styled reel gets motion graphics placed from what is said, so something new moves on screen every 2 to 3 seconds. It runs inside `./render_styled.sh NN` by default; call the planner by hand only to fix a reel. Full rules: `_batch/anims/CONTRACT.md`.
 
@@ -115,7 +126,7 @@ python3 anims/import.py file.json --licence "Lottie Simple License" --source htt
 - **What it writes:** assets to `assets/imported/<slug>/`, one working pack template per kind (`lottie`, `svg`, `css_effect`, `css_component`, with an enum param that picks the item) to `anims/imported/<slug>/`, a credit in `anims/imported/CREDITS.md` and `credits.json`, and previews in `work/_anim/importer/previews/`. Logos are skipped by name. Nothing from the source is executed.
 - **`_todo_<name>.py` stubs** are GSAP, HTML, React or Remotion snippets that need porting by hand. The registry skips them and their `render()` refuses. To use one: write a real template from it per "Adding one by hand" below (keep its `source`, `licence` and `credit`), and save it without the `_todo_` prefix in `anims/<category>/`. Leave the stub where it is as the record.
 - **Promoting a pack to live.** The registry discovers `anims/imported/<slug>/*.py` on its own (core folders first, so a core id always wins). A reviewed pack is live as soon as `python3 anims/registry.py --check` lists its `imp_` id; no copy is needed. Run both previews before a reel uses it. To withdraw a pack, delete it or rename the file or folder with a leading underscore. Do not copy a pack template into `anims/<category>/` as it stands: the registry rejects an `imp_` id outside `anims/imported/` and the id would clash. Only copy one into a core folder if you rename its id without the `imp_` prefix.
-- Ranked safe sources (HyperFrames registry first) are in `ROOT/.swarm/2026-11-18-editor-animations/units/sources.json`.
+- Sources already reviewed are credited in `anims/imported/CREDITS.md`; start there before importing something new.
 
 ### Adding one by hand (original templates)
 1. Copy the nearest reference: `text/slam_word.py`, `data/counter.py` or `shapes/circle_draw.py`.
@@ -130,19 +141,19 @@ The planner picks up a new template by itself from the registry; no list needs e
 ### Imported 2026-11-20
 Library now **90 templates, 11 transitions**. GitHub search bar: 5,000+ stars, licence checked with `gh api`.
 - **heygen-com/hyperframes** (87k stars, Apache-2.0), `registry/blocks` transitions: imported as pack `hyperframes_tx` (24 `_todo_` stubs, credited in `anims/imported/CREDITS.md`). Four ported by hand into `anims/camera/` (transition, region full, two catalogue sounds each, source and credit kept, no WebGL): `scribble_cover` (from hw-scribble-transition), `iris_ring` (sdf-iris shader, rebuilt as an SVG mask with glow rings), `noise_dissolve` (domain-warp-dissolve shader, rebuilt as an SVG turbulence threshold), `grid_ripple` (transitions-grid). Previews in `work/_anim/preview/<id>-a|b.jpg`.
-- **Sounds: none added.** No GitHub sound pack passed: the HyperFrames sfx are Pixabay Content License, the huashu-design (30k, MIT) sfx are ElevenLabs generated. To add a sound later: file plus licence under `app/library/sfx/<pack>/`, a manifest row, then `uv run python -m vedit.soundlib_build --no-proc` (the pack folder must be in its `kenney`/`opengameart` list).
+- **Sounds: none added.** No GitHub sound pack passed: the HyperFrames sfx are Pixabay Content License, the huashu-design (30k, MIT) sfx are ElevenLabs generated. To add a sound later (needs the editor app and its library, see the README): file plus licence under `app/library/sfx/<pack>/`, a manifest row, then `cd ROOT/ai-video-editor/app/pipeline && uv run python -m vedit.soundlib_build --no-proc` (the pack folder must be in its `kenney`/`opengameart` list).
 - Refused or skipped: animate.css (Hippocratic), react-bits and canvas-ui (Commons Clause or unclear), lemo-opuscar (mixed, includes CC BY-NC), gl-transitions (2.2k stars, already in the editor catalogue), loaders.css, tsparticles, canvas-confetti, mojs, rough-notation, vanta, shader-effects-inc/shaders (WebGPU), xterm.js (a showcase candidate, not vendored).
 
 ### Imported 2026-11-21
-GitHub search (gh api stars and licences, 35 repos checked). Adopted: **GSAP 3.14.2 bonus plugins** (SplitText, ScrambleText, DrawSVG, MorphSVG, CustomEase, CustomWiggle, MotionPath, Physics2D; standard no-charge licence) in `_batch/assets/js/gsap-plugins/`; **uisfx** (romainsimon/uisfx, 951 stars, audio CC0) themes soft, glass, minimal, cinematic as `app/library/sfx/uisfx/` (312 sounds, ids `ux-<theme>-<name>`); `showcase/pro.js` built on them. Shortlisted, not yet vendored: getopenscreen/openscreen (MIT, Screen Studio style auto zoom maths), magicuidesign/magicui (MIT, Safari and iPhone frames), shadcn-ui/ui (MIT, real app screens), paper-design/shaders (Apache-2.0, grain gradients), barvian/number-flow (MIT, rolling counters), steveruizok/perfect-freehand (MIT, hand drawn marks). Rejected: animate-ui (Commons Clause), Bibata/apple cursors (GPL), Cap (AGPL), tldraw (custom), LUT packs (none well rated).
+GitHub search (gh api stars and licences, 35 repos checked). Adopted: **GSAP 3.14.2 bonus plugins** (SplitText, ScrambleText, DrawSVG, MorphSVG, CustomEase, CustomWiggle, MotionPath, Physics2D; standard no-charge licence) in `_batch/assets/js/gsap-plugins/` (not kept in the repo: `bash assets/js/fetch_gsap_plugins.sh` or `./doctor.sh --fix` downloads them); **uisfx** (romainsimon/uisfx, 951 stars, audio CC0) themes soft, glass, minimal, cinematic as `app/library/sfx/uisfx/` (312 sounds, ids `ux-<theme>-<name>`); `showcase/pro.js` built on them. Shortlisted, not yet vendored: getopenscreen/openscreen (MIT, Screen Studio style auto zoom maths), magicuidesign/magicui (MIT, Safari and iPhone frames), shadcn-ui/ui (MIT, real app screens), paper-design/shaders (Apache-2.0, grain gradients), barvian/number-flow (MIT, rolling counters), steveruizok/perfect-freehand (MIT, hand drawn marks). Rejected: animate-ui (Commons Clause), Bibata/apple cursors (GPL), Cap (AGPL), tldraw (custom), LUT packs (none well rated).
 
 ### Running many reels (learned 2026-11-24 and 25)
-- **Python (2026-11-26):** Homebrew's `python3` is 3.15 with no numpy. `_batch/bin/python3` points at 3.14 and `rollout2.sh` puts it first on PATH; `thumb.py` re-runs itself under 3.14. Run pipeline scripts with `PATH=$PWD/bin:$PATH` from `_batch`.
-- **Queue:** `work/_remake/rollout2.sh` reads `work/_remake/rollout.queue` (a reel number, or `pNN` to prepare a new reel: build, half word check, `--build-only`, `words.py`) and logs to `rollout.log`; finished items go in `rollout.done` (delete a line to redo it), and `rollout.stop` ends it when the queue is empty. Start it with `screen -dmS rollout zsh -c "cd _batch && zsh work/_remake/rollout2.sh >> work/_remake/rollout.log 2>&1"`. Never under launchd: it cannot write to the Desktop there (TCC), so delivery hangs, and its PATH finds the wrong Python.
-- **Watchdog:** `work/_remake/watchdog.sh` (screen `watchdog`) restarts the editor server (`launchctl kickstart -k gui/$UID/com.ainable.vedit.server`) when a render job makes no progress for 30 min, and clears old project renders and caches when free disk drops under 5 GB. The half word check runs under a 15 min alarm (it can deadlock inside the speech model).
+- **Python:** the system `python3` may have no numpy. The pipeline's own Python is `_batch/.venv-upgrade` (made by `./doctor.sh --fix`); `env.sh` and `rollout2.sh` put it first on PATH and `thumb.py` re-runs itself under it. To run a script by hand with it: `PATH=$PWD/.venv-upgrade/bin:$PATH python3 <script>` from `_batch`.
+- **Queue:** `work/_remake/rollout2.sh` reads `work/_remake/rollout.queue` (a reel number, or `pNN` to prepare a new reel: build, half word check, `--build-only`, `words.py`) and logs to `rollout.log`; finished items go in `rollout.done` (delete a line to redo it), and `rollout.stop` ends it when the queue is empty. The queue file is made on first run (one reel number per line). Start it with `screen -dmS rollout zsh -c "cd ROOT/reels/_batch && zsh work/_remake/rollout2.sh >> work/_remake/rollout.log 2>&1"`. Never under launchd: it cannot write to the Desktop there (TCC), so delivery hangs, and its PATH finds the wrong Python.
+- **Watchdog:** `work/_remake/watchdog.sh` (screen `watchdog`) restarts the editor server (through `./doctor.sh --start`, or `launchctl kickstart` when `VEDIT_LAUNCHD_LABEL` names your own launchd service) when a render job makes no progress for 30 min, and clears old project renders and caches when free disk drops under 5 GB. The half word check runs under a 15 min alarm (it can deadlock inside the speech model).
 - **Closing scene with spoken lines before "comment":** those lines use the caption scene's spots, so when his face or hands sit under them give the reel BOTH `TUNE[NN]["geo"]["caption"] = {"hair": 760, "matte": True, "cap_try": range(300, 561, 20)}` and `TUNE[NN]["geo"]["cta"] = {"hair": 640, "matte": True, "above": True, "block_try": range(1300, 229, -10)}`. Caption and cta faces may now sit lower than the take allows (the wall is smeared up; `stylelib.skin_frames` measures the same picture).
 - **Captions:** check every reel's pages for "claw", "clawed", "cloud" heard for Claude, and fix them in `style_copy.FIXES[NN]`.
-- One agent at a time builds a new reel's showcases (Ollie: no parallel agents); repos are cloned into `_batch/work/_remake/repos/`.
+- One agent at a time builds a new reel's showcases (Ollie: no parallel agents); repos are cloned into `_batch/work/_remake/repos/` (made when needed).
 
 ## Switches (all on by default)
 
@@ -150,7 +161,7 @@ GitHub search (gh api stars and licences, 35 repos checked). Adopted: **GSAP 3.1
 |---|---|
 | Retake catcher | `TUNE[N]["retake"]=False`. Restore one cut with `TUNE[N]["keep"]=[(x, y)]`. Hand cuts go in `TUNE[N]["cut"]` (take seconds) |
 | Voice clean-up (DeepFilterNet) | `REEL_DENOISE=0` |
-| Smart caption pill | see `references/pipeline.md` |
+| Smart caption pill | `TUNE[N]["smart_pill"]=False` |
 | Punch-in | `TUNE[N]["punch"]=False` |
 | B-roll | `TUNE[N]["broll"]=False` |
 | Offline fonts | `REEL_REMOTE_FONTS=1` brings back Google Fonts |
@@ -188,6 +199,8 @@ GitHub search (gh api stars and licences, 35 repos checked). Adopted: **GSAP 3.1
 ## Covers, versions and the creative library
 
 - Covers: `covers.md`.
-- Creative library (about 1,400 sounds, transitions, looks): `ROOT/ai-video-editor/app/docs/LIBRARY-GUIDE.md`; search with
+- Creative library (about 1,400 sounds, transitions, looks): it belongs to the editor app and is not in this skill (the README says
+  how to get it). With the app and library installed: guide at `ROOT/ai-video-editor/app/docs/LIBRARY-GUIDE.md`; search with
   `cd ROOT/ai-video-editor/app/pipeline && uv run python -m vedit.catalog search "<what>" --domain sfx`. The standard still wins:
   no music, no decorative pops.
+- The kit's own sounds (122 effects, 3 beds, each with its licence): `ROOT/reels/_batch/v5/public/shared/LICENCES.md`.

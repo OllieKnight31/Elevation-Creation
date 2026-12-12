@@ -1,0 +1,139 @@
+[
+ {
+  "slug": "csshake",
+  "url": "https://github.com/elrumordelaluz/csshake",
+  "licence": "MIT",
+  "licence_files": [
+   "LICENSE",
+   "package.json"
+  ],
+  "commit": "4b9caede44bc93ac83de3ee795fe044832ceb484",
+  "date": "2026-11-18",
+  "credit": "2015 Lionel T",
+  "templates": [
+   "imp_csshake_css_effect"
+  ],
+  "stubs": 0,
+  "counts": {
+   "lottie": 0,
+   "svg": 0,
+   "css_effect": 10,
+   "css_component": 0,
+   "stubs": 0
+  },
+  "skipped": 1
+ },
+ {
+  "slug": "spinkit",
+  "url": "https://github.com/tobiasahlin/SpinKit",
+  "licence": "MIT",
+  "licence_files": [
+   "LICENSE",
+   "package.json"
+  ],
+  "commit": "742a71277c49b69053b5beb9fad80d720840a2ab",
+  "date": "2026-11-18",
+  "credit": "2020 Tobias Ahlin",
+  "templates": [
+   "imp_spinkit_css_component"
+  ],
+  "stubs": 0,
+  "counts": {
+   "lottie": 0,
+   "svg": 0,
+   "css_effect": 0,
+   "css_component": 12,
+   "stubs": 0
+  },
+  "skipped": 0
+ },
+ {
+  "slug": "useanimations",
+  "url": "https://github.com/useAnimations/react-useanimations",
+  "licence": "MIT",
+  "licence_files": [
+   "LICENSE",
+   "package.json"
+  ],
+  "commit": "f7af6f53f6f1a97486ad95756b281a34e9f7c670",
+  "date": "2026-11-18",
+  "credit": "2018-2026 useAnimations (https://useanimations.com)",
+  "templates": [
+   "imp_useanimations_lottie"
+  ],
+  "stubs": 0,
+  "counts": {
+   "lottie": 272,
+   "svg": 0,
+   "css_effect": 0,
+   "css_component": 0,
+   "stubs": 0
+  },
+  "skipped": 27
+ },
+ {
+  "slug": "lucide_animated",
+  "url": "https://github.com/pqoqubbw/icons",
+  "licence": "MIT",
+  "licence_files": [
+   "LICENSE"
+  ],
+  "commit": "0f9920917a5d45d1d263299d56f9015c69c21b70",
+  "date": "2026-11-18",
+  "credit": "2024-2026 pqoqubbw",
+  "templates": [
+   "imp_lucide_animated_svg"
+  ],
+  "stubs": 3,
+  "counts": {
+   "lottie": 0,
+   "svg": 459,
+   "css_effect": 0,
+   "css_component": 0,
+   "stubs": 3
+  },
+  "skipped": 18
+ },
+ {
+  "slug": "hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes/tree/main/registry/components",
+  "licence": "Apache-2.0",
+  "licence_files": [
+   "LICENSE"
+  ],
+  "commit": "3db2da06c9eae7ecccb74c4e777739a2677d7aa9",
+  "date": "2026-11-18",
+  "credit": "2026 HeyGen, Inc.",
+  "templates": [],
+  "stubs": 49,
+  "counts": {
+   "lottie": 0,
+   "svg": 0,
+   "css_effect": 0,
+   "css_component": 0,
+   "stubs": 49
+  },
+  "skipped": 0
+ },
+ {
+  "slug": "hyperframes_tx",
+  "url": "https://github.com/heygen-com/hyperframes/tree/main/registry/blocks",
+  "licence": "Apache-2.0",
+  "licence_files": [
+   "LICENSE"
+  ],
+  "commit": "3db2da06c9eae7ecccb74c4e777739a2677d7aa9",
+  "date": "2026-11-20",
+  "credit": "2026 HeyGen, Inc.",
+  "templates": [],
+  "stubs": 24,
+  "counts": {
+   "lottie": 0,
+   "svg": 0,
+   "css_effect": 0,
+   "css_component": 0,
+   "stubs": 24
+  },
+  "skipped": 0
+ }
+]

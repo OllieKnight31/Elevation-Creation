@@ -1,0 +1,6 @@
+{
+ "id": "s7_prompt",
+ "t0": 27.066,
+ "t1": 31.799,
+ "explains": "set up: open Claude Code, drop in one prompt plus your TV's model; it strips out the bloat that makes the TV slow (real cleanyour.tv steps)"
+}

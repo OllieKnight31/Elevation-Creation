@@ -1,13 +1,21 @@
 # V5 standard: animation options for reels 92 to 98
 
+Paths in this document are relative to the kit folder `ROOT/reels/_batch/v5` (ROOT is the folder that holds `reels/`), and `../` is the
+pipeline folder `ROOT/reels/_batch`. First time on a machine: `cd ROOT/reels/_batch && ./doctor.sh --fix` (it runs `npm install`
+in `v5/` from `v5/package.json`, links `public/shared/logos`, and fetches the voice clean-up tools).
+Not in this kit: per reel footage and captures (`public/reels/NN/`, `../caps/NN/`, `../work/NN/`), so the example reels 92, 94 and 95
+(`reels/NN/sections`, `custom/NN`) are reference code and specs, not renderable as they are; third party logos (`python3 ../showcase/restore_logos.py`,
+then `python3 tools/logo_norm.py`); and the Reel Style Studio, a private review site (its upload step is marked below).
+
 Ollie approved the V5 look on 2026-12-04 ("works 100 times better"): `work/92/sample_v5` (12.9 s of reel 92,
 `out/preview/reel-92-sample-v5.mp4`). This folder turns it into a kit. A per-reel agent builds up to 5 V5 options per
-animated section, renders them, and puts them on the Reel Style Studio Animations page for Ollie to approve.
+animated section, renders them, and puts them up for review (on the owner's machine: the Reel Style Studio Animations page, a private
+review site that is not part of this kit; anyone else reviews the clips and `manifest.json` that `tools/make_manifest.py` writes).
 Nothing here touches the production pipeline, its gates or delivered reels.
 
 ## 1. The rules (all of them, every option)
 
-Density and sync (from `_research/SYNTHESIS.md`)
+Density and sync
 1. Something new in the top panel every 0.5 to 2 s, and every change lands ON the spoken word (use `public/reels/NN/words.json`
    start times, never guesses). Measure: `tools/measure.py clip.mp4` must PASS (events/s >= 1.2, near still <= 60%).
    The sample scores 1.5 to 1.7 events/s; the old draft 0.27 to 0.54.
@@ -62,17 +70,22 @@ v5/
     sound.tsx     SfxTrack, cue(kind, at), typeCues, SFX_FOR (default sound per action), Voice, Bed
   src/            Remotion entry: Root.tsx (composition "Section"), Section.tsx (the generic template)
   custom/NN/      your own TSX beats when JSON is not enough (see 4.3)
-  public/shared/  fonts, sfx, beds, logos (symlink to showcase/logos), safe_union.png
+  public/shared/  fonts, sfx, bed, LICENCES.md, logo_norm/ (manifest; PNGs from tools/logo_norm.py), logos (symlink to showcase/logos, made by doctor.sh), safe_union.png
   public/reels/NN face.webm (alpha face, whole cut), voice.wav, words.json, scenes.json, meta.json, assets/ (your crops)
   reels/NN/sections/<SID>/section.json + v1.json .. v5.json    your work
   specs/          proof specs (proof_92_open.json = the sample's first 7.29 s as JSON)
-  tools/          prep.py, render_section.py, render.mjs, measure.py, make_manifest.py
+  tools/          prep.py, prep_phone.py (phone 9:16 footage), render_section.py, render.mjs, stills.mjs, measure.py, make_manifest.py,
+                  locked.sh (render lock), clawd_bounds.py, icon_align_check.py, check_carries.py, showcase_gate.py, logo_norm.py
+  package.json    the Remotion packages the kit needs (npm install, or ../doctor.sh --fix)
 ```
 
 ## 3. Per-reel recipe
 
-1. `cd ~/Jarvis/clients/AI-Nabled/reels/_batch/v5`. Reels 92 to 98 are already prepped (`public/reels/NN/`). If the cut
-   changed (new `work/NN/edl.style.json`), run `python3 tools/prep.py NN --force` (about 3 to 4 min for a 60 s reel).
+1. `cd ROOT/reels/_batch/v5`. Prep the reel once: `python3 tools/prep.py NN` writes `public/reels/NN/` (face plate, voice, words,
+   scenes, meta) from the reel's cut. If the cut changed (new `../work/NN/edl.style.json`), run `python3 tools/prep.py NN --force`
+   (about 3 to 4 min for a 60 s reel). Footage shot close up on a phone in 9:16: run `python3 tools/prep_phone.py NN` instead; it writes
+   `"phone"` into `meta.json` and every render tool then sets the spec field `"layout": "phone"` (split panel y 220..600, face fills the
+   rest; see `PHONE-REEL-BRIEF.md` in the skill's references).
 2. Read `public/reels/NN/scenes.json` (scene, kind, t0, t1, text in output seconds) and `words.json`, plus
    `caps/NN/sources.json` (what real captures exist per scene and what each shows), and watch the current reel
    (`meta.json` "current").
@@ -89,13 +102,14 @@ v5/
    `python3 tools/make_manifest.py NN --render` (renders only specs that changed; cuts current.mp4 from the existing reel).
 8. Self check before handing over: every option PASSES measure.py, no UI zone hits in the `--safe` render, no dash
    characters, every real thing traced to caps/NN or a logged free asset, names and descriptions in plain words.
-9. Push for review only when your brief says so: `python3 tools/make_manifest.py NN --push`
-   (= `python3 style_sync.py push-variants NN`). An older manifest not made by this tool is kept as manifest.json.bak-<time>.
+9. Review: the clips and `manifest.json` from step 7 are the review pack. (`make_manifest.py NN --push` uploads them to the owner's
+   private review site through an uploader that is not in this kit; without it the flag stops with a message.) An older manifest
+   not made by this tool is kept as manifest.json.bak-<time>.
 10. Clean up: delete `.scratch/` renders you no longer need. Never delete footage, caps/ or delivered files.
 
 Render cost (Mac shared, concurrency 2, 540x960): about 15 to 17 s per 5 s of clip, plus 3 to 5 s to bundle per call.
 Use `render_section.py NN --many a.json:a.mp4 b.json:b.mp4` (or make_manifest) so one bundle serves all options.
-Clips over 4.3 MB are re-encoded smaller automatically (the studio upload limit).
+Clips over 4.3 MB are re-encoded smaller automatically (the upload limit of the owner's review site).
 
 ## 4. Spec reference
 

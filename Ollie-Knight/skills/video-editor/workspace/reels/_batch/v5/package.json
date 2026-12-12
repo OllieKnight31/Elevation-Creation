@@ -1,0 +1,22 @@
+{
+  "name": "v5-reel-kit",
+  "version": "5.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Remotion kit for 9:16 reels: generic Section composition, kit components, custom scenes and render tools.",
+  "dependencies": {
+    "@remotion/bundler": "4.0.539",
+    "@remotion/fonts": "4.0.539",
+    "@remotion/motion-blur": "4.0.539",
+    "@remotion/paths": "4.0.539",
+    "@remotion/renderer": "4.0.539",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5.9.0"
+  }
+}

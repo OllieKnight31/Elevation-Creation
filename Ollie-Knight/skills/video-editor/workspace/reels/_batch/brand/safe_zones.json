@@ -1,0 +1,264 @@
+{
+ "frame": [
+  1080,
+  1920
+ ],
+ "updated": "2026-12-04",
+ "kind": "organic posted reel interface, px on the 1080 x 1920 frame",
+ "rule": "Ollie: no animation, text or important visual under the right side buttons or the bottom caption/name area on any platform",
+ "platforms": {
+  "instagram": {
+   "label": "Instagram Reels",
+   "top": 220,
+   "bottom": 450,
+   "side": 35,
+   "rail": {
+    "x_from": 945,
+    "y_from": 1160
+   },
+   "what": {
+    "top": "Reels header, camera icon",
+    "rail": "like, comment, share, save/more, audio square",
+    "bottom": "profile icon, username + Follow, caption (1 to 2 lines), audio line, progress bar"
+   },
+   "note": "Ollie's own measured diagram (2026-11-22). Third party organic guides give top 220, bottom 320 to 420, rail 120 to 200 px wide.",
+   "ads": {
+    "top": 269,
+    "bottom": 672,
+    "side": 65,
+    "rail": {
+     "x_from": 853,
+     "y_from": 1040
+    },
+    "note": "Meta ad spec: top 14%, bottom 35%, sides 6% (with a disclaimer the bottom is 768)."
+   },
+   "sources": [
+    "https://www.facebook.com/business/ads-guide/update/video/instagram-reels",
+    "https://www.socialync.io/tools/safe-zones/instagram-reels",
+    "https://www.krumzi.com/tools/safe-zone-checker/instagram-reels",
+    "https://admanage.ai/instagram-reels-safe-zone"
+   ],
+   "zones": {
+    "top": [
+     0,
+     0,
+     1080,
+     220
+    ],
+    "bottom": [
+     0,
+     1470,
+     1080,
+     1920
+    ],
+    "left": [
+     0,
+     0,
+     35,
+     1920
+    ],
+    "right": [
+     1045,
+     0,
+     1080,
+     1920
+    ],
+    "rail": [
+     945,
+     1160,
+     1080,
+     1470
+    ]
+   }
+  },
+  "tiktok": {
+   "label": "TikTok",
+   "top": 240,
+   "bottom": 380,
+   "side": 48,
+   "rail": {
+    "x_from": 900,
+    "y_from": 780
+   },
+   "what": {
+    "top": "LIVE, Following / For You tabs, search",
+    "rail": "avatar + follow, like, comment, save, share, sound disc",
+    "bottom": "username, caption (grows with lines), sound line, progress bar"
+   },
+   "note": "Rail = TikTok's own template (180 px wide from y 780 at 1080 wide), the most conservative common width; the bottom grows to 812 to 1014 px with 1 to 4 caption lines plus an anchor in ads, so keep captions short.",
+   "ads": {
+    "top": 252,
+    "bottom": 660,
+    "side": 120,
+    "rail": {
+     "x_from": 780,
+     "y_from": 780
+    },
+    "note": "TikTok In-Feed ad template scaled from 720 x 1280; an anchor moves the rail up to y 360, 240 px wide."
+   },
+   "sources": [
+    "https://ads.tiktok.com/help/article/tiktok-auction-in-feed-ads?lang=en",
+    "https://www.krumzi.com/tools/safe-zone-checker/tiktok",
+    "https://www.socialync.io/tools/safe-zones/tiktok",
+    "https://www.manypixels.co/blog/social-media-design/tiktok-ad-specs"
+   ],
+   "zones": {
+    "top": [
+     0,
+     0,
+     1080,
+     240
+    ],
+    "bottom": [
+     0,
+     1540,
+     1080,
+     1920
+    ],
+    "left": [
+     0,
+     0,
+     48,
+     1920
+    ],
+    "right": [
+     1032,
+     0,
+     1080,
+     1920
+    ],
+    "rail": [
+     900,
+     780,
+     1080,
+     1540
+    ]
+   }
+  },
+  "youtube": {
+   "label": "YouTube Shorts",
+   "top": 240,
+   "bottom": 320,
+   "side": 48,
+   "rail": {
+    "x_from": 850,
+    "y_from": 1130
+   },
+   "what": {
+    "top": "search, camera, more",
+    "rail": "like, dislike, comment, share, remix",
+    "bottom": "channel + Subscribe, title (1 to 2 lines), sound/remix chip, progress bar"
+   },
+   "note": "Organic as measured by Krumzi (rail 230 px wide from y 1130). A June 2026 redesign reportedly made the bottom block taller (unverified); the union's 450 px bottom covers up to 130 px more.",
+   "ads": {
+    "top": 288,
+    "bottom": 672,
+    "side": 48,
+    "rail": {
+     "x_from": 888,
+     "y_from": 288
+    },
+    "note": "Google Ads Shorts diagram: safe box 840 x 960 at x 48, y 288 (everything right of x 888 is outside it)."
+   },
+   "sources": [
+    "https://support.google.com/google-ads/answer/9128498?hl=en",
+    "https://www.krumzi.com/tools/safe-zone-checker",
+    "https://www.socialync.io/tools/safe-zones/youtube-shorts"
+   ],
+   "zones": {
+    "top": [
+     0,
+     0,
+     1080,
+     240
+    ],
+    "bottom": [
+     0,
+     1600,
+     1080,
+     1920
+    ],
+    "left": [
+     0,
+     0,
+     48,
+     1920
+    ],
+    "right": [
+     1032,
+     0,
+     1080,
+     1920
+    ],
+    "rail": [
+     850,
+     1130,
+     1080,
+     1600
+    ]
+   }
+  }
+ },
+ "union": {
+  "top": 240,
+  "bottom": 450,
+  "side": 48,
+  "rails": [
+   {
+    "x_from": 900,
+    "y_from": 780,
+    "from": "tiktok"
+   },
+   {
+    "x_from": 850,
+    "y_from": 1130,
+    "from": "youtube"
+   }
+  ],
+  "safe": [
+   48,
+   240,
+   1032,
+   1470
+  ],
+  "note": "A box is unsafe when it overlaps the top band, the bottom band, a side margin, or ANY rail (x >= x_from and y >= y_from).",
+  "zones": {
+   "top": [
+    0,
+    0,
+    1080,
+    240
+   ],
+   "bottom": [
+    0,
+    1470,
+    1080,
+    1920
+   ],
+   "left": [
+    0,
+    0,
+    48,
+    1920
+   ],
+   "right": [
+    1032,
+    0,
+    1080,
+    1920
+   ],
+   "rail_tiktok": [
+    900,
+    780,
+    1080,
+    1470
+   ],
+   "rail_youtube": [
+    850,
+    1130,
+    1080,
+    1470
+   ]
+  }
+ }
+}

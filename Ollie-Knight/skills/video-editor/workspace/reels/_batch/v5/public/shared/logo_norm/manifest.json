@@ -1,0 +1,182 @@
+{
+ "perplexity": {
+  "src": "shared/logos/perplexity.icon.svg",
+  "file": "shared/logo_norm/perplexity.png",
+  "bbox": [
+   0,
+   0,
+   1024,
+   1190
+  ],
+  "scale": 0.3958,
+  "coverage": 0.472,
+  "glyph": [
+   406,
+   472
+  ],
+  "centre_err_px": [
+   0.0,
+   0.0
+  ]
+ },
+ "playwright": {
+  "src": "shared/logos/playwright.svg",
+  "file": "shared/logo_norm/playwright.png",
+  "bbox": [
+   58,
+   193,
+   942,
+   856
+  ],
+  "scale": 0.5329,
+  "coverage": 0.597,
+  "glyph": [
+   472,
+   354
+  ],
+  "centre_err_px": [
+   0.0,
+   0.0
+  ]
+ },
+ "firecrawl": {
+  "src": "reels/95/assets/fc_icon.png",
+  "file": "shared/logo_norm/firecrawl.png",
+  "bbox": [
+   162,
+   115,
+   460,
+   529
+  ],
+  "scale": 1.1378,
+  "coverage": 0.523,
+  "glyph": [
+   340,
+   472
+  ],
+  "centre_err_px": [
+   -0.5,
+   0.5
+  ]
+ },
+ "hyperframes": {
+  "src": "reels/95/assets/hf_icon.png",
+  "file": "shared/logo_norm/hyperframes.png",
+  "bbox": [
+   109,
+   121,
+   517,
+   526
+  ],
+  "scale": 1.087,
+  "coverage": 0.541,
+  "glyph": [
+   444,
+   440
+  ],
+  "centre_err_px": [
+   0.0,
+   -0.5
+  ]
+ },
+ "chrome": {
+  "src": "reels/95/assets/cd_icon.png",
+  "file": "shared/logo_norm/chrome.png",
+  "bbox": [
+   53,
+   61,
+   572,
+   586
+  ],
+  "scale": 0.7309,
+  "coverage": 0.973,
+  "glyph": [
+   380,
+   384
+  ],
+  "centre_err_px": [
+   0.0,
+   0.0
+  ]
+ },
+ "claude": {
+  "src": "shared/logos/claude.icon.svg",
+  "file": "shared/logo_norm/claude.png",
+  "bbox": [
+   0,
+   0,
+   1024,
+   1025
+  ],
+  "scale": 0.4596,
+  "coverage": 0.397,
+  "glyph": [
+   472,
+   472
+  ],
+  "centre_err_px": [
+   0.0,
+   0.0
+  ]
+ },
+ "github": {
+  "src": "shared/logos/github.icon.svg",
+  "file": "shared/logo_norm/github.png",
+  "bbox": [
+   0,
+   0,
+   1024,
+   999
+  ],
+  "scale": 0.4597,
+  "coverage": 0.441,
+  "glyph": [
+   472,
+   460
+  ],
+  "centre_err_px": [
+   0.0,
+   0.0
+  ]
+ },
+ "googlechrome": {
+  "src": "shared/logos/googlechrome.svg",
+  "file": "shared/logo_norm/googlechrome.png",
+  "bbox": [
+   0,
+   0,
+   1024,
+   1024
+  ],
+  "scale": 0.4078,
+  "coverage": 0.677,
+  "glyph": [
+   418,
+   418
+  ],
+  "centre_err_px": [
+   0.0,
+   0.0
+  ]
+ },
+ "heygen": {
+  "src": "reels/95/assets/hf_icon.png",
+  "file": "shared/logo_norm/heygen.png",
+  "bbox": [
+   109,
+   121,
+   517,
+   526
+  ],
+  "scale": 1.087,
+  "coverage": 0.541,
+  "glyph": [
+   444,
+   440
+  ],
+  "centre_err_px": [
+   0.0,
+   -0.5
+  ]
+ }
+}

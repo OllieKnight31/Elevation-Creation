@@ -1,0 +1,2 @@
+GSAP 3.14.2 bonus plugins (npm gsap@3.14.2, dist/). Licence: GSAP Standard 'No Charge' licence, https://gsap.com/standard-license (free for commercial use; not for building a tool that competes with Webflow). Imported 2026-11-21.
+Load after gsap-3.14.2.min.js, e.g. <script src="../../../assets/js/gsap-plugins/SplitText.min.js"></script>, then gsap.registerPlugin(SplitText).

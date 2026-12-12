@@ -1,0 +1,91 @@
+<!--
+id: {{ID}}
+reel: {{REEL}}
+transition: T3 Word Roll (rev/part1.md section 2, the only T3)
+purpose: {{PURPOSE}}
+duration: 2.20 s (66 frames at 30 fps); overlay runs c - 1.10 to c + 1.10
+in/out (output s): {{IN}} to {{OUT}}; frames {{IN_F}} to {{OUT_F}}; cut c = {{C}} (frame {{C_F}})
+cover frame: night plate 100 percent from c - 0.50 to c + 0.80 (covers c - 0.10 to c + 0.10)
+sfx pair (exactly 2, linkedTo this id): swoosh-short.wav -14 dB @ c-0.5 ; click.wav -16 dB @ c+0.4
+params: a = outgoing word, b = incoming word (capital letters and spaces only, never a figure or number word);
+        dock = {x,y} px the word B docks to at c+0.8..c+1.1, or null (fades with the plate);
+        line2 = optional Fraunces italic word under the slots ("" for none)
+-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;1,600&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500;700&display=block">
+<style>
+  :root{--ink:#0E0E10;--paper:#F6F6F4;--night:#0A0A0B;--bone:#F5F5F7;--graphite:#45454A;--mist:#A8A8B0}
+  #t3plate{position:absolute;left:0;top:0;width:1080px;height:1920px;background:#0A0A0B;opacity:0}
+  #t3word{position:absolute;left:0;top:0;width:1080px;height:1920px;display:flex;flex-direction:column;align-items:center;justify-content:center;opacity:0;transform-origin:540px 960px}
+  #t3row{display:flex;gap:12px;position:relative;padding:24px 0}
+  #t3row:before,#t3row:after{content:"";position:absolute;left:-24px;right:-24px;height:2px;background:#45454A}
+  #t3row:before{top:0}
+  #t3row:after{bottom:0}
+  .t3slot{position:relative;overflow:hidden;border:2px solid #A8A8B0;border-radius:20px;flex:none}
+  .t3strip,.t3ghost{position:absolute;left:0;top:0;width:100%}
+  .t3ghost{opacity:0}
+  .t3cell{display:flex;align-items:center;justify-content:center;font-family:"JetBrains Mono",monospace;font-weight:700;color:#F5F5F7;line-height:1}
+  #t3line2{font-family:"Fraunces",serif;font-style:italic;font-weight:600;font-size:96px;color:#F5F5F7;margin-top:40px;line-height:1}
+</style>
+<div id="t3plate"></div>
+<div id="t3word"><div id="t3row"></div><div id="t3line2"></div></div>
+<script>
+(function(){
+  var P = /*P*/{"a":"PAID","b":"FREE","dock":null,"line2":""}/*P*/;
+  var D = 2.2, H = D / 2;
+  function at(r){ return +(H + r).toFixed(3); }
+  var A = P.a.toUpperCase(), B = P.b.toUpperCase();
+  var n = Math.max(A.length, B.length);
+  while (A.length < n) A += " ";            // shorter word padded with blank cells
+  while (B.length < n) B += " ";
+  var longest = Math.max(P.a.replace(/ /g,"").length, P.b.replace(/ /g,"").length);
+  var size = longest <= 5 ? 168 : (longest <= 8 ? 120 : 96);   // cap size rule, Part 1 T3
+  var cellW = Math.round(size * 0.72), cellH = Math.round(size * 1.18);
+  var FILL = "QWKXZMRVJHYBNTLPCDGSFUAEIO";   // fixed filler sequence (no randomness)
+  var STRIP = 7;                                // cells per strip: A letter, 5 fillers, B letter
+  var row = document.getElementById("t3row");
+  var cols = [];
+  for (var k = 0; k < n; k++) {
+    var slot = document.createElement("div");
+    slot.className = "t3slot";
+    var blank = (B[k] === " ");
+    slot.style.width = cellW + "px"; slot.style.height = cellH + "px";
+    var html = "";
+    for (var i = 0; i < STRIP; i++) {
+      var ch = i === 0 ? A[k] : (i === STRIP - 1 ? B[k] : FILL[(k * 5 + i * 3) % FILL.length]);
+      html += '<div class="t3cell" style="height:' + cellH + 'px;font-size:' + size + 'px">' + (ch === " " ? "&nbsp;" : ch) + "</div>";
+    }
+    slot.innerHTML = '<div class="t3ghost" data-g="2">' + html + '</div><div class="t3ghost" data-g="1">' + html + '</div><div class="t3strip">' + html + "</div>";
+    if (A[k] === " ") { slot.style.width = "0px"; slot.style.borderWidth = "0px"; }  // grows from width 0
+    row.appendChild(slot);
+    cols.push({slot:slot, blankB:blank, blankA:(A[k] === " ")});
+  }
+  var l2 = document.getElementById("t3line2");
+  if (P.line2) l2.textContent = P.line2; else l2.style.display = "none";
+  var travel = -(STRIP - 1) * cellH;
+  // c-1.1 to c-0.5: plate fades in 0 to 100 percent, power2.out, word A already in the slots
+  tl.fromTo("#t3plate", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, at(-1.1));
+  tl.fromTo("#t3word", {opacity:0}, {opacity:1, duration:0.6, ease:"power2.out"}, at(-1.1));
+  // c-0.5 to c+0.4: strips roll up, expo.inOut, settle left to right: column k lands at c+0.4-(n-1-k)*0.06
+  cols.forEach(function(c, k){
+    var land = 0.4 - (n - 1 - k) * 0.06;
+    var dur = +(land + 0.5).toFixed(3);
+    var strip = c.slot.querySelector(".t3strip");
+    var g1 = c.slot.querySelector('[data-g="1"]'), g2 = c.slot.querySelector('[data-g="2"]');
+    tl.fromTo(strip, {y:0}, {y:travel, duration:dur, ease:"expo.inOut"}, at(-0.5));
+    tl.fromTo(g1, {y:3}, {y:travel + 3, duration:dur, ease:"expo.inOut"}, at(-0.5));
+    tl.fromTo(g2, {y:6}, {y:travel + 6, duration:dur, ease:"expo.inOut"}, at(-0.5));
+    tl.set([g1, g2], {opacity:0.3}, at(-0.5));
+    tl.set([g1, g2], {opacity:0}, at(land));
+    if (c.blankB) tl.to(c.slot, {width:0, borderWidth:0, duration:0.15, ease:"power2.inOut"}, at(0.4));   // surplus column collapses at the settle
+    if (c.blankA) tl.to(c.slot, {width:cellW, borderWidth:2, duration:0.15, ease:"power2.inOut"}, at(-0.5));  // grows from width 0
+  });
+  // c+0.4 to c+0.8: word B holds. c+0.8 to c+1.1: plate fades out power2.in; word B docks or fades
+  tl.to("#t3plate", {opacity:0, duration:0.3, ease:"power2.in"}, at(0.8));
+  if (P.dock) {
+    tl.to("#t3word", {scale:0.4, x:P.dock.x - 540, y:P.dock.y - 960, duration:0.3, ease:"power2.in"}, at(0.8));
+    tl.to("#t3word", {opacity:0, duration:0.05}, at(1.05));
+  } else {
+    tl.to("#t3word", {opacity:0, duration:0.3, ease:"power2.in"}, at(0.8));
+  }
+})();
+</script>
