@@ -1,0 +1,12 @@
+FAIL  App          Drive is connected and the Export panel offers a share page without any other setup  — signed in as a Google account
+FAIL  Export       one export: uploads to Drive and makes the share page  — TypeError: Illegal invocation |     at <anonymous>:3:130 |     at <anonymous>:13:3
+FAIL  Export       the link is short and stable, and the embed code is offered
+FAIL  App          the app says when Google has finished preparing the video for playback  — “” → “✓ Ready to watch” after 600s
+FAIL  Browser      a browser and a share link to test with  — no link
+FAIL  Export       exporting again: the page keeps the previous version until the new one is ready  — TypeError: Cannot read properties of undefined (reading 'click') |     at <anonymous>:4:40
+FAIL  App          “Update page” keeps the same link and carries a new title  — TypeError: Cannot read properties of undefined (reading 'click') |     at tool (<anonymous>:7:79) |     at <anonymous>:4:9
+FAIL  Library      the Share button on the video copies its link  — TypeError: Cannot read properties of undefined (reading 'click') |     at <anonymous>:3:36 |     at <anonymous>:9:3
+FAIL  Library      Share on a video with no page yet makes one from the copy already in Drive  — undefined · new page made
+
+temporary Drive folder deleted
+exit 1

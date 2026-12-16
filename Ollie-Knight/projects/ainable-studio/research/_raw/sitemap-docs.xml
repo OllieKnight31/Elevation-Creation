@@ -1,0 +1,1663 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    
+  <url>
+    <loc>https://www.tella.com/docs/ai-onboarding</loc>
+    <lastmod>2026-09-02T17:07:02.736Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/backgrounds/list-available-backgrounds</loc>
+    <lastmod>2026-09-03T14:32:17.211Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-blur-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.537Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-clip-from-an-uploaded-source</loc>
+    <lastmod>2026-09-03T14:32:17.493Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-highlight-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.597Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-layout-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.629Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-sound-effect-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.758Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-text-overlay-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.824Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-a-zoom-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.879Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/add-an-overlay-to-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.677Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/auto-crop-a-clips-screen-recording</loc>
+    <lastmod>2026-09-03T14:32:17.522Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/auto-generate-layouts-with-ai</loc>
+    <lastmod>2026-09-03T14:32:17.636Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/auto-generate-zooms-from-mouse-activity</loc>
+    <lastmod>2026-09-03T14:32:17.886Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/correct-transcript-words</loc>
+    <lastmod>2026-09-03T14:32:17.862Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/cut-clip-ranges-by-transcript-word-indices</loc>
+    <lastmod>2026-09-03T14:32:17.573Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/cut-one-or-more-time-ranges-from-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.564Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/delete-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.508Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/duplicate-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.581Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.501Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-a-clip-storyboard</loc>
+    <lastmod>2026-09-03T14:32:17.804Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-a-clip-thumbnail-or-animated-preview</loc>
+    <lastmod>2026-09-03T14:32:17.847Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-a-source-thumbnail-or-animated-preview</loc>
+    <lastmod>2026-09-03T14:32:17.789Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-clip-transcript</loc>
+    <lastmod>2026-09-03T14:32:17.854Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-silent-ranges-in-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.724Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/get-the-audio-waveform-json-for-a-source</loc>
+    <lastmod>2026-09-03T14:32:17.796Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-blurs-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.530Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-clips-for-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.486Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-highlights-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.589Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-layouts-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.619Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-mouse-events-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.660Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-overlays-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.669Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-sound-effects-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.732Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-sources-for-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.781Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-text-overlays-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.817Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/list-zooms-on-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.869Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-a-blur</loc>
+    <lastmod>2026-09-03T14:32:17.544Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-a-highlight</loc>
+    <lastmod>2026-09-03T14:32:17.604Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-a-layout</loc>
+    <lastmod>2026-09-03T14:32:17.644Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-a-sound-effect</loc>
+    <lastmod>2026-09-03T14:32:17.766Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-a-text-overlay</loc>
+    <lastmod>2026-09-03T14:32:17.832Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-a-zoom</loc>
+    <lastmod>2026-09-03T14:32:17.897Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-an-overlay</loc>
+    <lastmod>2026-09-03T14:32:17.686Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-filler-words-from-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.701Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/remove-silences-from-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.709Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/reorder-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.717Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-blur</loc>
+    <lastmod>2026-09-03T14:32:17.554Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-clip</loc>
+    <lastmod>2026-09-03T14:32:17.515Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-highlight</loc>
+    <lastmod>2026-09-03T14:32:17.612Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-layout</loc>
+    <lastmod>2026-09-03T14:32:17.652Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-sound-effect</loc>
+    <lastmod>2026-09-03T14:32:17.774Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-text-overlay</loc>
+    <lastmod>2026-09-03T14:32:17.839Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-a-zoom</loc>
+    <lastmod>2026-09-03T14:32:17.904Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/clips/update-an-overlay</loc>
+    <lastmod>2026-09-03T14:32:17.694Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/library/add-a-source-to-the-library</loc>
+    <lastmod>2026-09-03T14:32:17.246Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/library/list-library-items</loc>
+    <lastmod>2026-09-03T14:32:17.219Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/library/remove-a-library-item</loc>
+    <lastmod>2026-09-03T14:32:17.258Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlist-groups/create-a-playlist-group</loc>
+    <lastmod>2026-09-03T14:32:17.281Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlist-groups/delete-a-playlist-group</loc>
+    <lastmod>2026-09-03T14:32:17.289Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlist-groups/list-playlist-groups</loc>
+    <lastmod>2026-09-03T14:32:17.273Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlist-groups/rename-or-reorder-a-playlist-group</loc>
+    <lastmod>2026-09-03T14:32:17.297Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/add-a-video-to-a-playlist</loc>
+    <lastmod>2026-09-03T14:32:17.343Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/create-a-new-playlist</loc>
+    <lastmod>2026-09-03T14:32:17.312Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/delete-a-playlist</loc>
+    <lastmod>2026-09-03T14:32:17.328Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/get-playlist-details</loc>
+    <lastmod>2026-09-03T14:32:17.320Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/list-all-playlists</loc>
+    <lastmod>2026-09-03T14:32:17.305Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/playlist-created</loc>
+    <lastmod>2026-05-01T03:39:39.580Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/remove-a-video-from-a-playlist</loc>
+    <lastmod>2026-09-03T14:32:17.351Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/update-a-playlist</loc>
+    <lastmod>2026-09-03T14:32:17.336Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/playlists/video-added-to-playlist</loc>
+    <lastmod>2026-05-01T03:39:39.590Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/sources/create-a-new-source-upload-video-or-image</loc>
+    <lastmod>2026-09-03T14:32:17.359Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/sources/get-a-streaming-upload-storyboard</loc>
+    <lastmod>2026-09-03T14:32:17.366Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/add-a-tag-to-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.975Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/create-a-new-tag</loc>
+    <lastmod>2026-09-03T14:32:17.382Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/delete-a-tag</loc>
+    <lastmod>2026-09-03T14:32:17.390Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/list-a-videos-tags</loc>
+    <lastmod>2026-09-03T14:32:17.967Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/list-all-tags</loc>
+    <lastmod>2026-09-03T14:32:17.374Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/remove-a-tag-from-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.982Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/tags/update-a-tag</loc>
+    <lastmod>2026-09-03T14:32:17.397Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/add-a-collaborator-to-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.912Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/apply-many-video-edits</loc>
+    <lastmod>2026-09-03T14:32:17.927Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/create-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.412Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/delete-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.434Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/download-video-captions</loc>
+    <lastmod>2026-09-03T14:32:17.463Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/duplicate-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.920Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/export-ready</loc>
+    <lastmod>2026-05-01T03:39:39.568Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/get-a-video-storyboard</loc>
+    <lastmod>2026-09-03T14:32:17.959Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/get-a-video-thumbnail-or-animated-preview</loc>
+    <lastmod>2026-09-03T14:32:17.990Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/get-a-videos-timeline</loc>
+    <lastmod>2026-09-03T14:32:18.013Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/get-video-chapters</loc>
+    <lastmod>2026-09-03T14:32:17.471Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/get-video-export-status</loc>
+    <lastmod>2026-09-03T14:32:17.952Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/get-video-information</loc>
+    <lastmod>2026-09-03T14:32:17.427Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/list-all-videos</loc>
+    <lastmod>2026-09-03T14:32:17.404Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/list-video-exports</loc>
+    <lastmod>2026-09-03T14:32:17.935Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/remove-a-videos-custom-thumbnail</loc>
+    <lastmod>2026-09-03T14:32:18.005Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/remove-background-music</loc>
+    <lastmod>2026-09-03T14:32:17.456Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/replace-video-chapters</loc>
+    <lastmod>2026-09-03T14:32:17.478Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/search-videos</loc>
+    <lastmod>2026-09-03T14:32:17.419Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/set-a-videos-thumbnail</loc>
+    <lastmod>2026-09-03T14:32:17.997Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/set-background-music</loc>
+    <lastmod>2026-09-03T14:32:17.449Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/start-a-video-export</loc>
+    <lastmod>2026-09-03T14:32:17.944Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/transcript-ready</loc>
+    <lastmod>2026-05-01T03:39:39.601Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/update-a-video</loc>
+    <lastmod>2026-09-03T14:32:17.441Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/video-created</loc>
+    <lastmod>2026-05-01T03:39:39.611Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/video-viewed</loc>
+    <lastmod>2026-05-01T03:39:39.642Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/videos/view-milestone-reached</loc>
+    <lastmod>2026-05-01T03:39:39.630Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/create-a-webhook-endpoint</loc>
+    <lastmod>2026-09-03T14:32:18.028Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/delete-a-webhook-endpoint</loc>
+    <lastmod>2026-09-03T14:32:18.052Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/get-a-specific-webhook-message</loc>
+    <lastmod>2026-09-03T14:32:18.082Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/get-endpoint-signing-secret</loc>
+    <lastmod>2026-09-03T14:32:18.066Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/list-recent-webhook-messages</loc>
+    <lastmod>2026-09-03T14:32:18.074Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/list-webhook-endpoints</loc>
+    <lastmod>2026-09-03T14:32:18.020Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/api-reference/webhooks/update-a-webhook-endpoint</loc>
+    <lastmod>2026-09-03T14:32:18.059Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/authentication</loc>
+    <lastmod>2026-08-27T15:56:00.868Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/changelog</loc>
+    <lastmod>2026-09-04T23:08:15.429Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/changelog/mac-app</loc>
+    <lastmod>2026-08-19T16:15:29.813Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/changelog/windows-app</loc>
+    <lastmod>2026-08-19T16:15:29.811Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/embed-api</loc>
+    <lastmod>2026-03-30T00:30:44.759Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/bulk-select-videos</loc>
+    <lastmod>2026-08-05T13:16:46.970Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/change-email</loc>
+    <lastmod>2026-09-04T13:11:16.583Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/change-your-email-to-one-that-already-exists</loc>
+    <lastmod>2026-07-28T07:32:49.154Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/dark-mode</loc>
+    <lastmod>2026-08-21T06:42:22.375Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/delete-account</loc>
+    <lastmod>2026-08-11T20:17:02.892Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/mac-app-account</loc>
+    <lastmod>2026-07-28T07:32:49.153Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/manage-sessions</loc>
+    <lastmod>2026-05-27T10:00:25.382Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/notification-settings</loc>
+    <lastmod>2026-08-28T12:01:06.688Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/preferences</loc>
+    <lastmod>2026-09-02T12:46:22.559Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/recover-deleted-video</loc>
+    <lastmod>2026-07-28T07:32:49.142Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/reset-your-password</loc>
+    <lastmod>2026-04-12T08:05:43.025Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/switch-from-google-to-email-password-login</loc>
+    <lastmod>2026-04-12T08:05:43.026Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/transcription-language</loc>
+    <lastmod>2026-08-28T07:18:57.204Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/account/video-tags</loc>
+    <lastmod>2026-07-21T19:41:23.617Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/add-your-custom-domain</loc>
+    <lastmod>2026-08-05T13:16:46.968Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/create-a-new-workspace</loc>
+    <lastmod>2026-09-02T16:15:28.298Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/cta-button</loc>
+    <lastmod>2026-08-28T07:18:57.206Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/customize-your-branding</loc>
+    <lastmod>2026-08-05T13:16:46.970Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/default-embed-domains</loc>
+    <lastmod>2026-07-28T07:32:49.147Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/delete-workspace</loc>
+    <lastmod>2026-08-08T00:56:38.651Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/invite-a-new-member-to-your-tella-workspace</loc>
+    <lastmod>2026-09-01T15:52:19.353Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/join-an-existing-workspace</loc>
+    <lastmod>2026-09-02T16:15:28.300Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/move-videos-between-workspaces</loc>
+    <lastmod>2026-06-10T18:03:59.443Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/remove-member-from-tella-workspace</loc>
+    <lastmod>2026-07-28T07:32:49.145Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/scim-provisioning</loc>
+    <lastmod>2026-07-28T07:32:49.132Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/set-default-video-permissions</loc>
+    <lastmod>2026-07-28T07:32:49.168Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/set-up-sso</loc>
+    <lastmod>2026-07-28T07:32:49.171Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/admin/transfer-workspace-ownership</loc>
+    <lastmod>2026-08-04T20:05:32.885Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/add-billing-details-to-invoice</loc>
+    <lastmod>2026-03-30T00:30:44.757Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/apply-for-tella-for-education</loc>
+    <lastmod>2026-09-02T22:06:15.039Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/cancel-free-trial</loc>
+    <lastmod>2026-07-28T07:32:49.136Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/download-tella-invoices</loc>
+    <lastmod>2026-07-28T07:32:49.140Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/extend-free-trial</loc>
+    <lastmod>2026-06-11T17:40:20.278Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/how-do-i-cancel-my-subscription</loc>
+    <lastmod>2026-07-28T07:32:49.138Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/how-the-free-trial-works</loc>
+    <lastmod>2026-07-29T01:21:18.757Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/pause-subscription</loc>
+    <lastmod>2026-07-28T07:32:49.139Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/subscribe-to-a-plan</loc>
+    <lastmod>2026-06-02T14:38:21.647Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/switch-between-pro-and-premium</loc>
+    <lastmod>2026-04-20T18:04:32.862Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/switch-billing-interval</loc>
+    <lastmod>2026-04-20T18:04:32.861Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/understanding-your-bill</loc>
+    <lastmod>2026-08-21T18:13:46.212Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/billing/workspace-shows-as-unpaid</loc>
+    <lastmod>2026-06-02T14:38:21.642Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/add-a-zoom</loc>
+    <lastmod>2026-09-02T16:13:42.020Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/add-background-music-to-your-video</loc>
+    <lastmod>2026-08-28T05:21:12.619Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/add-your-logo-to-videos</loc>
+    <lastmod>2026-05-18T08:00:08.526Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/adjust-audio-levels</loc>
+    <lastmod>2026-08-28T12:02:04.147Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/adjust-your-camera-frame</loc>
+    <lastmod>2026-08-19T19:40:26.931Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/animation-style</loc>
+    <lastmod>2026-08-19T19:40:26.935Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/blurring-and-highlighting</loc>
+    <lastmod>2026-08-28T05:21:12.618Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/change-canvas-size</loc>
+    <lastmod>2026-09-05T06:35:56.807Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/chapters</loc>
+    <lastmod>2026-08-19T19:40:26.938Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/create-your-custom-transcript-dictionary</loc>
+    <lastmod>2026-08-05T13:16:46.969Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/crop-screen-recordings</loc>
+    <lastmod>2026-08-19T19:40:26.939Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/custom-layouts</loc>
+    <lastmod>2026-08-17T20:55:08.751Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/customize-animated-cursor</loc>
+    <lastmod>2026-09-05T06:52:26.675Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/edit-a-video</loc>
+    <lastmod>2026-09-01T15:51:22.675Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/edit-the-transcript-of-a-tella-video</loc>
+    <lastmod>2026-09-01T22:18:16.843Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/editor-playback-speed</loc>
+    <lastmod>2026-08-21T23:10:02.220Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/find-replace-subtitles</loc>
+    <lastmod>2026-07-28T07:32:49.036Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/low-res-mode</loc>
+    <lastmod>2026-08-01T21:55:17.349Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/media-overlays</loc>
+    <lastmod>2026-09-01T15:47:24.257Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/mirror-or-flip-your-camera</loc>
+    <lastmod>2026-08-19T19:40:26.940Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/multi-track-timeline</loc>
+    <lastmod>2026-09-02T16:13:42.028Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/overlays</loc>
+    <lastmod>2026-08-28T05:21:12.495Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/pick-a-background</loc>
+    <lastmod>2026-08-13T07:07:30.385Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/remix-and-reuse-videos-and-clips</loc>
+    <lastmod>2026-07-28T07:47:18.692Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/remove-silences-automatically</loc>
+    <lastmod>2026-08-28T23:28:09.672Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/replace-a-section-of-your-video</loc>
+    <lastmod>2026-07-28T07:32:49.030Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/retranscribe-a-video</loc>
+    <lastmod>2026-09-01T22:18:16.846Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/show-one-word-at-a-time-in-captions</loc>
+    <lastmod>2026-08-04T07:18:12.983Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/social-safe-zones</loc>
+    <lastmod>2026-08-19T19:40:26.929Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/sound-effects</loc>
+    <lastmod>2026-08-28T05:21:12.497Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/studio-voice-audio-enhancement</loc>
+    <lastmod>2026-08-08T00:59:25.217Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/style-subtitles</loc>
+    <lastmod>2026-08-05T13:16:46.714Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/text-overlays</loc>
+    <lastmod>2026-08-28T05:21:12.498Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/trim-and-split-clips</loc>
+    <lastmod>2026-09-02T16:13:42.011Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/use-auto-layouts</loc>
+    <lastmod>2026-08-25T21:10:03.843Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/use-borders</loc>
+    <lastmod>2026-09-05T06:38:28.201Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/use-layouts</loc>
+    <lastmod>2026-09-02T16:13:42.139Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/use-media</loc>
+    <lastmod>2026-08-11T11:24:59.412Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/editing/use-multi-layouts</loc>
+    <lastmod>2026-08-11T11:24:59.417Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/embed-videos/embed-tella-videos-in-email</loc>
+    <lastmod>2026-08-08T00:57:33.412Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/embed-videos/embed-tella-videos-in-google-docs-sheets-and-slides</loc>
+    <lastmod>2026-07-28T07:32:49.013Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/embed-videos/embed-tella-videos-in-mintlify</loc>
+    <lastmod>2026-07-28T07:32:49.012Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/batch-export-videos</loc>
+    <lastmod>2026-07-09T14:51:16.100Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/change-export-speed</loc>
+    <lastmod>2026-08-21T23:10:01.578Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/change-video-speed-for-free</loc>
+    <lastmod>2026-08-21T23:10:01.577Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/download-srt-vtt-subtitles</loc>
+    <lastmod>2026-07-28T07:32:49.070Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/export-or-download-fails-or-stuck</loc>
+    <lastmod>2026-08-31T15:21:20.992Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/export-raw-recordings</loc>
+    <lastmod>2026-07-29T01:21:18.756Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/export-separate-clips</loc>
+    <lastmod>2026-08-05T13:16:46.709Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/timelapse-video</loc>
+    <lastmod>2026-08-05T13:16:46.708Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/export-videos/youtube-chapters</loc>
+    <lastmod>2026-08-19T19:40:26.929Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/batch-upload</loc>
+    <lastmod>2026-07-28T07:32:49.017Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/combine-separate-recordings</loc>
+    <lastmod>2026-06-25T20:38:18.349Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/do-you-have-any-storage-or-bandwidth-limits</loc>
+    <lastmod>2026-08-01T21:53:30.035Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/hide-or-close-editor-sidebar</loc>
+    <lastmod>2026-08-05T13:16:46.704Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/migrate-from-loom</loc>
+    <lastmod>2026-09-01T22:18:16.844Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/multiple-cameras</loc>
+    <lastmod>2026-07-28T07:32:49.018Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/tella-branding-on-videos</loc>
+    <lastmod>2026-08-05T13:16:46.709Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/usage-requirements</loc>
+    <lastmod>2026-07-06T04:38:50.160Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/use-tella-on-mobile</loc>
+    <lastmod>2026-07-06T04:38:50.162Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/virtual-camera-background</loc>
+    <lastmod>2026-08-03T19:03:49.609Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/what-audio-bitrate-do-you-record-in</loc>
+    <lastmod>2026-07-28T07:32:49.007Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/faq/what-happens-when-my-tella-subscription-ends</loc>
+    <lastmod>2026-07-28T07:32:49.006Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/actions-and-triggers-available-in-tella-zapier-integration</loc>
+    <lastmod>2026-07-28T07:32:49.022Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/agent-skills</loc>
+    <lastmod>2026-08-03T02:04:26.409Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/api-keys</loc>
+    <lastmod>2026-08-28T07:18:57.146Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/automate-help-center-article-creation-from-tella-videos-using-zapier</loc>
+    <lastmod>2026-07-28T07:32:48.910Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/automate-help-desk-articles-with-tella-and-relay-app</loc>
+    <lastmod>2026-07-28T07:32:48.909Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/connect-tella-with-zapier</loc>
+    <lastmod>2026-07-28T07:32:48.908Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/embed-tella-videos-in-linear</loc>
+    <lastmod>2026-07-28T07:32:48.908Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/intercom-integration</loc>
+    <lastmod>2026-07-28T07:32:48.903Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/linear-integration</loc>
+    <lastmod>2026-07-28T07:32:48.903Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/mcp-server</loc>
+    <lastmod>2026-08-08T00:58:26.670Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/notion-integration</loc>
+    <lastmod>2026-07-28T07:32:48.902Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/overview</loc>
+    <lastmod>2026-08-28T23:08:29.893Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/public-api-and-webhooks</loc>
+    <lastmod>2026-08-13T07:09:18.891Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/set-up-webhooks</loc>
+    <lastmod>2026-08-28T07:18:57.082Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/slack-integration</loc>
+    <lastmod>2026-07-28T07:32:48.904Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/integrations/tella-to-youtube-agent-skill</loc>
+    <lastmod>2026-07-26T06:42:20.852Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/introduction/faq</loc>
+    <lastmod>2026-08-05T13:16:46.649Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/introduction/getting-started</loc>
+    <lastmod>2026-07-12T18:33:51.707Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/introduction/glossary</loc>
+    <lastmod>2026-07-08T13:20:12.161Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/introduction/plans</loc>
+    <lastmod>2026-07-29T01:21:18.760Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/introduction/tutorials</loc>
+    <lastmod>2026-04-05T04:22:14.490Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/introduction/welcome</loc>
+    <lastmod>2026-07-12T18:33:51.709Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/mac-app/cant-record-on-mac-check-screen-camera-and-mic-permissions</loc>
+    <lastmod>2026-07-28T07:32:48.900Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/mac-app/mac-app-low-disk-space-warning</loc>
+    <lastmod>2026-08-05T13:16:46.649Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/mac-app/mac-app-system-requirements</loc>
+    <lastmod>2026-06-10T18:51:05.635Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/blur-your-camera-background</loc>
+    <lastmod>2026-08-20T14:22:23.522Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/choose-what-to-record</loc>
+    <lastmod>2026-08-20T14:22:23.523Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/grant-permissions-for-camera-mic-screen-on-the-web-app-and-chrome-extension</loc>
+    <lastmod>2026-09-01T22:18:16.847Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/re-record-clips</loc>
+    <lastmod>2026-07-28T07:32:48.891Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-a-video-using-the-chrome-extension</loc>
+    <lastmod>2026-09-05T06:57:26.227Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-a-video-using-the-mac-app</loc>
+    <lastmod>2026-08-03T19:03:49.608Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-a-video-using-the-web-app</loc>
+    <lastmod>2026-07-28T07:41:18.210Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-a-video-using-the-windows-app</loc>
+    <lastmod>2026-09-01T22:18:16.845Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-camera-only-on-mac</loc>
+    <lastmod>2026-08-03T19:03:49.611Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-faster-with-quick-mode</loc>
+    <lastmod>2026-07-10T10:42:44.057Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/record-slideshow-presentation</loc>
+    <lastmod>2026-07-28T07:32:48.893Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/recover-a-cancelled-recording</loc>
+    <lastmod>2026-06-25T20:38:18.507Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/recover-a-deleted-clip</loc>
+    <lastmod>2026-07-28T07:32:48.925Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/see-yourself-while-recording-with-picture-in-picture</loc>
+    <lastmod>2026-09-05T06:57:26.232Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/upload-existing-videos</loc>
+    <lastmod>2026-08-11T19:33:36.619Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/use-clips</loc>
+    <lastmod>2026-07-28T07:32:48.898Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/recording/use-speaker-notes-while-recording</loc>
+    <lastmod>2026-08-21T23:08:03.715Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/referrals/refer-and-earn</loc>
+    <lastmod>2026-07-28T07:32:48.899Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/adjust-viewer-playback-speed</loc>
+    <lastmod>2026-08-05T13:16:46.652Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/analytics</loc>
+    <lastmod>2026-08-21T18:13:46.168Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/comments</loc>
+    <lastmod>2026-07-28T07:32:48.884Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/customize-embed-settings</loc>
+    <lastmod>2026-08-17T08:05:57.830Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/document-generation</loc>
+    <lastmod>2026-07-28T07:32:48.886Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/domain-restriction-for-embedded-videos</loc>
+    <lastmod>2026-07-28T07:32:48.885Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/embed-tella-videos-in-circle</loc>
+    <lastmod>2026-07-28T07:32:48.889Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/embed-tella-videos-in-framer</loc>
+    <lastmod>2026-07-28T07:32:48.894Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/embed-tella-videos-in-notion</loc>
+    <lastmod>2026-07-28T07:32:48.888Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/generate-an-animated-gif-from-your-video</loc>
+    <lastmod>2026-03-24T16:00:41.182Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/hide-video-creation-date</loc>
+    <lastmod>2026-07-28T07:32:48.882Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/organize-playlists-with-groups</loc>
+    <lastmod>2026-07-08T13:20:12.162Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/organize-your-playlists</loc>
+    <lastmod>2026-08-04T07:49:54.160Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/post-videos-to-twitter</loc>
+    <lastmod>2026-07-28T07:32:48.780Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/reactions</loc>
+    <lastmod>2026-09-05T06:51:23.917Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/share-and-download-a-video</loc>
+    <lastmod>2026-08-05T13:18:28.162Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/sharing/viewer-settings</loc>
+    <lastmod>2026-07-28T07:32:48.778Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/specific-cameras/resolving-issues-with-insta360-link-controller-on-mac</loc>
+    <lastmod>2026-07-28T07:32:48.772Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/support/ai-assistant</loc>
+    <lastmod>2026-08-24T05:49:09.455Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/support/debug-camera-and-microphone-issues</loc>
+    <lastmod>2026-06-05T12:41:07.468Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/support/refund-policy</loc>
+    <lastmod>2026-04-20T17:36:34.466Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/support/support-availability</loc>
+    <lastmod>2026-07-28T07:32:48.775Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/support/support-portal</loc>
+    <lastmod>2026-08-20T00:02:17.272Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/support/tella-community</loc>
+    <lastmod>2026-07-15T19:00:57.444Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/teams/how-can-i-add-a-team-member-as-an-editor-of-your-video</loc>
+    <lastmod>2026-06-23T18:36:00.237Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/command-menu</loc>
+    <lastmod>2026-08-21T06:42:22.376Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/compress-videos-for-discord-and-email</loc>
+    <lastmod>2026-08-21T23:09:04.221Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/create-engaging-video-intros</loc>
+    <lastmod>2026-07-28T07:32:48.773Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/i-phone-demos-using-quicktime</loc>
+    <lastmod>2026-07-28T07:32:48.773Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/i-phone-demos-using-screen-mirroring</loc>
+    <lastmod>2026-07-28T07:32:48.770Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/ipad-screen-sharing</loc>
+    <lastmod>2026-07-28T07:32:48.769Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/keyboard-shortcuts</loc>
+    <lastmod>2026-08-24T15:43:59.824Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/organize-and-share-videos-with-playlists</loc>
+    <lastmod>2026-07-28T07:32:48.763Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/punch-in-zoom-in-on-your-camera</loc>
+    <lastmod>2026-08-11T11:24:59.415Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/show-keys-pressed-in-your-video</loc>
+    <lastmod>2026-07-28T07:32:48.761Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/sort-filter-and-view-videos</loc>
+    <lastmod>2026-08-05T13:16:46.311Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/tips/use-your-i-phone-as-a-webcam</loc>
+    <lastmod>2026-08-25T21:11:42.678Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/audio-and-video-out-of-sync</loc>
+    <lastmod>2026-08-17T07:28:59.048Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/browser-storage-not-working</loc>
+    <lastmod>2026-07-29T10:04:25.583Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/cant-edit-video-recorded-with-mac-app</loc>
+    <lastmod>2026-07-28T07:32:48.759Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/cant-find-my-recording</loc>
+    <lastmod>2026-06-25T20:38:18.740Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/client-side-exception-error</loc>
+    <lastmod>2026-07-28T07:32:48.758Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/fix-audio-sync-for-xlr-microphones</loc>
+    <lastmod>2026-07-28T07:32:48.756Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/i-cant-log-in-to-tella</loc>
+    <lastmod>2026-07-28T07:32:48.764Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/iphone-not-connecting-to-tella</loc>
+    <lastmod>2026-07-28T07:32:48.762Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/is-tella-down-500-errors</loc>
+    <lastmod>2026-06-10T18:03:59.677Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/my-video-doesnt-have-the-sound-from-my-computer</loc>
+    <lastmod>2026-08-19T15:13:49.239Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/my-video-has-audio-issues-big-noises-or-pops</loc>
+    <lastmod>2026-07-28T07:32:48.754Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/not-enough-storage-to-record</loc>
+    <lastmod>2026-08-01T21:52:37.604Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/record-system-audio</loc>
+    <lastmod>2026-08-05T13:16:46.316Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/recorded-video-wont-play-or-unknown-error</loc>
+    <lastmod>2026-09-01T15:50:24.808Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/rerender-video</loc>
+    <lastmod>2026-07-28T07:32:48.751Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/something-went-wrong-error</loc>
+    <lastmod>2026-09-01T15:50:24.809Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/video-slow-to-load-editor</loc>
+    <lastmod>2026-09-04T13:11:16.584Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/why-do-i-see-the-no-sound-warning</loc>
+    <lastmod>2026-07-28T07:32:48.756Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/troubleshooting/why-is-my-video-taking-so-long-to-upload</loc>
+    <lastmod>2026-08-20T14:23:16.342Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/video-metadata/change-thumbnail</loc>
+    <lastmod>2026-07-17T15:49:20.365Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/video-metadata/edit-video-title</loc>
+    <lastmod>2026-09-02T15:45:44.243Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/windows-app/cant-record-on-windows-check-camera-mic-permissions</loc>
+    <lastmod>2026-06-10T18:03:59.693Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/windows-app/windows-app-low-disk-space-warning</loc>
+    <lastmod>2026-08-05T13:16:46.307Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/help/windows-app/windows-app-system-requirements</loc>
+    <lastmod>2026-08-05T13:16:46.309Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/introduction</loc>
+    <lastmod>2026-09-01T23:19:29.097Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/mcp-server</loc>
+    <lastmod>2026-09-04T07:44:43.286Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/media-library-api</loc>
+    <lastmod>2026-08-17T08:05:57.752Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/quickstart</loc>
+    <lastmod>2026-04-27T01:37:17.963Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/rate-limiting</loc>
+    <lastmod>2026-08-27T20:28:41.171Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/versioning</loc>
+    <lastmod>2026-08-27T15:36:46.202Z</lastmod>
+  </url>
+
+  <url>
+    <loc>https://www.tella.com/docs/webhooks</loc>
+    <lastmod>2026-07-22T08:47:34.210Z</lastmod>
+  </url>
+</urlset>

@@ -1,0 +1,59 @@
+PASS  First run      opens on the system check
+PASS  Settings       tabs all open  — Branding:true Files:true Google Drive:true Captions & titles:true Recording:true System check:true
+PASS  Branding       app name changes the title bar  — shown=Sweep Studio saved=Sweep Studio
+PASS  Branding       choose a logo (PNG) shows it in settings and the title bar  — settings=true bar=true saved=logo-muwab0cm.png
+PASS  Branding       remove logo
+PASS  Branding       every colourway applies  — 8 colourways, 8 distinct accents
+PASS  Branding       light colourway switches to light theme
+PASS  Branding       custom brand + background colours  — #ff3366 #102030
+PASS  Branding       reset colours
+PASS  Files          export folder: change location  — shown=/var/folders/_x/8tj60m913r53vm2h8994wc6c0000gn/T/ks-sweep-uRfTOh/Exports here
+PASS  Files          export folder: back to Downloads
+PASS  Files          recordings folder: move library to a new location  — Exports here · Moved 1 item to the new location. · 1 project(s)
+PASS  Files          recordings folder: back to the default
+PASS  Files          “Show in Finder” has a handler
+PASS  Drive          not-connected screen offers a way in  — Google DriveConnect a Google account and exported videos upload themselves, file
+PASS  Drive          own-client form rejects a bad client id
+PASS  Captions       tab shows engine and models  — model present
+PASS  Captions       save + remove an AI key (never shown back)  — saved=true leaked=false removed=true
+PASS  Recording      countdown, login and camera delay save  — countdown=5 delay=40 login=false
+PASS  System         check again + walkthrough switch + reset  — 7 green · off=true · reset=true
+PASS  Settings       Done and Escape close it
+PASS  Library        walkthrough plays and replays  — 6 steps
+PASS  Library        new folder
+PASS  Library        rename folder
+PASS  Library        drag a video onto a folder
+PASS  Library        folder view, “Not in a folder”, “All videos”  — 1/0/1
+PASS  Library        move menu: take out of folder
+PASS  Library        move menu: into a folder
+PASS  Library        delete folder keeps the video
+PASS  Library        hover previews
+PASS  Library        tooltips on controls  — Record your screen, with or without the camera
+PASS  Recorder       opens, walkthrough runs, controls respond  — tour=true fps=true selects=3 perms=4
+PASS  Editor         opens the video
+PASS  Editor         every tool opens, with a walkthrough  — Setup:ok Cut:ok+tour Layout:ok+tour Zoom:ok+tour Style:ok+tour Cursor:ok+tour Text:ok+tour Audio:ok+tour Captions:ok+tour Export:ok+tour
+PASS  Editor         ? button replays the tool walkthrough
+PASS  Setup          rename, canvas presets  — 1920×1200 1920×1080 1920×1200 1440×1080 1080×1080 1080×1350 1080×1920
+FAIL  Cut            split, select, delete, restore marker, undo/redo  — split=30 delete=29 marks=27 undo=30 restore=28
+PASS  Cut            trim by dragging an edge  — [{"start":0,"end":19.725},{"start":41.37,"end":41.77},{"start":72.51,"end":73.11},{"start":102.77,"end":103.35},{"start":114.59,"end":115.03},{"start":138.81,"end":139.39},{"start":148.75,"end":149.21},{"start":157.71,"end":158.19},{"start":169.73,"end":170.21},{"start":180.37,"end":180.89},{"start":190.49,"end":191.19},{"start":223.17,"end":224.17},{"start":224.69,"end":225.33},{"start":231.29,"end":231.85},{"start":256.59,"end":257.35},{"start":259.85,"end":260.29},{"start":295.81,"end":296.47},{"start":296.99,"end":297.61},{"start":323.45,"end":323.95},{"start":335.87,"end":336.35},{"start":339.87,"end":341.07},{"start":341.97,"end":343.03},{"start":350.29,"end":351.43},{"start":352.01,"end":352.73},{"start":358.47,"end":359.17},{"start":367.61,"end":368.21},{"start":368.83,"end":369.88}]
+PASS  Cut            dead-space sliders + remove + restore all  — No dead space found at this setting. Lower the pause length 
+PASS  Layout         every layout, fit, shape, sliders, colour, mirror, corner, nudge  — bubble,split,screen-dominant,screen,camera · shape=rounded size=0.3 zoom=1.4 border=4 colour=#00ff88 pos=top-left nudge=0
+PASS  Layout         drag the camera on the video  — {"x":0.23631359313401773,"y":0.27196721311475414}
+PASS  Zoom           add, select, follow, scale, ease, target, delete, clear, auto toggle  — before=4 added=1 regenerate=4
+PASS  Style          background type, swatches, colours, angle, brand, frame  — #123456 #aa0000→#0000aa #FFFFFF33
+PASS  Cursor         toggle, look, every slider
+PASS  Text           headline/text/blur, every control, drag on video, delete  — edit=true moved=true
+PASS  Text           timeline drag of a text block  — 36.99 → 50.83
+PASS  Audio          levels, section volume, mute, music, music level  — music=music.m4a 
+PASS  Captions       transcribe with the built-in engine  — 1301 words
+PASS  Captions       word cut, remove pauses, SRT, undo cuts, styling  — cuts 1→0
+PASS  Timeline       play/pause, zoom, fit, mute, volume, undo/redo buttons, text buttons  — 1:11.73→1:13.07 zoom 36942→1044px text 2→3→2
+PASS  Shortcuts      space, S, ⌫, arrows, tool keys  — split 2→3
+PASS  Export         settings and a real export  — Exported
+PASS  Editor         Settings cog and back to library
+PASS  Library        delete a video
+
+files written: export.mp4 387.9 MB, Sweep-renamed-video.srt
+
+53 of 54 checks passed
+exit 1

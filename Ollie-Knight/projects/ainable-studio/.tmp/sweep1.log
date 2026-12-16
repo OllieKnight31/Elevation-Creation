@@ -1,0 +1,81 @@
+PASS  First run      opens on the system check
+PASS  Settings       tabs all open  — Branding:true Files:true Google Drive:true Captions & titles:true Recording:true System check:true
+PASS  Branding       app name changes the title bar  — shown=Sweep Studio saved=Sweep Studio
+PASS  Branding       choose a logo (PNG) shows it in settings and the title bar  — settings=true bar=true saved=logo-mus8r2v7.png
+PASS  Branding       remove logo
+PASS  Branding       every colourway applies  — 8 colourways, 8 distinct accents
+PASS  Branding       light colourway switches to light theme
+PASS  Branding       custom brand + background colours  — #ff3366 #102030
+PASS  Branding       reset colours
+PASS  Files          export folder: change location  — shown=/var/folders/_x/8tj60m913r53vm2h8994wc6c0000gn/T/ks-sweep-IWESFJ/Exports here
+PASS  Files          export folder: back to Downloads
+PASS  Files          recordings folder: move library to a new location  — Exports here · Moved 1 item to the new location. · 1 project(s)
+PASS  Files          recordings folder: back to the default
+PASS  Files          “Show in Finder” has a handler
+PASS  Drive          not-connected screen offers a way in  — Google DriveConnect a Google account and exported videos upload themselves, file
+PASS  Drive          own-client form rejects a bad client id
+PASS  Captions       tab shows engine and models  — model present
+PASS  Captions       save + remove an AI key (never shown back)  — saved=true leaked=false removed=true
+PASS  Recording      countdown, login and camera delay save  — countdown=5 delay=40 login=false
+PASS  System         check again + walkthrough switch + reset  — 7 green · off=true · reset=true
+PASS  Settings       Done and Escape close it
+PASS  Library        walkthrough plays and replays  — 6 steps
+PASS  Library        new folder
+PASS  Library        rename folder
+FAIL  Library        drag a video onto a folder  — TypeError: Cannot read properties of null (reading 'dispatchEvent')
+FAIL  Library        folder view, “Not in a folder”, “All videos”  — 0/1/1
+FAIL  Library        move menu: take out of folder  — Error: control not found
+PASS  Library        move menu: into a folder
+PASS  Library        delete folder keeps the video
+PASS  Library        hover previews
+PASS  Library        tooltips on controls  — Record your screen, with or without the camera
+PASS  Recorder       opens, walkthrough runs, controls respond  — tour=true fps=true selects=3 perms=4
+PASS  Editor         opens the video
+PASS  Editor         every tool opens, with a walkthrough  — Setup:ok Cut:ok+tour Layout:ok+tour Zoom:ok+tour Style:ok+tour Cursor:ok+tour Text:ok+tour Audio:ok+tour Captions:ok+tour Export:ok+tour
+PASS  Editor         ? button replays the tool walkthrough
+PASS  Setup          rename, canvas presets  — 1920×1200 1920×1080 1920×1200 1440×1080 1080×1080 1080×1350 1080×1920
+PASS  Cut            split, select, delete, restore marker, undo/redo  — split=2 delete=1 marks=1 undo=2 restore=2
+PASS  Cut            trim by dragging an edge  — [{"start":0,"end":0.44}]
+PASS  Cut            dead-space sliders + remove + restore all  — No dead space found at this setting. Lower the pause length 
+FAIL  Layout         every layout, fit, shape, sliders, colour, mirror, corner, nudge  — bubble,bubble,bubble,bubble,bubble · shape=rounded size=0.3 zoom=1.4 border=4 colour=#00ff88 pos=top-left nudge=0
+PASS  Layout         drag the camera on the video  — {"x":0.23631359313401773,"y":0.27196721311475414}
+PASS  Zoom           add, select, follow, scale, ease, target, delete, clear, auto toggle  — before=0 added=1 regenerate=no clicks
+FAIL  Style          background type, swatches, colours, angle, brand, frame  — #0B0B0F #0B0B0F→#1C1F2B #FFFFFF33
+PASS  Cursor         toggle, look, every slider
+FAIL  Text           headline/text/blur, every control, drag on video, delete  — edit=true moved=false
+PASS  Text           timeline drag of a text block  — 0.79 → 1.09
+PASS  Audio          levels, section volume, mute, music, music level  — music=logo.png
+PASS  Captions       transcribe with the built-in engine  — No speech found in this clip.
+PASS  Captions       word cut, remove pauses, SRT, undo cuts, styling  — no speech in this clip — skipped
+FAIL  Timeline       play/pause, zoom, fit, mute, volume, undo/redo buttons, text buttons  — 0:01.56→0:02.92 zoom 811→1044px text 2→3→2
+PASS  Shortcuts      space, S, ⌫, arrows, tool keys  — split 2→3
+FAIL  Export         settings and a real export  — Failed: Error invoking remote method 'export:mux': Error: ffmpeg exited 1
+x3](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 2 kb/s (default)
+    Metadata:
+      creation_time   : 2026-09-07T09:40:31.000000Z
+      handler_name    : Core Media Audio
+      vendor_id       : [0][0][0][0]
+Input #2, mov,mp4,m4a,3gp,3g2,mj2, from '/var/folders/_x/8tj60m913r53vm2h8994wc6c0000gn/T/knight-studio/prj_sweep0000000.video.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomavc1mp41
+    creation_time   : 2026-10-03T10:22:00.000000Z
+  Duration: 00:00:07.83, start: 0.000000, bitrate: 3693 kb/s
+  Stream #2:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1200, 3692 kb/s, 30 fps, 30 tbr, 30 tbn (default)
+    Metadata:
+      creation_time   : 2026-10-03T10:22:00.000000Z
+      handler_name    : mp4-muxer-hdlr
+      vendor_id       : [0][0][0][0]
+Input #3, png_pipe, from '/var/folders/_x/8tj60m913r53vm2h8994wc6c0000gn/T/ks-sweep-IWESFJ/assets/logo.png':
+  Duration: N/A, bitrate: N/A
+  Stream #3:0: Video: png, rgba(pc), 1024x1024, 25 fps, 25 tbr, 25 tbn
+Stream specifier ':a' in filtergraph description [0:a:1]atrim=0:3.14,asetpts=PTS-STARTPTS,volume=0.3[s0];[0:a:0]atrim=0:3.14,asetpts=PTS-STARTPTS,volume=1.5[m0];[s0][m0]amix=inputs=2:normalize=0:dropout_transition=0[a0];[1:a:1]atrim=3.14:7.850023416,asetpts=PTS-STARTPTS,volume=0.3[s1];[1:a:0]atrim=3.14:7.850023416,asetpts=PTS-STARTPTS,volume=1.5[m1];[s1][m1]amix=inputs=2:normalize=0:dropout_transition=0[a1];[a0][a1]concat=n=2:v=0:a=1,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[spoken];[spoken]loudnorm=I=-16:TP=-1.5:LRA=11:measured_I=-39.45:measured_TP=-18.69:measured_LRA=2.6:measured_thresh=-49.45:offset=0.95:linear=true:print_format=summary,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[spokenN];[3:a]volume=0.3,aformat=sample_fmts=fltp:sample_rates=48000:channel_layouts=stereo[bed];[spokenN][bed]amix=inputs=2:duration=first:normalize=0[aout] matches no streams.
+
+PASS  Editor         Settings cog and back to library
+PASS  Library        delete a video
+
+files written: export.mp4 0.0 MB
+
+46 of 54 checks passed
+exit 1

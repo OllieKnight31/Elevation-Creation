@@ -1,0 +1,43 @@
+
+> knight-studio@0.4.0 dist
+> npm run native && npm run build:renderer && CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --mac --universal
+
+
+> knight-studio@0.4.0 native
+> bash native/build.sh
+
+built -> /Users/oliverknight/Jarvis/clients/Ollie/tella-clone/native/bin/knightcap (x86_64 arm64)
+
+> knight-studio@0.4.0 build:renderer
+> node build/check-ipc.js && vite build
+
+IPC check ok — 74 channels, all handled.
+vite v7.3.6 building client environment for production...
+transforming...
+✓ 51 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:   0.27 kB
+dist/assets/index-pXnrmN3p.css   27.96 kB │ gzip:   6.29 kB
+dist/assets/index-CjFv6UGk.js   396.99 kB │ gzip: 126.29 kB
+✓ built in 638ms
+  • electron-builder  version=26.15.3 os=25.5.0
+  • loaded configuration  file=package.json ("build" field)
+  • executing @electron/rebuild  electronVersion=44.2.0 arch=x64 buildFromSource=false workspaceRoot=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone projectDir=./ appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=darwin arch=x64 electron=44.2.0 appOutDir=release/mac-universal-x64-temp
+  • downloaded      label=electron progress=100%
+
+  • downloaded electron zip extracted successfully  output=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone/release/mac-universal-x64-temp
+  • searching for node modules  pm=npm searchDir=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone
+  • executing @electron/rebuild  electronVersion=44.2.0 arch=arm64 buildFromSource=false workspaceRoot=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone projectDir=./ appDir=./
+  • installing native dependencies  arch=arm64
+  • completed installing native dependencies
+  • packaging       platform=darwin arch=arm64 electron=44.2.0 appOutDir=release/mac-universal-arm64-temp
+  • downloaded      label=electron progress=100%
+  • downloaded electron zip extracted successfully  output=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone/release/mac-universal-arm64-temp
+  • searching for node modules  pm=npm searchDir=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone
+  • packaging       platform=darwin arch=universal electron=44.2.0 appOutDir=release/mac-universal
+  • skipped macOS application code signing  reason=, see https://electron.build/code-signing CSC_IDENTITY_AUTO_DISCOVERY=false
+exit 0

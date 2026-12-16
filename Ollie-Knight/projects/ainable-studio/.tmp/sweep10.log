@@ -1,0 +1,59 @@
+PASS  First run      opens on the system check
+PASS  Settings       tabs all open  — Branding:true Files:true Google Drive:true Captions & titles:true Recording:true System check:true
+PASS  Branding       app name changes the title bar  — shown=Sweep Studio saved=Sweep Studio
+PASS  Branding       choose a logo (PNG) shows it in settings and the title bar  — settings=true bar=true saved=logo-muwb9dr7.png
+PASS  Branding       remove logo  — name hides=true logo fits its box=true
+PASS  Branding       every colourway applies  — 8 colourways, 8 distinct accents
+PASS  Branding       light colourway switches to light theme
+PASS  Branding       custom brand + background colours  — #ff3366 #102030
+PASS  Branding       reset colours
+PASS  Files          export folder: change location  — shown=/var/folders/_x/8tj60m913r53vm2h8994wc6c0000gn/T/ks-sweep-kYPt9k/Exports here
+PASS  Files          export folder: back to Downloads
+PASS  Files          recordings folder: move library to a new location  — Exports here · Moved 1 item to the new location. · 1 project(s)
+PASS  Files          recordings folder: back to the default
+PASS  Files          “Show in Finder” has a handler
+PASS  Drive          not-connected screen offers a way in  — Google DriveConnect a Google account and exported videos upload themselves, file
+PASS  Drive          own-client form rejects a bad client id
+PASS  Captions       tab shows engine and models  — model present
+PASS  Captions       save + remove an AI key (never shown back)  — saved=true leaked=false removed=true
+PASS  Recording      countdown, login and camera delay save  — countdown=5 delay=40 login=false
+PASS  System         check again + walkthrough switch + reset  — 7 green · off=true · reset=true
+PASS  Settings       Done and Escape close it
+PASS  Library        walkthrough plays and replays  — 6 steps
+PASS  Library        new folder
+PASS  Library        rename folder
+PASS  Library        drag a video onto a folder
+PASS  Library        folder view, “Not in a folder”, “All videos”  — 1/0/1
+PASS  Library        move menu: take out of folder
+PASS  Library        move menu: into a folder
+PASS  Library        delete folder keeps the video
+PASS  Library        hover previews
+PASS  Library        tooltips on controls  — Record your screen, with or without the camera
+PASS  Recorder       opens, walkthrough runs, controls respond  — tour=true fps=true selects=3 perms=4
+PASS  Editor         opens the video
+PASS  Editor         every tool opens, with a walkthrough  — Setup:ok Cut:ok+tour Layout:ok+tour Zoom:ok+tour Style:ok+tour Cursor:ok+tour Text:ok+tour Audio:ok+tour Captions:ok+tour Export:ok+tour
+PASS  Editor         ? button replays the tool walkthrough
+PASS  Setup          rename, canvas presets  — 1920×1200 1920×1080 1920×1200 1440×1080 1080×1080 1080×1350 1080×1920
+PASS  Cut            split, select, delete, restore marker, undo/redo  — sections 1→2→1, undo 2, redo 1, cut markers 1→0
+PASS  Cut            trim by dragging an edge  — [{"start":0,"end":0.44}]
+PASS  Cut            dead-space sliders + remove + restore all  — No dead space found at this setting. Lower the pause length 
+PASS  Layout         every layout, fit, shape, sliders, colour, mirror, corner, nudge  — bubble,split,screen-dominant,screen,camera · shape=rounded size=0.3 zoom=1.4 border=4 colour=#00ff88 pos=top-left nudge=0
+PASS  Layout         drag the camera on the video  — {"x":0.23631359313401773,"y":0.27196721311475414}
+PASS  Zoom           add, select, follow, scale, ease, target, delete, clear, auto toggle  — before=0 added=1 regenerate=no clicks
+PASS  Style          background type, swatches, colours, angle, brand, frame  — #123456 #aa0000→#0000aa #FFFFFF33
+PASS  Cursor         toggle, look, every slider
+PASS  Text           headline/text/blur, every control, drag on video, delete  — edit=true moved=true
+PASS  Text           timeline drag of a text block  — 0.79 → 1.09
+PASS  Audio          levels, section volume, mute, music, music level  — music=music.m4a 
+PASS  Captions       transcribe with the built-in engine  — No speech found in this clip.
+PASS  Captions       word cut, remove pauses, SRT, undo cuts, styling  — no speech in this clip — skipped
+PASS  Timeline       play/pause, zoom, fit, mute, volume, undo/redo buttons, text buttons  — 0:01.95→0:03.35 zoom 811→1044px text 2→3→2
+PASS  Shortcuts      space, S, ⌫, arrows, tool keys  — split 2→3
+PASS  Export         settings and a real export  — Exported
+PASS  Editor         Settings cog and back to library
+PASS  Library        delete a video
+
+files written: export.mp4 3.9 MB
+
+54 of 54 checks passed
+exit 0

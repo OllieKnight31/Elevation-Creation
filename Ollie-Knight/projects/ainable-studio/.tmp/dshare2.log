@@ -1,0 +1,16 @@
+PASS  App          Drive is connected and the Export panel offers a share page without any other setup  — signed in as a Google account
+PASS  Export       one export: uploads to Drive and makes the share page  — Exported and uploaded · ✓ Share page ready
+PASS  Export       the link is short and stable, and the embed code is offered  — http://127.0.0.1:65190/d?m=1NGIb32liy9KCAkfSxOndk_tdBhSzmQld
+PASS  Browser      the page opens in the app’s design: logo, brand name, brand colours, title and transcript  — Setting up a new client · “Acme Training” · logo 1024px · accent #3B82F6 · background rgb(11, 16, 32) · 43 transcript lines
+PASS  Browser      the video is shown by Google Drive’s player, framed inside the page  — 1020×574 · https://drive.google.com/file/d/1k6x6RALzjmx-CKBsDL45MEGyQ0HJeGWT/preview
+PASS  Browser      Google serves that player to anyone, without signing in, and allows it inside another page  — HTTP 200 · x-frame-options: none
+PASS  Browser      the embed code shows only the player, filling its frame  — 1280×813
+PASS  App          “Update page” keeps the same link and carries a new title  — Ib32liy9KCAkfSxOndk_tdBhSzmQld
+PASS  Browser      the same link now shows the new title  — Setting up a client — updated
+PASS  Library      the Share button on the video copies its link  — button “Shared” · ✓ Share link copied — paste it wherever you want to send “Se
+PASS  Library      Share on a video with no page yet makes one from the copy already in Drive  — Share link · new page made
+PASS  Browser      a page that was taken down says so; the new page works  — old link: “This video is no longer shared
+T” · new link: Setting up a client — updated
+
+temporary Drive folder deleted
+exit 0

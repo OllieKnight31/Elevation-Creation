@@ -1,0 +1,152 @@
+PASS  First run      opens on the system check
+PASS  Settings       tabs all open  — Branding:true Account:true Files:true Google Drive:true Databases:true Share pages:true Webhook:true Captions & titles:true Recording:true System check:true Updates:true
+PASS  Branding       app name changes the title bar  — shown=Sweep Studio saved=Sweep Studio
+PASS  Branding       choose a logo (PNG) shows it in settings and the title bar  — settings=true bar=true saved=logo-muz6548z.png
+PASS  Branding       remove logo  — name hides=true logo fits its box=true
+PASS  Branding       every colourway applies  — 8 colourways, 8 distinct accents
+PASS  Branding       light colourway switches to light theme
+PASS  Branding       custom brand + background colours  — #ff3366 #102030
+PASS  Branding       reset colours
+PASS  Files          export folder: change location  — shown=/var/folders/_x/8tj60m913r53vm2h8994wc6c0000gn/T/ks-sweep-2s2GzL/Exports here
+PASS  Files          export folder: back to Downloads
+PASS  Files          save exports without asking: straight to the folder, never overwriting  — Exports here/Sweep clip.mp4
+PASS  Files          recordings folder: move library to a new location  — Exports here · Moved 1 item to the new location. · 1 project(s)
+PASS  Files          recordings folder: back to the default
+PASS  Files          “Show in Finder” has a handler
+PASS  Drive          not-connected screen offers a way in  — Google DriveConnect a Google account and exported videos upload themselves, file
+PASS  Drive          own-client form rejects a bad client id
+PASS  Databases      tutorial video and written guide on each connection  — notion: steps=5 poster=true video=1133KB · airtable: steps=5 poster=true video=960KB · supabase: steps=5 poster=true video=1224KB
+PASS  Databases      Notion: wrong key is explained, right key passes the test  — 5 steps passed · connected to Videos
+PASS  Databases      Airtable: wrong key is explained, right key passes the test  — 5 steps passed · connected to Videos
+PASS  Databases      Supabase: missing table points at the setup, which lists the table  — Supabase is not working yet.Reach the projectThe project answered and accepted the key.Fin
+PASS  Databases      Supabase: passes once the table exists; file storage can be switched on  — 4 steps passed · bucket=videos
+PASS  Databases      “Add every export” switch and Disconnect
+PASS  Captions       tab shows engine and models  — model present
+PASS  Captions       save + remove an AI key (never shown back)  — saved=true leaked=false removed=true
+PASS  Recording      countdown, login and camera delay save  — countdown=5 delay=40 login=false
+PASS  System         check again + walkthrough switch + reset  — 7 green · off=true · reset=true
+PASS  Settings       Done and Escape close it
+PASS  Library        walkthrough plays and replays  — 6 steps
+PASS  Library        new folder
+PASS  Library        rename folder
+PASS  Library        drag a video onto a folder
+PASS  Library        folder view, “Not in a folder”, “All videos”  — 1/0/1
+PASS  Library        move menu: take out of folder
+PASS  Library        move menu: into a folder
+PASS  Library        delete folder keeps the video
+PASS  Library        hover previews
+PASS  Library        tooltips on controls  — Record your screen, with or without the camera
+PASS  Recorder       opens, walkthrough runs, controls respond  — tour=true fps=true selects=3 perms=4
+PASS  Editor         opens the video
+PASS  Editor         every tool opens, with a walkthrough  — Setup:ok Cut:ok+tour Layout:ok+tour Zoom:ok+tour Style:ok+tour Cursor:ok+tour Text:ok+tour Audio:ok+tour Captions:ok+tour Export:ok+tour
+PASS  Editor         ? button replays the tool walkthrough
+PASS  Setup          rename, canvas presets  — 1920×1200 1920×1080 1920×1200 1440×1080 1080×1080 1080×1350 1080×1920
+PASS  Cut            split, select, delete, restore marker, undo/redo  — sections 1→2→1, undo 2, redo 1, cut markers 1→0
+PASS  Cut            trim by dragging an edge  — [{"start":0,"end":0.523}]
+PASS  Cut            dead-space sliders + remove + restore all  — settings saved=true ({"thresholdDb":-40,"minSeconds":0.4,"pad":0.05}) · ran=true · restored=true · No dead space found at this setting. Low
+PASS  Layout         every layout, fit, shape, sliders, colour, mirror, corner, nudge  — bubble,split,screen-dominant,screen,camera · shape=rounded size=0.3 zoom=1.4 border=4 colour=#00ff88 pos=top-left nudge=0
+PASS  Layout         drag the camera on the video  — {"x":0.26272079474046295,"y":0.29309278350515466}
+PASS  Zoom           add, select, follow, scale, ease, target, delete, clear, auto toggle  — before=0 added=1 regenerate=no clicks
+PASS  Style          background type, swatches, colours, angle, brand, frame  — #123456 #aa0000→#0000aa #FFFFFF33
+PASS  Cursor         toggle, look, every slider
+PASS  Text           headline/text/blur, every control, drag on video, delete  — edit=true moved=true
+PASS  Text           timeline drag of a text block  — 0.79 → 1.15
+PASS  Audio          levels, section volume, mute, music, music level  — music=music.m4a 
+PASS  Captions       transcribe with the built-in engine  — No speech found in this clip.
+PASS  Captions       word cut, remove pauses, SRT, undo cuts, styling  — no speech in this clip — skipped
+PASS  Timeline       play/pause, zoom, fit, mute, volume, undo/redo buttons, text buttons  — 0:01.94→0:03.26 zoom 811→884px text 2→3→2
+PASS  Shortcuts      space, S, ⌫, arrows, tool keys  — split 2→3
+PASS  Export         settings and a real export  — The view counter has not been set up in this Supabase project yet. Press “Copy the table setup” in Settings → Databases → Supabase, paste it into the SQL Editor and run it — it now includes the share page part. / Exported / ✓ Added to Notion / ✓ Added to Airtable / ✓ Added to Supabase, with the video file / ✓ Share page ready · ✓ Added to Notion · ✓ Added to Airtable · ✓ Added to Supabase, with the video file
+PASS  Editor         Settings cog and back to library
+PASS  Library        delete a video
+PASS  Databases      the export arrived in all three, with the file stored in Supabase  — Notion “Sweep renamed video”, Airtable “Sweep renamed video”, Supabase 7.9s + 3824KB file
+PASS  Webhook        a bad address is refused with a reason  — The address has to start with https://
+PASS  Webhook        save, send a test: delivered, signed, marked Working  — The webhook is working.Send a sample videoDelivered — the address answered HTTP 200. Check it arrived in the other tool.
+PASS  Webhook        the test message carries every field and a valid signature  — event=test fields=13
+PASS  Webhook        an address that answers with an error is reported, and un-proves the connection  — The webhook is not working yet.Send a sample videoThe address answered with an error (HTTP 500).
+PASS  Webhook        switch off and on, then working again
+PASS  Share          setup screen: tutorial video, five steps, table setup to copy  — Saved — not tested yet
+PASS  Share          a bucket that is not public is caught, with the fix  — 1 steps passed · Saved — not tested yet ·  file was stored, but it cannot be opened without signing in (HTTP 400). Open the “videos” bucket in Supabase → Storage and switch on “Public bucket”.
+PASS  Share          a missing public key is caught, with the fix  — 2 steps passed · Saved — not tested yet ·  without signing in.Count a viewPaste the public key (called “anon” or “publishable”) above. Share pages work without it, but views cannot be counted.
+PASS  Share          a view counter that was never set up is caught, with the fix  — 2 steps passed · Saved — not tested yet · t yet. Press “Copy the table setup” in Settings → Databases → Supabase, paste it into the SQL Editor and run it — it now includes the share page part.
+PASS  Share          passes once the table setup has been run: all seven steps  — 7 steps passed · Working, and counting views · tched.Check the public key is safe to publishIt can add to the count and nothing else.Remove the testRemoved.Open the share page127.0.0.1:61378 is up.
+PASS  Share          a public key that could read the view list is caught  — 4 steps passed · Saved — not tested yet · fe to publishThe public key can read the list of views. Run the table setup again in the SQL Editor — it locks the table so only this app can read it.
+PASS  Share          running the table setup again repairs it  — 7 steps passed · Working, and counting views · tched.Check the public key is safe to publishIt can add to the count and nothing else.Remove the testRemoved.Open the share page127.0.0.1:61378 is up.
+PASS  Share          the test cleaned up after itself  — files=0
+PASS  Share          a wrong share page address is refused; a custom one saves and resets  — The share page address should start with https://
+PASS  AI             key saved for the write-up
+PASS  Editor         opens the spoken recording
+PASS  Filler words   transcribe: the “um”s and “uh”s are heard and highlighted  — 140 words · fillers: Um, uh, Um, uh, Um,
+PASS  Filler words   one press cuts them all; captions lose them; ⌘Z brings them back  — 5 fillers → 5 cuts → undo 0 → redo 5
+PASS  Filler words   cut words are gone from the captions and from what is sent on  — 5 fillers all inside cuts, 2.1s removed
+PASS  Templates      save this look, change the video, apply the template: the look comes back  — “Sweep look” saved. · look restored=true · cuts untouched
+PASS  Templates      one undo removes an applied template; saving the same name updates it  — “sweep LOOK” updated.
+PASS  Templates      “Start every new video with this”: a new video gets the look; delete clears it  — new video inherits=true · after delete, new video is plain=true
+PASS  Write-up       a rejected AI key is explained in plain words  — Claude does not accept that API key. Paste it again in Settings → Captions & titles.
+PASS  Write-up       an AI account with no credit is explained in plain words  — The Claude account behind this key has no credit left. Add credit at console.anthropic.com → Billing.
+PASS  Write-up       writes a summary and chapters; they can be edited and are saved with the video  — 3 chapters, 6 steps · “This video walks through 13 points, starting with: Hey team.…”
+PASS  Write-up       the request: right model, structured answer, the edited transcript only (no fillers)  — 13 timed lines, model claude-opus-5-5
+PASS  Export         the hand-off switches are offered
+PASS  Export         one export: write-up, share page, database row and webhook, each reported  — ✓ Added to Notion · ✓ Added to Airtable · ✓ Added to Supabase · ✓ Summary and 3 chapters written · ✓ Share page ready · ✓ Webhook told
+PASS  Share          in storage: the video, a poster and the page’s description, with title, summary, chapters, steps and captions  — 3 files · video 53.7 MB · 42 caption lines · secret key not published
+PASS  Databases      the Supabase row carries the share link, summary, chapters and the edited transcript  — share_url ✓ · chapters “0:00 Getting started | 0:14 The main steps | 0:27 Finishing up”
+PASS  Webhook        the export message carries the share link, embed code, summary, chapters and transcript, signed  — event=video.exported · 13 fields · signature valid
+PASS  Write-up       written once, automatically, as part of the export  — 1 request
+PASS  Share page     opens in a browser with the video, title, summary, chapters, steps, transcript and captions  — 3 chapters · 6 steps · 42 transcript lines · brand “Sweep Studio” #C8A24A
+PASS  Share page     chapters and steps jump to their moment, and the current chapter and line light up  — played to 5.6s · chapter → 29.4s · step → 7.4s
+PASS  Metrics        one view recorded, counting only time actually played (skipping ahead is not watching)  — recorded 9.1s watched of 42.1s · actually played ≈ 9.5s
+PASS  Embed          the embed code shows only the video, filling its frame, at the video’s shape  — embedded frame 800×450 · page chrome hidden · played 2.9s inside it
+PASS  Metrics        the app shows the numbers: views, average watch time, percent watched  — 2views · 0:06average watch time · 14%of the video watched
+PASS  Share page     a link to a video that does not exist says so plainly  — This video is no longer sharedThe person who shared it has taken it down, or the link is w
+PASS  Share page     a broken link says so plainly  — This link is incompleteAsk whoever sent it to copy the share link again.
+PASS  Written SOP    builds the document, with a screenshot for every step  — ✓ 6 steps, 6 with a screenshot
+PASS  Written SOP    the files: a web page and a PDF, numbered steps, a different picture per step, a link back to the video  — 6 steps · 6 screenshots (all different) · PDF 573 KB, 4 pages
+PASS  Share          “Update page” keeps the same link and carries the new title  — F127.0.0.1%3A61363&b=videos&v=qzw1txDitI
+PASS  Share          the old copy of the video is removed from storage; nothing piles up  — 3 files · title “Setting up a client (v2)”
+PASS  Share          a video too large for the storage plan is shared as a smaller copy instead of failing  — A smaller copy is shared, because the full-size file is larger than your Supabase storage allows.
+PASS  Share          the smaller copy fits the limit and plays  — 2.32 MB (limit 32.19 MB) · 720p, played 1.9s
+PASS  Share          when even the smaller copy will not fit, it says why and the existing page is left working  — Even a smaller copy of this video is larger than this Supabase project allows for one file. Raise the limit un
+PASS  Share          …the page from before still loads
+PASS  Share          “Take down” removes the page; the link is offered again
+PASS  Share          after taking down: files gone, the link says so, the view history is kept  — 0 files left · 3 views kept · “This video is no longer sharedThe person”
+PASS  Share          “Share the last export now” makes a fresh page without exporting again  — 0views0:00average watch time0%of the video watched
+PASS  Account        an address that is not an email is refused; a code is sent to a real one  — That does not look like an email address.
+PASS  Account        a wrong code is refused; the right one signs in and makes you admin of a new workspace  — Admin of Sweepco videos
+PASS  Account        the workspace can be renamed; the sign-in is kept in the private store, not in settings  — Share with peopleKeep the shared copy up to dateShare…Signed
+PASS  Sharing        “Share…” uploads the last export and opens the Share box  — 1:61378/watch?v=wSIPxB5iXJDa
+PASS  Sharing        the video and its poster are stored under a long random path in your workspace  — videos/e5f01f72-9ff1-4902-934b-06f794db64d7/xYhU9LflN1ffkMhUJr1mPSn4/p
+PASS  Sharing        a bad address is refused; two people are added as required viewers  — client@acme.comThis video · RequiredNot opened yetRemove | hire@acme.comThis video · RequiredNot opened yetRemove
+PASS  Viewer         an invited-only link asks a visitor to sign in and reveals nothing about the video  — Sign in to watch This video was shared with specific people. Sign in w
+PASS  Viewer         someone it was not shared with is told so, and still sees nothing  — You do not have access This video has not been shared with stranger@else.com. Ask the pers
+PASS  Viewer         an invited person signs in with an emailed code and gets the video, marked as required viewing  — Setting up a client (v2) · Required viewing Watch it through to mark it complete
+PASS  Viewer         watching part of it is recorded against their name, and the page shows their progress  — played 5.9s → 22% · “Required viewing 22% watched so far”
+PASS  Completion     skipping to the end does not count as finishing  — 44% after jumping to the last 3 seconds
+PASS  Completion     coming back and watching the rest completes it; they stayed signed in between visits  — “Required viewing 44% watched so far” → “✓ Completed Required viewing — done.” · stored 100|true
+PASS  Viewer         “Shared with me” lists their videos with progress, and links to each  — Shared with me client@acme.com Sign out Your videos 0:42 Setting up a client (v2) Sweep Co ✓ Completed
+PASS  Viewer         a person who has not watched their required video sees it under “To watch”  — Shared with me hire@acme.com Sign out To watch · 1 required 0:42 Setting up a client (v2) Sweep Co Required
+PASS  Viewer         signing out returns to the sign-in page
+PASS  Sharing        the Share box shows who watched, how much, and who has finished the required viewing  — client@acme.comThis video · RequiredCompleted · just nowRemo · views 2 / 0:24 / 59%
+PASS  Sharing        “Anyone with the link” turns on the embed code  — link
+PASS  Sharing        with the link open, anyone can watch (embedded too) without signing in, counted anonymously  — played 2.4s embedded · 1 anonymous view
+PASS  Sharing        back to invited-only; removing a person stops them watching
+PASS  Viewer         after the link is closed again and a person removed, they are refused  — You do not have access This video has not been shared with hire@acme.c
+FAIL  Sharing        a video in a folder can be shared as “everything in the folder”  — Error: control not found
+PASS  Sharing        updating keeps the same link and replaces the stored file rather than piling up  — 2 files
+PASS  Export         exporting again puts the new version behind the same link, and says so  — ✓ 6 steps, 6 with a screenshot · ✓ Added to Notion · ✓ Added to Airtable · ✓ Added to Supabase · ✓ Summary and 3 chapters written · ✓ Share page ready · ✓ Ready to share · ✓ Webhook told
+PASS  Export         the webhook and the databases now carry the sharing link  — 61378/watch?v=wSIPxB5iXJDa
+FAIL  Admin view     Sharing screen: every video with its numbers; People with required progress and details  — Admin viewSweep Coollie@sweepco.com · Setting up a client (v2)0:42 · 1 person3 views41% watched1/1 finishedShareTake d · client@acme.com1 video · opened 1 · last watched just now1/1
+FAIL  Admin view     “Remove access” takes a person off everything at once  — Error: control not found
+PASS  Admin view     …including what they had through a folder
+PASS  Admin view     Team: add a member, change a role, and the last admin cannot be removed  — josh@sweepco.comInvited — has not signed in yetAdminMemberRe · A workspace needs at least one admin.
+FAIL  User view      sign out; a team member signs in and joins the workspace as a member  — Error: control not found
+FAIL  User view      …and sees “Your view”: only their own videos, no People or Team  — TypeError: Cannot read properties of null (reading 'querySelector')
+FAIL  Admin view     sign back in as the admin; “Take down” removes the video for everyone  — Error: control not found
+FAIL  Admin view     …the list empties and the member who joined is shown as joined  — TypeError: Cannot read properties of null (reading 'querySelector')
+FAIL  Admin view     after taking down: the files are gone from storage and the link says it is no longer shared  — 2 files · “Sign in to watch This video was shared w”
+FAIL  Account        signing out removes the sign-in from this Mac  — Error: control not found
+FAIL  Updates        a copy built without an update address says so, and shows its version  — Error: control not found
+
+the sweep stopped early: Error: Error: control not found
+    at run (file:///Users/oliverknight/Jarvis/clients/Ollie/tella-clone/build/ui-sweep.mjs:131:41)
+    at async file:///Users/oliverknight/Jarvis/clients/Ollie/tella-clone/build/ui-sweep.mjs:1945:3
+exit 1

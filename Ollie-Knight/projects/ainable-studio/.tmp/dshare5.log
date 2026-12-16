@@ -1,0 +1,19 @@
+PASS  App          Drive is connected and the Export panel offers a share page without any other setup  — signed in as a Google account · configured=true parent=true · words=0 · panel: ?ExportSave the finished video as an MP4.Frame rate30 fps60 fpsQualityWeb — smallest fileHigh — recommendedMaximum — largest file0:44 long. Sound levels and music are under Audio.Google DriveUpload this video after exportGoes into Knight Studio share test 1791
+PASS  Export       one export: uploads to Drive and makes the share page  — Exported and uploaded · ✓ Share page ready
+PASS  Export       the link is short and stable, and the embed code is offered  — https://sop-studio-watch.vercel.app/d?m=13w0y98bOmFxrAVwQDSIGdksyIc4MES77
+PASS  App          the app says when Google has finished preparing the video for playback  — “Google Drive is still preparing the video for playback. The ” → “✓ Ready to watch” after 60s
+PASS  Browser      the page opens in the app’s design: logo, brand name, brand colours, title and transcript  — Setting up a new client · “Acme Training” · logo 1024px · accent #3B82F6 · background rgb(11, 16, 32) · 42 transcript lines
+PASS  Browser      the video is shown by Google Drive’s player, framed inside the page  — 1020×574 · https://drive.google.com/file/d/1VBrFTyb5pmsGCUY8T0bX01EY5GFeFTz2/preview
+PASS  Browser      Google serves that player to anyone, without signing in, and allows it inside another page  — HTTP 200 · x-frame-options: none
+PASS  Browser      clicking a transcript line reopens the player at that moment  — line at 14s → Y5GFeFTz2/preview?t=14 · “0:14 Press play — the video starts from here.”
+PASS  Browser      the embed code shows only the player, filling its frame  — 1280×813
+PASS  Export       exporting again: the page keeps the previous version until the new one is ready  — held the old copy, then switched · same link
+PASS  App          “Update page” keeps the same link and carries a new title  — 0y98bOmFxrAVwQDSIGdksyIc4MES77
+PASS  Browser      the same link now shows the new title  — Setting up a client — updated
+PASS  Library      the Share button on the video copies its link  — button “Shared” · ✓ Share link copied — paste it wherever you want to send “Se
+PASS  Library      Share on a video with no page yet makes one from the copy already in Drive  — Share link · new page made
+FAIL  Browser      a page that was taken down says so; the new page works  — old link: “Acme Training
+Setting up a clien” · new link: Setting up a client — updated
+
+temporary Drive folder deleted
+exit 1

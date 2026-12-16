@@ -1,0 +1,16 @@
+node_modules/
+dist/
+out/
+recordings/
+native/bin/
+*.log
+.DS_Store
+.tmp/
+release/
+backups/
+build/drive-client.json
+vendor/bin/ffmpeg
+research/
+tools/walkthroughs/.cache/
+tools/walkthroughs/.work/
+share-viewer/.vercel/

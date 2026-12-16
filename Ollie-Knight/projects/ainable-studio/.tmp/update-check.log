@@ -1,0 +1,8 @@
+PASS  Updates        a feed with nothing newer says this is the newest version  — running 0.8.9
+PASS  Updates        a newer version is found and offered, with its notes  — Version 0.9.0 is available
+PASS  Updates        a download that does not match what was published is thrown away  — The download did not match what was published, so it was thrown away. Try again.
+PASS  Updates        downloads, verifies and stages the new version without touching the running app  — Version 0.9.0 is ready to install · 38s
+PASS  Updates        “Restart and update” closes the app and swaps it for the new version  — on disk: 0.9.0 · signature intact=true · nothing left behind
+PASS  Updates        the updated app opens as the new version with settings intact, and now reports it is current  — version 0.9.0 · app name “Kept Across Update” kept · automatic check → current
+PASS  Updates        a newer version found by the automatic check is announced in the corner  — Version 99.0.0 is available×
+exit 0

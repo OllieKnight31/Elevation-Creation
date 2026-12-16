@@ -1,0 +1,14 @@
+PASS  App          Drive is connected and the Export panel offers a share page without any other setup  — signed in as a Google account
+PASS  Export       one export: uploads to Drive and makes the share page  — Exported and uploaded · ✓ Share page ready
+PASS  Export       the link is short and stable, and the embed code is offered  — http://127.0.0.1:64996/d?m=1isSskaEPFlALgplWqysOoAFfPnk6uVqB
+FAIL  Browser      the page opens in the app’s design: title, brand name and brand colours  — The video could not be loaded
+Check your internet connection and try again. · “” · accent undefined · background undefined
+FAIL  Browser      the video plays straight out of Google Drive in our own player  — played undefineds of undefineds at undefinedpx wide
+FAIL  Browser      transcript and captions are there; clicking a line jumps to that moment (seeking works on Drive)  — undefined lines · clicked the line at undefineds → now at undefineds
+FAIL  Browser      the embed shows only the video, filling its frame, and plays  — played undefineds embedded
+FAIL  Run          ran to the end  — Error: TypeError: Cannot read properties of null (reading 'dispatchEvent')
+    at Object.evaluate (file:///Users/oliverknight/Jarvis/clients/Ollie/tella-clone/build/feature-stubs.mjs:114:45)
+    at async file:///Users/oliverknight/Jarvis/clients/Ollie/tella-clone/build/drive-share-check.mjs:169:14
+
+temporary Drive folder deleted
+exit 1

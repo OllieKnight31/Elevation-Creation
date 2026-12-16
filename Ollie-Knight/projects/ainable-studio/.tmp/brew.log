@@ -1,0 +1,114 @@
+==> Downloading bottle manifests
+✔︎ Bottle Manifest postgrest (16.3)
+✔︎ Bottle Manifest postgresql@17 (17.11)
+==> Would install 2 formulae:
+postgresql@17  17.11
+postgrest      16.3
+==> Would install 3 dependencies for postgresql@17:
+icu4c@78
+krb5
+json-c
+==> Would upgrade 4 dependencies for postgresql@17:
+ca-certificates
+openssl@3
+readline
+xz
+==> Would install 3 dependencies for postgrest:
+icu4c@78
+krb5
+libpq
+==> Would upgrade 3 dependencies for postgrest:
+ca-certificates
+openssl@3
+readline
+==> Fetching downloads for: postgresql@17 and postgrest
+✔︎ Bottle Manifest ca-certificates (2026-08-13)
+✔︎ Bottle Manifest openssl@3 (3.6.4)
+✔︎ Bottle Manifest readline (8.3.6)
+✔︎ Bottle Manifest json-c (0.19)
+✔︎ Bottle Manifest krb5 (1.22.2)
+✔︎ Bottle Manifest xz (5.8.4)
+✔︎ Bottle Manifest icu4c@78 (78.3)
+✔︎ Bottle json-c (0.19)
+✔︎ Bottle xz (5.8.4)
+✔︎ Bottle ca-certificates (2026-08-13)
+✔︎ Bottle readline (8.3.6)
+✔︎ Bottle Manifest libpq (18.6)
+✔︎ Bottle krb5 (1.22.2)
+✔︎ Bottle libpq (18.6)
+✔︎ Bottle icu4c@78 (78.3)
+✔︎ Bottle openssl@3 (3.6.4)
+✔︎ Bottle postgrest (16.3)
+✔︎ Bottle postgresql@17 (17.11)
+==> Installing dependencies for postgresql@17: icu4c@78, ca-certificates, openssl@3, krb5 and json-c
+==> Installing postgresql@17 dependency: icu4c@78
+==> Pouring icu4c@78--78.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/icu4c@78/78.3: 279 files, 87.5MB
+==> Upgrading postgresql@17 dependency: ca-certificates
+==> Pouring ca-certificates--2026-08-13.all.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/ca-certificates/2026-08-13: 5 files, 204.3KB
+==> Upgrading postgresql@17 dependency: openssl@3
+==> Pouring openssl@3--3.6.4.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/openssl@3/3.6.4: 7,639 files, 37.7MB
+==> Installing postgresql@17 dependency: krb5
+==> Pouring krb5--1.22.2.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/krb5/1.22.2: 163 files, 5.2MB
+==> Installing postgresql@17 dependency: json-c
+==> Pouring json-c--0.19.arm64_tahoe.bottle.1.tar.gz
+🍺  /opt/homebrew/Cellar/json-c/0.19: 34 files, 362.1KB
+==> Installing postgresql@17
+==> Pouring postgresql@17--17.11.arm64_tahoe.bottle.tar.gz
+The files belonging to this database system will be owned by user "oliverknight".
+This user must also own the server process.
+
+The database cluster will be initialized with locale "en_US.UTF-8".
+The default text search configuration will be set to "english".
+
+Data page checksums are disabled.
+
+fixing permissions on existing directory /opt/homebrew/var/postgresql@17 ... ok
+creating subdirectories ... ok
+selecting dynamic shared memory implementation ... posix
+selecting default "max_connections" ... 100
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Europe/London
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+
+Success. You can now start the database server using:
+
+    '/opt/homebrew/Cellar/postgresql@17/17.11/bin/pg_ctl' -D '/opt/homebrew/var/postgresql@17' -l logfile start
+
+initdb: warning: enabling "trust" authentication for local connections
+initdb: hint: You can change this by editing pg_hba.conf or using the option -A, or --auth-local and --auth-host, the next time you run initdb.
+🍺  /opt/homebrew/Cellar/postgresql@17/17.11: 3,828 files, 75.2MB
+==> Installing postgrest dependency: libpq
+==> Pouring libpq--18.6.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/libpq/18.6: 2,429 files, 35.4MB
+==> Installing postgrest
+==> Pouring postgrest--16.3.arm64_tahoe.bottle.tar.gz
+🍺  /opt/homebrew/Cellar/postgrest/16.3: 7 files, 113.2MB
+==> `brew cleanup` has not been run in the last 30 days, running now...
+Removing: /opt/homebrew/Cellar/ca-certificates/2026-03-19... (4 files, 237.5KB)
+Removing: /opt/homebrew/Cellar/openssl@3/3.6.2... (7,627 files, 37.6MB)
+Removing: /opt/homebrew/Cellar/sdl2/2.32.10... (94 files, 6.7MB)
+Removing: /Users/oliverknight/Library/Caches/Homebrew/bootsnap/cbcc7a28608961f53179008c4df6fbdd0012109a271c795809dd4641a0f4d195... (1,055 files, 9.6MB)
+Removing: /Users/oliverknight/Library/Caches/Homebrew/bootsnap/594bde2688ae0e214ed8caf8e08e59e27961a21e8acf43669c33525caa3fbce2... (1,077 files, 10MB)
+Removing: /opt/homebrew/var/homebrew/tmp/.cellar/readline... (55 files, 2.6MB)
+Removing: /opt/homebrew/var/homebrew/tmp/.cellar/xz... (95 files, 2.7MB)
+==> Caveats
+==> postgresql@17
+This formula has created a default database cluster with:
+  initdb --locale=en_US.UTF-8 -E UTF-8 /opt/homebrew/var/postgresql@17
+
+When uninstalling, some dead symlinks are left behind so you may want to run:
+  brew cleanup --prune-prefix
+
+To start postgresql@17 now and restart at login:
+  brew services start postgresql@17
+Or, if you don't want/need a background service you can just run:
+  LC_ALL="en_US.UTF-8" /opt/homebrew/opt/postgresql@17/bin/postgres -D /opt/homebrew/var/postgresql@17
+exit 0

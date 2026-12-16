@@ -1,0 +1,11 @@
+→ signing helpers
+release/mac-universal/Knight Studio.app/Contents/Resources/knightcap: replacing existing signature
+release/mac-universal/Knight Studio.app/Contents/Resources/bin/ffmpeg: replacing existing signature
+release/mac-universal/Knight Studio.app/Contents/Resources/bin/whisper-cli: replacing existing signature
+→ signing app
+release/mac-universal/Knight Studio.app: replacing existing signature
+  signature verifies
+→ installing to /Applications/Knight Studio.app
+→ designated requirement (this is what TCC remembers):
+designated => identifier "com.knxght.knightstudio" and certificate leaf = H"5787207e8f275b2f789689dea70f6d3fd3d31a8e"
+exit 0

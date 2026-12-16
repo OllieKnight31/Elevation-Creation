@@ -1,0 +1,9 @@
+PASS  App          Drive is connected and the Export panel offers a share page without any other setup  — signed in as a Google account · configured=true parent=true · words=0 · panel: ?ExportSave the finished video as an MP4.Frame rate30 fps60 fpsQualityWeb — smallest fileHigh — recommendedMaximum — largest file0:44 long. Sound levels and music are under Audio.Google DriveUpload this video after exportGoes into Knight Studio share test 1791
+PASS  Export       one export: uploads to Drive and makes the share page  — Exported and uploaded · ✓ Share page ready
+PASS  Export       the link is short and stable, and the embed code is offered  — https://sop-studio-watch.vercel.app/d?m=1GNKekT3evSwiweO6OjcNz0O0wS19RKPR
+PASS  App          the app says when Google has finished preparing the video for playback  — “Google Drive is still preparing the video for playback. The ” → “✓ Ready to watch” after 55s
+PASS  Browser      the page opens in the app’s design: logo, brand name, brand colours, title and transcript  — Setting up a new client · “Acme Training” · logo 1024px · accent #3B82F6 · background rgb(11, 16, 32) · 42 transcript lines
+PASS  Browser      the video is shown by Google Drive’s player, framed inside the page  — 1020×574 · https://drive.google.com/file/d/1_mBs53Ziu4oH_HmJ4fWodLxeXbwbMR_H/preview
+PASS  Browser      Google serves that player to anyone, without signing in, and allows it inside another page  — HTTP 200 · x-frame-options: none
+PASS  Browser      clicking a transcript line reopens the player at that moment  — line at 14s → eXbwbMR_H/preview?t=14 · “0:14 Press play — the video starts from here.”
+PASS  Browser      the embed code shows only the player, filling its frame  — 1280×813

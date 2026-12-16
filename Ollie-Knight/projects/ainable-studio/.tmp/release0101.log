@@ -1,0 +1,60 @@
+
+> knight-studio@0.10.1 release
+> npm run dist && npm run install:app
+
+
+> knight-studio@0.10.1 dist
+> npm run native && npm run build:renderer && CSC_IDENTITY_AUTO_DISCOVERY=false electron-builder --mac --universal
+
+
+> knight-studio@0.10.1 native
+> bash native/build.sh
+
+built -> /Users/oliverknight/Jarvis/clients/Ollie/tella-clone/native/bin/knightcap (x86_64 arm64)
+
+> knight-studio@0.10.1 build:renderer
+> node build/check-ipc.js && vite build
+
+IPC check ok — 126 channels, all handled.
+vite v7.3.6 building client environment for production...
+transforming...
+✓ 55 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:   0.27 kB
+dist/assets/index-D5l139kL.css   33.86 kB │ gzip:   7.24 kB
+dist/assets/index-DRwm8PTv.js   474.92 kB │ gzip: 146.85 kB
+✓ built in 736ms
+  • electron-builder  version=26.15.3 os=25.5.0
+  • loaded configuration  file=package.json ("build" field)
+  • executing @electron/rebuild  electronVersion=44.2.0 arch=x64 buildFromSource=false workspaceRoot=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone projectDir=./ appDir=./
+  • installing native dependencies  arch=x64
+  • completed installing native dependencies
+  • packaging       platform=darwin arch=x64 electron=44.2.0 appOutDir=release/mac-universal-x64-temp
+  • downloaded      label=electron progress=100%
+  • downloaded electron zip extracted successfully  output=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone/release/mac-universal-x64-temp
+  • searching for node modules  pm=npm searchDir=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone
+  • executing @electron/rebuild  electronVersion=44.2.0 arch=arm64 buildFromSource=false workspaceRoot=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone projectDir=./ appDir=./
+  • installing native dependencies  arch=arm64
+  • completed installing native dependencies
+  • packaging       platform=darwin arch=arm64 electron=44.2.0 appOutDir=release/mac-universal-arm64-temp
+  • downloaded      label=electron progress=100%
+  • downloaded electron zip extracted successfully  output=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone/release/mac-universal-arm64-temp
+  • searching for node modules  pm=npm searchDir=/Users/oliverknight/Jarvis/clients/Ollie/tella-clone
+  • packaging       platform=darwin arch=universal electron=44.2.0 appOutDir=release/mac-universal
+  • skipped macOS application code signing  reason=, see https://electron.build/code-signing CSC_IDENTITY_AUTO_DISCOVERY=false
+
+> knight-studio@0.10.1 install:app
+> bash scripts/install.sh
+
+→ signing helpers
+release/mac-universal/Knight Studio.app/Contents/Resources/knightcap: replacing existing signature
+release/mac-universal/Knight Studio.app/Contents/Resources/bin/ffmpeg: replacing existing signature
+release/mac-universal/Knight Studio.app/Contents/Resources/bin/whisper-cli: replacing existing signature
+→ signing app
+release/mac-universal/Knight Studio.app: replacing existing signature
+  signature verifies
+→ installing to /Applications/Knight Studio.app
+→ designated requirement (this is what TCC remembers):
+designated => identifier "com.knxght.knightstudio" and certificate leaf = H"5787207e8f275b2f789689dea70f6d3fd3d31a8e"
+exit 0
